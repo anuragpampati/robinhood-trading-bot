@@ -1,55 +1,52 @@
-## 2026-11-23T17:17:52Z
-- SUMMARY: Market OPEN (12:17 PM ET), in_window=True. 0 SELLs: no open positions. 0 BUYs: 0 RSI BUY conf≥2, 0 net-buy BUY, 1 surge (DPZ 19.4% count=1, needs≥2 for intraday_surge; BEARISH_EMA regime also requires 3/3 RSI conf for any entry); SPY RSI=52.06 (not PANIC). BEARISH_EMA (SPY below 200-EMA). CB: daily 0.00%/weekly 0.00%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
+## 2026-11-27T20:14:29Z
+- SUMMARY: Market CLOSED (after hours). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 73 RSI SELLs (overbought, none held). Net-buy BUYs: 5 (VTRS,DHR,NWS,TMO,TDY) — blocked by closed market. Net-buy SELLs: 5 (FDXF,AME,VRT,IRM,MNST) — none held. Surge: 1 (ES +2709%). CB: daily +0.10%/weekly +0.15% OK. Acct=$222.60. BP=$179.19. Positions=0. Universe=503.
 
-## 2026-11-23T16:14:46Z
-- SUMMARY: Market OPEN (11:14 AM ET), in_window=True. 0 SELLs: no open positions. 0 BUYs: 0 RSI BUY conf≥2, 0 net-buy BUY, 0 surge; BEARISH_EMA (SPY $724.30 vs EMA200 $751.52); SPY RSI=52.65 (not PANIC). CB: daily 0.00%/weekly 0.00%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
+## 2026-11-27T19:16:00Z
+- SUMMARY: Market OPEN. 0 SELLs (no positions held). 0 BUYs: bearish_ema regime (conf≥3 required; 0 RSI BUYs; 5 net-buy-only signals [VTRS+4] blocked by regime). 0 surges. CB: daily -0.10%/weekly -0.15% OK. Acct=$222.60. BP=$179.19. Positions=0. Universe=503.
 
-## 2026-11-23T14:19:00Z
-- SUMMARY: Market OPEN (9:19 AM ET), in_window=True. 0 SELLs: no open positions. 0 BUYs: PANIC (SPY RSI=11.2 < 30, all buys blocked except surge — 0 surge signals); BEARISH_EMA regime. CB: daily 0.00%/weekly 0.00%(reset-Monday)(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
+## 2026-11-27T18:20:00Z
+- SUMMARY: Market OPEN. 0 SELLs (no positions held). 0 BUYs: bearish_ema regime (conf≥3 required; 0 RSI BUYs; 5 net-buy-only signals blocked by regime). 0 surges. CB: daily +0.10%/weekly +0.15% OK. Acct=$222.60. BP=$179.19. Positions=0. Universe=503.
 
-## 2026-11-20T20:17:08Z
-- SUMMARY: Market CLOSED (market_open=False per strategy at 3:17 PM ET). 0 SELLs: no open positions. 0 BUYs: market closed + PANIC (SPY RSI=10.95 < 30) + BEARISH_EMA regime. CB: daily 0.00%/weekly 1.46%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
-
-## 2026-11-20T19:21:00Z
-- SUMMARY: Market OPEN (2:21 PM ET), in_window=true. 0 SELLs: no open positions. 0 BUYs: PANIC (SPY RSI=13.15 < 30, all buys blocked except surge — 0 surge signals); BEARISH_EMA regime. CB: daily 0.00%/weekly 1.46%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
-
-## 2026-11-20T18:19:25Z
-- SUMMARY: Market OPEN (1:19 PM ET), in_window=true. 0 SELLs: no open positions. 0 BUYs: PANIC (SPY RSI=12.18 < 30, all buys blocked); BEARISH_EMA regime. CB: daily 0.00%/weekly 1.46%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
-
-## 2026-11-20T16:17:08Z
-- SUMMARY: Market OPEN (11:17 AM ET), in_window=true. 0 SELLs: no open positions. 0 BUYs: PANIC regime (SPY RSI=16.32 < 30, all buys blocked); BEARISH_EMA; 1 RSI BUY signal (SPY conf=2, not actionable in PANIC), 0 net-buy BUY, 0 surge. CB: daily 0.00%/weekly 1.46%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=503.
-
-## 2026-11-20T14:17:44Z
-- SUMMARY: Market OPEN (9:17 AM ET), in_window=true. 0 SELLs: no open positions. 0 BUYs: 0 RSI BUY conf≥2, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=19.22 (PANIC: all buys blocked). CB: daily 0.00%/weekly 1.46%(OK). Acct=$222.26. BP=$222.26. Positions=0. Universe=406 (from cache; full run=503).
-
-## 2026-11-19T20:17:11Z
-- Action   : SELL GD
-- Price    : $346.10
-- Amount   : $71.13 | Shares: 0.205492
-- RSI      : 24.9 | EMA: BEARISH | BB: BELOW_BAND
-- RL       : HOLD conf=0 | null
-- Stop     : $346.19 (ATR trail) | Target: $400.83
-- Strategy : rsi_momentum | Sell date: ATR/signal
+## 2026-11-27T17:16:24Z
+- Action   : SELL IT
+- Price    : $188.39 (signal price; market order placed, fill pending)
+- Amount   : $43.36 | Shares: 0.230147
+- RSI      : 64.23 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : None conf=None | null (disabled)
+- Stop     : $183.95 | Target: $205.85
+- Strategy : intraday_surge | Sell date: 2026-11-26
 - Regime   : bearish_ema
-- Reason   : ATR trailing stop triggered ($346.10 ≤ trail $346.19) | Standard stop-loss -5.02% from entry $364.39
+- Reason   : Surge date exit — sell_date 2026-11-26 expired; price $188.39 > avg_cost $187.14 (+0.7%). Order ID: 6b09bae8-7b93-4394-bc8d-267deffe8727
 
-## 2026-11-19T20:18:00Z
-- SUMMARY: Market OPEN (3:18 PM ET), market_open=False per signal engine (live quotes confirm active). 1 SELL: GD ATR-trail-stop triggered ($346.10 ≤ $346.19, -5.02%). 0 BUYs: in_trade_window=False per signal engine. BEARISH_EMA regime; SPY_RSI=20.8 (PANIC). CB: daily 0.28%/weekly 1.46%(OK). Acct=$222.26. BP=$151.14 (proceeds unsettled). Positions=0. Universe=503.
+## 2026-11-27T17:17:00Z
+- SUMMARY: Market OPEN. 1 SELL: IT (intraday_surge sell_date 2026-11-26 past, price $188.39 > avg_cost $187.14, +0.7%). 0 BUYs: bearish_ema regime requires conf≥3; 0 RSI BUYs across 503 tickers; net-buy BUYs DHR/IT/TMO all conf≈2 (blocked); net-buy SELLs AME/VRT/FDXF/IRM (not held). No surge signals. ATR trail stop IT: $183.95 (profit_pct=+0.67%, no ratchet). CB: daily +0.08%/weekly +0.13% (OK). Account: $222.55. BP: $179.19 (pre-sell). Positions: 0 (after sell). Universe=503.
 
-## 2026-11-19T18:21:00Z
-- SUMMARY: Market OPEN (1:21 PM ET), in_window=true. 0 SELLs: GD(rsi_momentum -4.59% $347.65>trail$346.19 OK — above stop). 0 BUYs: 0 RSI BUY, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=23.79 (PANIC: all buys blocked). CB: daily 0.14%/weekly 1.32%(OK). Acct=$222.58. BP=$151.14. Universe=503.
+## 2026-11-27T16:15:35Z
+- SUMMARY: Market OPEN (Black Friday half-day, 11:15 ET). Buying power: $179.19. Equity positions: 1 (IT -0.50%). Regime: bearish_ema. Account: $222.04. Universe fetched: 503. SELL check IT: price $186.20 > trail_stop $183.95 (no stop); sell_date 2026-11-26 expired but price $186.20 < avg_cost $187.14 (surge exit not triggered); RSI=HOLD (60.1), EMA=BULLISH, BB=IN_BAND; not in net_buy_sell. No SELL. 0 BUYs: bearish_ema requires 3/3 confidence; 0 RSI BUYs across 503 tickers; DHR net-buy only (1 strategy, blocked in bearish_ema). Surge: 0 tickers at ≥10% intraday (tracker empty). ATR trail stop IT: $183.95 unchanged (profit_pct=-0.50%, no ratchet). CB: daily -0.17%/weekly -0.11% (OK). Net-buy BUYs: DHR only (blocked). RSI SELLs: 52 overbought (none held). Surge: 0 signals.
 
-## 2026-11-19T17:18:22Z
-- SUMMARY: Market OPEN (12:18 PM ET), in_window=true. 0 SELLs: GD(rsi_momentum -4.90% $346.52>trail$346.19 OK — barely above stop). 0 BUYs: 0 RSI BUY, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=25.55 (PANIC: all buys blocked). CB: daily 0.24%/weekly 1.42%(OK). Acct=$222.35. BP=$151.14. Universe=503.
+## 2026-11-27T15:17:00Z
+- SUMMARY: Market OPEN (Black Friday half-day, closes 1pm ET). Buying power: $179.19. Equity positions: 1 (IT). Regime: bearish_ema. Account: $222.14. Universe fetched: 503. SELL check IT: price $186.60 > trail_stop $183.95 (no stop), sell_date 2026-11-26 expired but price $186.60 < avg_cost $187.14 (surge exit not triggered), RSI=HOLD (60.7), not in net_buy_sell. No SELL. 0 BUYs: bearish_ema requires 3/3 confidence; 0 RSI BUYs; DHR net-buy only (conf=2) blocked by bearish_ema gate. Surge: 0 tickers at ≥10% intraday. Tracker cleared (no active surge signals). ATR trail stop IT: $183.95 unchanged (profit_pct=-0.29%, no ratchet). CB: daily -0.11%/weekly -0.05% (OK). Net-buy BUY: DHR only (blocked). RSI SELLs: 50 overbought (none held).
 
-## 2026-11-19T16:16:00Z
-- SUMMARY: Market OPEN (11:16 AM ET), in_window=true. 0 SELLs: GD(rsi_momentum -4.37% $348.48>trail$346.19 OK — above stop). 0 BUYs: 0 RSI BUY, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=None. CB: daily 0.06%/weekly 1.24%(OK). Acct=$222.75. BP=$151.14. Universe=503.
+## 2026-11-27T14:14:00Z
+- SUMMARY: Pre-market (Black Friday, Nov 27 2026). Strategy reports market_open=True (holiday-schedule bug — same as Thanksgiving); quotes confirm last regular trade was Nov 25. Black Friday: US market open with early 1pm ET close, but current time ~9:14 AM ET = pre-market. Historicals: 543/549 symbols via RH MCP (8 batches of 75). SELL check IT: price $184.76 > trail_stop $183.95 (hold), sell_date=2026-11-26 N/A (price $184.76 < avg_cost $187.14), RSI=57.4 HOLD, no net_buy_sell signal. 0 BUYs: bearish_ema regime (requires 3/3 confidence) + pre-market; 0 RSI BUYs across 503 tickers; net-buy BUY signals: 16 tickers but all conf<3. Surge tracker: 7 tickers reset to count=1 for 2026-11-27 (UBER 12.2x, IT 4.7x, CHTR 1.0x, ZBRA 0.6x, ARES 0.3x, PPG 0.3x, NWS 0.1x). ATR trail stop IT: $183.95 unchanged (profit_pct=-1.3%, no ratchet). CB: daily reset (new day), weekly -0.054% OK. Acct=$222.38 (+$0.66 from yesterday). BP=$179.19. Positions=1 (IT -1.3%). Universe=503.
 
-## 2026-11-19T15:17:01Z
-- SUMMARY: Market OPEN (10:17 AM ET), in_window=true. 0 SELLs: GD(rsi_momentum -4.26% $348.87>trail$346.19 OK — above stop). 0 BUYs: 0 RSI BUY, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=44.15. CB: daily 0.03%/weekly 1.21%(OK). Acct=$222.83. BP=$151.14. Universe=503.
+## 2026-11-26T20:14:22Z
+- SUMMARY: Market CLOSED (Thanksgiving holiday, Nov 26 2026). Strategy engine now correctly reports market_open=False. Signals run against existing cache (20:13Z, 503 symbols). 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; not in RSI/net_buy_sell signals). 0 BUYs: Market confirmed closed. bearish_ema regime. CB: daily 0.0%/weekly -0.24% (OK). RSI: 0 BUYs/2 SELLs; Net-buy: 2 BUYs/2 SELLs (all moot). Acct=$221.72. BP=$179.19. Positions=1 (IT). Universe=503.
 
-## 2026-11-19T14:15:41Z
-- SUMMARY: Market OPEN (9:15 AM ET), in_window=true. 0 SELLs: GD(rsi_momentum -4.25% $348.90>trail$346.19 OK — no stop). 0 BUYs: 0 RSI BUY, 0 net-buy BUY, 0 surge; BEARISH_EMA regime; SPY_RSI=None. CB: daily 0.00%/weekly 1.18%(OK). Acct=$222.89. BP=$151.14. Universe=503.
+## 2026-11-26T18:16:07Z
+- SUMMARY: Market CLOSED — Thanksgiving holiday (US, Nov 26 2026). Strategy engine reports market_open=True (DST/holiday bug); quotes confirm closed (IT last trade 2026-11-25T20:59Z, SPY last trade 2026-11-25T20:59Z). Historicals: 543/549 symbols fetched via Robinhood MCP (all batches). 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; RSI=57.43 HOLD conf=0; not in net_buy_sell). 0 BUYs: Market confirmed closed. Step 2e skipped (market closed). ATR stop unchanged at $183.95 (profit_pct=-1.3%, no ratchet). bearish_ema regime. CB: daily 0.0%/weekly -0.24% (OK). RSI: 0 BUYs / 38 SELLs; Net-buy: 0 BUYs / 0 SELLs (all moot — market closed). Acct=$221.72. BP=$179.19. Positions=1 (IT). Universe=503.
+
+## 2026-11-26T17:16:52Z
+- SUMMARY: Market CLOSED — Thanksgiving holiday (US, Nov 26 2026). Strategy engine reports market_open=True (DST/holiday bug); quotes confirm closed (IT last trade 2026-11-25T20:59Z, SPY last trade 2026-11-25T20:59Z). Historicals: 491/549 symbols fetched via Robinhood MCP (55 batches). 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; RSI=57.43 HOLD, not in net_buy_sell). 0 BUYs: Market confirmed closed. Surge tracker unchanged (market closed, skip Step 2e). bearish_ema regime. CB: daily 0.0%/weekly -0.24% (OK). RSI: 0 BUYs / 37 SELLs; Net-buy: 13 BUYs / 10 SELLs (all moot — market closed). Acct=$221.72. BP=$179.19. Positions=1 (IT). Universe=503.
+
+## 2026-11-26T16:17:00Z
+- SUMMARY: Market CLOSED — Thanksgiving holiday (US, Nov 26 2026). Strategy engine reports market_open=True (DST/holiday bug); quotes confirm closed (IT last trade 2026-11-25T20:59Z). Historicals: 543/549 symbols, ~140K bars fetched via Robinhood MCP. 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; no ATR/TP/RSI-SELL). 0 BUYs: Market confirmed closed (Step 2e skipped). Surge tracker unchanged. bearish_ema regime. CB: daily 0.0%/weekly -0.24% (OK). RSI: 0 BUYs / 38 SELLs; Net-buy: 16 BUYs / 10 SELLs (all moot). Acct=$221.72. BP=$179.19. Positions=1 (IT). Universe=503.
+
+## 2026-11-26T15:16:31Z
+- SUMMARY: Market CLOSED — Thanksgiving holiday (US, Nov 26 2026). Strategy reported market_open=True (DST/holiday bug, same as prior cycle). Quotes confirm closed (IT last trade 2026-11-25T20:59Z). 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; no ATR/TP/RSI-SELL). 0 BUYs: Market confirmed closed. Surge tracker: 8 tickers count=1 for 2026-11-26 (unchanged — market closed, no increment). bearish_ema regime. CB: daily 0.0%/weekly -0.24% (OK). 0 RSI BUYs, 16 net-buy BUYs (moot — market closed). Acct=$221.72. BP=$179.19. Positions=1 (IT). Universe=503.
+
+## 2026-11-26T14:16:00Z
+- SUMMARY: Market CLOSED — Thanksgiving holiday (US, Nov 26 2026). Strategy reported market_open=True (DST bug + no holiday calendar); quotes confirm closed (IT last trade 2026-11-25T20:59Z, wide bid/ask $159/$190). 0 SELLs: IT HOLD (price $184.76 > trail_stop $183.95; sell_date=today but price $184.76 < avg_cost $187.14 so surge date exit doesn't trigger; no ATR/TP/signal exit). 0 BUYs: Market closed. Surge tracker: 8 tickers at count=1 for 2026-11-26 (all reset from yesterday). bearish_ema regime. CB: daily start reset (new day). Acct=$221.72. BP=$179.19. Positions=1. Universe=503.
 
 ## 2026-11-06T15:25:00Z (SUMMARY)
 - SUMMARY: Market OPEN (~10:25 AM ET), in_window=true. Regime: BEARISH_EMA (SPY RSI=38.96, EMA BEARISH). 0 SELLs: GD(−2.57% $355.02, trail=$346.19 OK) TTWO(+1.71% $213.76, trail=$209.12 OK, <3h) DPZ(+1.60% $335.02, trail=$323.17 OK, <3h). 0 BUYs: no RSI/net-buy/surge signals (RSI BUYs=0, Net BUYs=0, Surge=0). CB: daily −0.26%/weekly −1.26% (OK). Acct=$226.62. BP=$87.31. Universe=503.

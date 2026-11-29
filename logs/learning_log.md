@@ -4,6 +4,28 @@
 
 ---
 
+## 2026-11-26
+- Trades analysed: 0 new closed pairs today (no new BUY→SELL exits; IT intraday_surge still open, sell_date=today but price $184.76 < avg_cost $187.14 so surge date exit didn't trigger; market closed Thanksgiving)
+- Win rate: 45.5% overall (normal: 45.5% [n=11]; momentum: n/a [n=0 — unwired]; surge: n/a [n≤3 — insufficient data])
+- EMA-trend win rate: BEARISH entry underperforming (see CLAUDE.md 2026-11-06 audit note); BULLISH slightly better
+- Config changes: none — RSI_OVERSOLD=40 (at clamp max, 45.5% in [40%,65%] hold band → NO_CHANGE); MOMENTUM_VOL_MIN: n=0 momentum trades (NO_CHANGE); ATR_VOLATILITY_THRESHOLD: avg_hold ~24h >> 2h (NO_CHANGE)
+- Backtest: SKIPPED (NO_CHANGE — no threshold adjustments; yfinance proxy blocked in this environment regardless)
+- RL samples: 641/200 (READY — +0 new rows today; 19 states in Q-table)
+- Notes: Account $221.72, 1 open position (IT intraday_surge, entered 2026-11-25T17:22Z, bearish_ema regime, -1.3%; sell_date was today but market closed for Thanksgiving). BP=$179.19. Market BEARISH_EMA regime. Trade log trimmed: 62 entries remain. RL READY (641/200) — NOTE: do NOT re-enable RL boost/veto without human validation per CLAUDE.md 2026-11-06 note.
+
+---
+
+## 2026-11-25
+- Trades analysed: 0 new closed pairs today (no new BUY→SELL exits; IT intraday_surge still open); cumulative normal: 11 trades, 45.5% win rate
+- Win rate: 45.5% overall (normal: 45.5% [n=11]; momentum: n/a [n=0 — unwired]; surge: n/a [n≤3 — insufficient data])
+- EMA-trend win rate: BEARISH entry underperforming (see CLAUDE.md 2026-11-06 audit note); BULLISH slightly better
+- Config changes: none — RSI_OVERSOLD=40 (at clamp max, 45.5% in [40%,65%] hold band → NO_CHANGE); MOMENTUM_VOL_MIN: n=0 momentum trades (NO_CHANGE); ATR_VOLATILITY_THRESHOLD: avg_hold ~24h >> 2h (NO_CHANGE)
+- Backtest: SKIPPED — Yahoo Finance proxy blocked (403, recurring in this environment); prior metrics retained
+- RL samples: 641/200 (READY — +0 new rows today; 19 states in Q-table)
+- Notes: Account $221.89, 1 open position (IT intraday_surge, entered 2026-11-25T17:22Z, bearish_ema regime, -0.85%). Buying power $179.19. Market BEARISH_EMA regime (SPY $718 vs EMA200 ~$749). Trade log trimmed: 58 entries remain (last 48h). RL READY (641/200 samples) — run: python3.13 -m strategy.rl_agent --train to activate Q-learning (NOTE: do NOT re-enable RL boost/veto without human validation per CLAUDE.md 2026-11-06 note).
+
+---
+
 ## 2026-09-11
 - Trades analysed: 0 new closed pairs today (trade log trimmed to last 2 days; no new BUY→SELL exits since SBUX close on 2026-09-10); cumulative ~26 closed (13W/13L)
 - Win rate: 50.0% overall (normal: 50.0% [n≈26]; momentum: n/a [n=0]; surge: n/a [n=0])
@@ -770,3 +792,21 @@
 - Backtest: SKIPPED — yfinance blocked in cloud sandbox (403). Cannot run backtest.py from CCR.
 - RL samples: 641/200 (target met; RL disabled per CLAUDE.md — not safe to re-enable without human review)
 - Notes: BEARISH_EMA regime active. SPY started day at RSI=11.2 (PANIC), closed ~51.6. 0 open positions. Account $222.26 (-10.7% from $249 peak). No trades possible in PANIC+BEARISH regime.
+
+## 2026-11-24
+- Trades analysed: 11 closed normal trades (from trade log manual extraction); 0 new closed trades today
+- Win rate: 45.5% overall (normal: 45.5% [n=11, 5W/6L, avg_pnl -0.60%]; momentum: n/a [unwired, n=0]; surge: n/a [n<3])
+- EMA-trend win rate: BULLISH entry 50.0% (n=4, GD/AIG/GDDY/GE); BEARISH entry 42.9% (n=7, KIM/PSA/FANG/TTWO/ABNB/ELV/VTR)
+- Config changes: none — RSI_OVERSOLD=40 (at clamp max, win_rate=45.5% not <40%, NO_CHANGE); MOMENTUM_VOL_MIN: n=0 momentum trades unwired (NO_CHANGE); ATR_VOLATILITY_THRESHOLD: avg_hold=24h >> 2h (NO_CHANGE)
+- Backtest: SKIPPED — yfinance blocked by cloud sandbox network policy (403); 14th+ consecutive failed attempt
+- RL samples: 641/200 (READY — 0 new rows today; 19 states in Q-table; RL BOOST remains DISABLED per 2026-11-06 audit — 23% win rate on boosted trades vs 67% unboosted)
+- Notes: Account $222.26 (down from $249 peak, -10.7%). 0 open positions. Full BEARISH_EMA regime persisting; SPY $716-722 vs EMA200 $749. No BUY signals in 503-ticker universe today. RL training data at 641 samples (exceeded 200 target) but model remains disabled — do not retrain without explicit human authorization per CLAUDE.md. Trim_log.py has a known issue keeping old entries with "(SUMMARY)" suffix timestamps (unparseable, kept by except-clause); benign but log retains historical entries.
+
+## 2026-11-27
+- Trades analysed: 3 closed round-trips (IT +0.73% intraday_surge, VTR -1.87% normal, GE -1.14% normal)
+- Win rate: 33% overall (normal: 0% n=2, intraday_surge: 100% n=1, momentum: n/a n=0)
+- EMA entry: BULLISH 50% (n=2), BEARISH 0% (n=1)
+- Config changes: none (n_trades < 5 for normal, < 3 for all other types — below statistical threshold)
+- Backtest: SKIPPED — yfinance blocked (403) in cloud CCR sandbox, same known issue as 2026-09-21
+- RL samples: 642/200 (exceeds target; RL BOOST/VETO remains DISABLED per 2026-11-06 decision — confirmed harmful)
+- Notes: RSI_OVERSOLD already at clamp max (40). Account at $222.60 (-10.9% from $250 start). Bearish_EMA regime active (SPY below 200-EMA). Zero open positions. Buying power $179.19. log trimmed to 60/70 recent entries.
