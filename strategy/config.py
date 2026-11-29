@@ -20,6 +20,13 @@ TRADEABLE_CAPITAL = TOTAL_CAPITAL - CASH_BUFFER  # $200
 # it was capped at 20% of capital. User is fine with this at the current small account
 # size and plans to add more capital once the strategy proves itself.
 MIN_TRADE_SIZE = 15.0          # don't place orders smaller than this
+# Per-position cap RESTORED 2026-11-29 (user directed fixing critical defects,
+# reversing the 2026-09-27 no-cap decision below in the comment history):
+# 20% of the original $250 account. No signal, however strong, may put more
+# than this into one name -- the no-cap era let a single STRONG trade use the
+# whole investable balance and go a long way toward the -20% kill switch on
+# its own, in a strategy whose live win rate did not justify that concentration.
+MAX_POSITION_SIZE_USD = 50.0
 MAX_OPEN_POSITIONS = 5         # rarely binds now -- a STRONG buy uses ~all investable
                                 # capital, so this mostly just caps MODERATE-tier
                                 # diversification, not a routine constraint
@@ -134,7 +141,11 @@ SECTOR_GROUPS: dict[str, list[str]] = {
 
 # ── RSI parameters ───────────────────────────────────────────────────────────
 RSI_PERIOD = 14
-RSI_OVERSOLD = 40              # buy signal threshold — tighter entry, avoids mid-drop knives  # tuned 2026-10-30: normal win_rate=25.0% < 40% (8 trades) → tightened by 2  # tuned 2026-11-02: normal win_rate=25.0% < 40% (8 trades) → tightened by 2 (now at clamp max 40)
+RSI_OVERSOLD = 35              # restored 2026-11-29: the raise to 40 was fitted to
+                                # just 8 trades (25% win rate) on 2026-10-30/11-02 --
+                                # classic small-sample overfitting, and RSI<40 is not
+                                # "oversold" by any standard definition. Back to the
+                                # original, literature-standard 35 used in HOW_IT_WORKS.
 RSI_OVERBOUGHT = 70            # sell signal threshold (let winners run past 65)
 
 # ── EMA parameters ───────────────────────────────────────────────────────────

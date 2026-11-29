@@ -1,16 +1,18 @@
 name: Automated Trading
 
 on:
-  schedule:
-    # Every hour Mon-Fri 10am-4pm ET (14:00-20:00 UTC)
-    - cron: '0 14 * * 1-5'
-    - cron: '0 15 * * 1-5'
-    - cron: '0 16 * * 1-5'
-    - cron: '0 17 * * 1-5'
-    - cron: '0 18 * * 1-5'
-    - cron: '0 19 * * 1-5'
-    - cron: '0 20 * * 1-5'
+  # SCHEDULE DISABLED 2026-11-29: this workflow can only generate signals
+  # (there is no Robinhood MCP in GitHub Actions, so it can never place the
+  # trades it signals), its fixed-UTC crons drift an hour across DST, its
+  # 10-minute timeout cannot finish a 503-ticker scan, and it overwrote
+  # docs/trade_log.md which the cloud agent owns. Live cycles run via the
+  # cloud routines / local LaunchAgent instead. Manual dispatch remains for
+  # an ad-hoc signal snapshot.
   workflow_dispatch:   # allow manual trigger from GitHub UI
+
+concurrency:
+  group: trading-workflow
+  cancel-in-progress: false
 
 permissions:
   contents: write      # needed to push updated signal/log files
@@ -34,14 +36,15 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Generate signals (S&P 500 scan)
-        run: python -m strategy.run
+        run: python -m strategy.run --quick
         env:
           PYTHONUNBUFFERED: "1"
 
       - name: Copy signals to dashboard
         run: |
           cp logs/latest_signals.json docs/signals.json
-          cp logs/trade_log.md docs/trade_log.md
+          # Do NOT copy logs/trade_log.md over docs/trade_log.md — the cloud
+          # agent owns docs/trade_log.md (see auto_trade.sh).
 
       - name: Commit and push results
         run: |

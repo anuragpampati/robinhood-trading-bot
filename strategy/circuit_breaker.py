@@ -24,8 +24,14 @@ def check(account_value: float | None = None, state_file: Path = STATE_FILE) -> 
     if state_file.exists():
         try:
             state = json.loads(state_file.read_text())
-        except (json.JSONDecodeError, OSError):
-            state = {}
+        except (json.JSONDecodeError, OSError) as exc:
+            # Fail CLOSED (fixed 2026-11-29): a corrupt kill-switch state file
+            # previously fell through to "trading allowed" -- the exact
+            # failure mode a kill switch exists to prevent. A human must
+            # repair/replace the file before new BUYs resume.
+            return False, f"Kill-switch state file unreadable ({exc}) -- failing closed"
+        if not isinstance(state, dict):
+            return False, "Kill-switch state file is not a JSON object -- failing closed"
 
     if state.get("trading_enabled") is False:
         return False, state.get("disabled_reason") or "trading_enabled=false in docs/positions.json"

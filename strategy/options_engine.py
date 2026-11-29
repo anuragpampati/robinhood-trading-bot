@@ -166,8 +166,10 @@ def _strategy_gate() -> tuple[bool, str]:
     Was previously decorative (nothing read this file); now enforced here."""
     try:
         cfg = json.loads(open(OPTIONS_CONFIG_FILE).read())
-    except (OSError, json.JSONDecodeError):
-        return True, ""
+    except (OSError, json.JSONDecodeError) as exc:
+        # Fail CLOSED (fixed 2026-11-29): a missing/corrupt strategy gate
+        # previously defaulted to trading allowed.
+        return False, f"options_config unreadable ({exc}) -- failing closed"
     if cfg.get("trading_enabled") is False:
         return False, cfg.get("disabled_reason") or "trading_enabled=false in docs/options_config.json"
     return True, ""

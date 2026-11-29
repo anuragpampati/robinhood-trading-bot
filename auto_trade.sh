@@ -26,7 +26,7 @@ echo "[$TS] Starting trading cycle" >> "$LOGFILE"
 # mean-reversion setups, not better ones. Explicit user decision to run it
 # live anyway (wants full-market coverage over the better backtest number).
 # The kill switch (strategy/circuit_breaker.py) is the safety net regardless.
-$PY -m strategy.run 2>/dev/null >> "$LOGFILE"
+$PY -m strategy.run --quick >> "$LOGFILE" 2>&1
 echo "[$TS] Signals generated." >> "$LOGFILE"
 
 # ── Step 2: Claude executes trades via Robinhood MCP ─────────────────────────
@@ -44,17 +44,18 @@ Do the following in order:
    - get_portfolio  → buying_power, account value
    - get_equity_positions → open positions and their average_buy_price
 5. SELL checks — for each position you hold, get current price via get_equity_quotes:
-   - If ticker in net_buy_sell_signals → SELL (print: SOLD <ticker> <shares> @ $<price> | signal)
-   - If ticker in rsi_signals with action=SELL and confidence>=2 → SELL
+   - If ticker in net_buy_sell_signals AND held >= 3 hours → SELL (print: SOLD <ticker> <shares> @ $<price> | signal)
+   - If ticker in rsi_signals with action=SELL and confidence>=2 AND held >= 3 hours → SELL
+     (the >=3h hold matches the cloud routine and prevents the hourly-whipsaw exits
+      fixed 2026-09-13; stop-loss / take-profit below fire immediately, no hold)
    - If price <= avg_cost * 0.95 → SELL (print: SOLD <ticker> ... | STOP_LOSS)
    - If price >= avg_cost * 1.10 → SELL (print: SOLD <ticker> ... | TAKE_PROFIT)
 6. BUY checks (skip entirely if step 3 halted trading) — capital rules (HARD LIMITS — never violate):
    - Keep >=$50 cash buffer at all times (buying_power - amount >= $50 after the trade)
-   - No fixed dollar cap on position size (explicit user decision, 2026-09-27: "buy as
-     much as you can in the available balance which you think can bring up profits").
-     investable = buying_power - $50
-     STRONG (both net_buy + rsi agree, confidence>=3) -> amount = investable (all of it)
-     MODERATE (one strategy only, or confidence==2)   -> amount = investable * 0.5
+   - HARD PER-POSITION CAP $50 (restored 2026-11-29, reversing 2026-09-27 at the
+     user's direction). investable = buying_power - $50
+     STRONG (both net_buy + rsi agree, confidence>=3) -> amount = min(investable, $50)
+     MODERATE (one strategy only, or confidence==2)   -> amount = min(investable * 0.5, $50)
      Skip the trade if the resulting amount < $15 (min order size)
    - Max 5 open positions total — skip if len(held) >= 5
    - Never buy a ticker you already hold
@@ -62,8 +63,9 @@ Do the following in order:
    Priority:
    a. Ticker in BOTH net_buy_buy_signals (trend_days>=3) AND rsi_signals (action=BUY, confidence>=3) → STRONG
    b. Ticker in rsi_signals (action=BUY, confidence>=2) only, or net_buy_buy_signals only → MODERATE
-   Real-money note: a STRONG buy can now use most of the account in one trade — get a
-   fresh buying_power reading right before sizing, don't reuse an earlier number.
+   Real-money note: get a fresh buying_power reading right before sizing, don't
+   reuse an earlier number. IGNORE any rl_action/rl_confidence fields — the RL
+   filter is disabled (see CLAUDE.md, 2026-11-06).
    Print: BOUGHT <ticker> $<amount> @ $<price>
 7. Print a one-line summary: "SUMMARY: <actions taken or 'no trades'>"
 
@@ -98,8 +100,8 @@ cp logs/latest_signals.json docs/signals.json 2>/dev/null
 git pull --rebase origin main 2>/dev/null || true
 git add logs/trade_log.md logs/latest_signals.json docs/signals.json 2>/dev/null
 git diff --staged --quiet 2>/dev/null || \
-    git commit -m "chore: trading cycle $TS" 2>/dev/null && \
-    git push 2>/dev/null &
+    { git commit -m "chore: trading cycle $TS" >> "$LOGFILE" 2>&1 && \
+      git push >> "$LOGFILE" 2>&1 || echo "[$TS] WARN: git commit/push failed (see above)" >> "$LOGFILE"; }
 
 echo "[$TS] Cycle complete." >> "$LOGFILE"
 

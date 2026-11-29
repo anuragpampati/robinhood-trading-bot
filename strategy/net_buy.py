@@ -65,8 +65,23 @@ def _obv(df: pd.DataFrame) -> pd.Series:
 
 
 def _consecutive_increasing(series: pd.Series, n: int = 5) -> int:
+    """Length of the *trailing* run of consecutive increases.
+
+    Fixed 2026-11-29: the old `(diff>0).cumprod().sum()` counted increases
+    anywhere in the window (and broke after the first decrease), so a series
+    that rose, fell, then rose once could report a 3+ "streak" it did not
+    have -- feeding false BUY signals. Now count backwards from the end
+    and stop at the first non-increase.
+    """
     s = series.iloc[-n:]
-    return int((s.diff().dropna() > 0).cumprod().sum())
+    diffs = s.diff().dropna()
+    streak = 0
+    for inc in reversed(diffs.tolist()):
+        if inc > 0:
+            streak += 1
+        else:
+            break
+    return streak
 
 
 def _score(sig: NetBuySignal) -> float:

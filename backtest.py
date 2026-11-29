@@ -193,6 +193,9 @@ def run():
                 # figure tied to the original $250, so a STRONG (3/3) signal in a normal
                 # regime can use the whole investable balance.
                 amount = cash - CASH_BUFFER
+                # Per-position cap restored 2026-11-29 -- backtest must match live.
+                from strategy.config import MAX_POSITION_SIZE_USD
+                amount = min(amount, MAX_POSITION_SIZE_USD)
                 if market_bearish_ema:
                     amount *= BEARISH_EMA_SIZE_FRACTION
                 if sig.confidence < 3:

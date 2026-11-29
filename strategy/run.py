@@ -23,13 +23,21 @@ from .config import (
     WATCHLIST, TOTAL_CAPITAL, CASH_BUFFER, TRADEABLE_CAPITAL, MARKET_REGIME_RSI_MIN,
     BEARISH_EMA_SIZE_FRACTION, FIB_TARGETS, SECTOR_GROUPS, MIN_TRADE_SIZE,
 )
-try:
-    from .rl_agent import predict as _rl_predict
-    _RL_LIVE = True
-except Exception:
-    _RL_LIVE = False
+# RL filter REMOVED from the live path 2026-11-29. It was declared disabled
+# 2026-11-06 in CLAUDE.md / equity_prompt.txt after boosted trades showed a
+# 23% win rate vs 67% unboosted, but run.py kept importing rl_agent and
+# publishing rl_action/rl_confidence into signals.json, and the local
+# auto_trade.sh prompt never said to ignore them. Do not re-wire this without
+# a retrained, validated model and an explicit human decision. The JSON
+# fields are still emitted (always null) for dashboard compatibility.
+_RL_LIVE = False
 
-QUICK_MODE = "--quick" in sys.argv
+# Default is now the curated watchlist (--quick). The full-universe scan was
+# backtested at -4.8% vs +5.9% for the watchlist over the same 90d window
+# (CLAUDE.md, 2026-09-15) and was kept only by explicit choice at the time;
+# the 2026-11-29 fix restores the better-tested default. Pass --full to opt
+# back into the S&P 500 + NASDAQ-100 scan.
+QUICK_MODE = "--full" not in sys.argv
 
 # --from-cache <path>: use pre-fetched Robinhood historicals instead of yfinance
 _CACHE_FILE = None
@@ -51,7 +59,7 @@ def run_analysis() -> dict:
     market_open = is_market_open()
     tradeable_window = in_trade_window()
     timestamp = datetime.now(timezone.utc).isoformat()
-    mode = "QUICK (watchlist only)" if QUICK_MODE else "FULL UNIVERSE (S&P 500 + NASDAQ 100)"
+    mode = "QUICK (curated watchlist, default)" if QUICK_MODE else "FULL UNIVERSE (S&P 500 + NASDAQ 100, --full)"
     trading_allowed, halt_reason = check_kill_switch()
 
     print(f"\n{'='*65}")
@@ -231,19 +239,17 @@ def run_analysis() -> dict:
             tag = "STRONG" if both_agree else "MODERATE"
             actionable.append((ticker, merged, price, tag, rs, nb))
 
-    # Also add pure net-buy signals not in watchlist
-    for s in buy_signals[:5]:
-        if s.ticker not in rsi_signals:
-            actionable.append((s.ticker, "BUY", s.price, "NET-BUY", None, s))
+    # (Removed 2026-11-29: a second loop re-appended net-buy-only tickers
+    # that the loop above already added via all_tickers, duplicating them.)
 
-    # No fixed dollar cap (2026-09-27, explicit user decision) -- STRONG uses ~all
-    # investable capital, MODERATE/NET-BUY get half. These are PREVIEW figures only,
-    # computed from TRADEABLE_CAPITAL (TOTAL_CAPITAL - CASH_BUFFER) since this script
-    # has no live account access -- the CCR recomputes from *live* buying_power (Step 3)
-    # before actually sizing an order. See the CLAUDE AGENT INSTRUCTIONS block below,
-    # which spells out the real formula for the agent to use.
-    strong_amt   = TRADEABLE_CAPITAL
-    moderate_amt = max(MIN_TRADE_SIZE, round(TRADEABLE_CAPITAL * 0.5, 2))
+    # Per-position cap restored 2026-11-29 (reverses the 2026-09-27 no-cap
+    # decision, at the user's direction to fix critical defects): no single
+    # position may exceed MAX_POSITION_SIZE_USD, however strong the signal.
+    # Preview figures only -- the executing agent recomputes from *live*
+    # buying_power, applying the same cap (see instructions block below).
+    from .config import MAX_POSITION_SIZE_USD
+    strong_amt   = min(TRADEABLE_CAPITAL, MAX_POSITION_SIZE_USD)
+    moderate_amt = max(MIN_TRADE_SIZE, min(round(TRADEABLE_CAPITAL * 0.5, 2), MAX_POSITION_SIZE_USD))
 
     buy_gate_open = trading_allowed and tradeable_window
 
@@ -333,11 +339,12 @@ def run_analysis() -> dict:
     elif not tradeable_window:
         print("  WITHIN 30 MIN OF OPEN/CLOSE — volatile window, DO NOT place any new BUY orders this cycle.")
     else:
-        print(f"  No fixed dollar cap -- use LIVE buying_power (Step 3), not the ${strong_amt:.0f}/${moderate_amt:.0f}")
-        print(f"  preview above (that's computed from TRADEABLE_CAPITAL, a stale $250 assumption):")
-        print(f"  STRONG BUY  → buy up to (buying_power − ${CASH_BUFFER:.0f} cash buffer) — all available investable capital (both strategies agree)")
-        print(f"  NET-BUY     → buy up to 50% of (buying_power − ${CASH_BUFFER:.0f}) (net buy trend only, strong streak)")
-        print(f"  MODERATE BUY→ buy up to 50% of (buying_power − ${CASH_BUFFER:.0f}) (one strategy)")
+        from .config import MAX_POSITION_SIZE_USD as _CAP
+        print(f"  Per-position cap ${_CAP:.0f} applies to EVERY buy -- use LIVE buying_power (Step 3), not the")
+        print(f"  ${strong_amt:.0f}/${moderate_amt:.0f} preview above (computed from a stale $250 assumption):")
+        print(f"  STRONG BUY  → buy min(buying_power − ${CASH_BUFFER:.0f} cash buffer, ${_CAP:.0f} cap)")
+        print(f"  NET-BUY     → buy min(50% of (buying_power − ${CASH_BUFFER:.0f}), ${_CAP:.0f} cap)")
+        print(f"  MODERATE BUY→ buy min(50% of (buying_power − ${CASH_BUFFER:.0f}), ${_CAP:.0f} cap)")
         print(f"  BEARISH EMA REGIME → halve whatever the above would be (on top of the 3/3-confidence gate)")
     print("  Any SELL on a held position → sell full position immediately (kill switch does not block exits)")
     print("  DO NOT trade if market_open is False.\n")

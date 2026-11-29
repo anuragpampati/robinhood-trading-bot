@@ -9,6 +9,10 @@ IMPORTANT: You MUST complete Steps 5, 6, and 7 on EVERY run, even if no trades w
 pip install -r requirements.txt -q
 python -m strategy.crypto_engine
 ```
+FAIL-CLOSED (added 2026-11-29): if this command errors, or crypto_signals.json's
+timestamp is not from this run, STOP -- do not trade on stale signals. (yfinance
+egress from cloud sandboxes has failed silently before; see the equity outage
+2026-09-15 to 2026-09-21 in CLAUDE.md.)
 This fetches daily OHLCV via yfinance (BTC-USD, ETH-USD, etc.) for the 10-ticker crypto
 watchlist, computes RSI/BB/EMA signals reusing the exact equity signal logic, and writes
 docs/crypto_signals.json + logs/crypto_signals.json. Read the output after it finishes:

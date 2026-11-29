@@ -17,8 +17,9 @@ python3 -c "
 import json
 from strategy.config import WATCHLIST
 from strategy.universe import full_universe
-u = full_universe()
-tickers = list(dict.fromkeys(WATCHLIST + u))
+# 2026-11-29: curated watchlist is the default again (full-universe scan
+# backtested -4.8% vs +5.9% for the watchlist). Use WATCHLIST only.
+tickers = list(WATCHLIST)
 print(json.dumps(tickers))
 "
 ```
@@ -35,7 +36,7 @@ This is ~55-60 tool calls for the full universe. That's expected and fine — wo
 
 ### Step 2c — Run the strategy against the cache
 ```bash
-python -m strategy.run --from-cache logs/rh_historicals_cache.json
+python -m strategy.run --quick --from-cache logs/rh_historicals_cache.json
 ```
 Read logs/latest_signals.json after it finishes. Note: timestamp, market_open, in_trade_window, market_regime, trading_halted, halt_reason, rsi_signals, net_buy_buy_signals, surge_signals, and universe_size (should now be ~503+, not 0 — if it's still 0 or data_map came back mostly empty, say so explicitly in the Step 5 log entry instead of silently proceeding as if signals are trustworthy).
 
@@ -136,8 +137,9 @@ Capital rules (from strategy/config.py -- NO FIXED DOLLAR CAP, changed 2026-09-2
 explicit user decision: "buy as much as you can in the available balance which you think
 can bring up profits, I'll add money whenever I see we are making money"):
 - Keep ≥$50 cash buffer at all times (buying_power − amount ≥ $50 after the trade)
-- Max equity positions: 5 open at once (rarely binds now -- a STRONG buy typically uses
-  ~all investable capital in one shot)
+- HARD PER-POSITION CAP $50 (restored 2026-11-29, reversing the 2026-09-27 no-cap
+  decision at the user's direction): amount = min(tier amount below, $50), always.
+- Max equity positions: 5 open at once
 - Never buy a ticker already held
 - REGIME FILTER A (panic): SPY RSI < 30 → skip all buys except surge/intraday_surge
 - REGIME FILTER B (bearish_ema): confidence must still be 3/3, AND position size is
@@ -147,9 +149,9 @@ Position sizing (replaces the old fixed $50/$25 -- get FRESH buying_power via
 get_portfolio right before this step, don't reuse a number from earlier in the cycle
 since Step 4 SELLs may have changed it):
   investable = buying_power − $50
-  STRONG BUY (both net_buy + rsi agree, confidence≥3)     → amount = investable (all of it)
-  MODERATE BUY / NET-BUY (one strategy only, or conf==2)  → amount = investable × 0.5
-  INTRADAY_SURGE (count≥2) or surge (≥5%)                 → amount = investable × 0.5
+  STRONG BUY (both net_buy + rsi agree, confidence≥3)     → amount = min(investable, $50)
+  MODERATE BUY / NET-BUY (one strategy only, or conf==2)  → amount = min(investable × 0.5, $50)
+  INTRADAY_SURGE (count≥2) or surge (≥5%)                 → amount = min(investable × 0.5, $50)
   If bearish_ema regime: amount = amount × 0.5 (stacks on top of whichever tier above)
   Skip the trade entirely if the resulting amount < $15 (min order size)
 
@@ -160,9 +162,8 @@ Buy priority (first match wins, per ticker):
 4. surge (≥5%)
 
 Skip if: already holding, positions ≥ 5, buying_power − amount < $50, or amount < $15.
-Real-money note: a STRONG BUY can now use most of the account in a single trade --
-concentration risk is intentionally much higher than before (explicit user tradeoff).
-Verify the computed amount against live buying_power one more time immediately before
+Real-money note: the $50 cap is a hard limit -- verify the computed amount against
+live buying_power one more time immediately before
 calling place_equity_order -- this is the step in the whole cycle with the most money on
 the line.
 place_equity_order(account_number=837287598, symbol=<ticker>, side=buy, type=market, time_in_force=gfd, dollar_amount=<amount>)

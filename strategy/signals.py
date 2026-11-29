@@ -148,6 +148,16 @@ def generate_signal(ticker: str, df: pd.DataFrame, market_bearish: bool = False,
         if market_bearish_ema and buy_score < bearish_ema_min_confidence:
             return Signal(ticker, "HOLD", price, rsi_val, trend, bb_pos, buy_score, atr_pct,
                           f"BUY suppressed — bearish EMA regime requires {bearish_ema_min_confidence}/3 confidence, got {buy_score}/3")
+        # Own-trend guard (added 2026-11-29, user's "adapt to a better
+        # strategy" direction): the Nov 6 live audit found 26 of 32 buys
+        # (81%) entered tickers whose own EMA trend was already BEARISH --
+        # buying oversold dips in stocks actively falling, the entry type
+        # behind the losing streak. A mean-reversion BUY now requires the
+        # ticker's own trend to be BULLISH or NEUTRAL, never BEARISH.
+        # SPY is exempt (it is the regime anchor, not a dip to catch).
+        if trend == "BEARISH" and ticker != "SPY":
+            return Signal(ticker, "HOLD", price, rsi_val, trend, bb_pos, buy_score, atr_pct,
+                          "BUY suppressed — ticker's own EMA trend is BEARISH (falling knife)")
         return Signal(ticker, "BUY", price, rsi_val, trend, bb_pos,
                       buy_score, atr_pct, " | ".join(buy_reasons))
 
