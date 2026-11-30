@@ -1,3 +1,6 @@
+## 2026-11-30T14:20:00Z
+- SUMMARY: Market CLOSED (pre-market). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 1 RSI SELL (WMT overbought, not held). Net-buy BUYs: 0. Net-buy SELLs: 10 (NVDA,CRWV,INTC,IREN,CIFR+5) — none held. Surge: 0. CB: daily 0.00%/weekly 0.00% OK (new day+week). Acct=$222.60. BP=$222.60. Positions=0. Universe=103.
+
 ## 2026-11-27T20:14:29Z
 - SUMMARY: Market CLOSED (after hours). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 73 RSI SELLs (overbought, none held). Net-buy BUYs: 5 (VTRS,DHR,NWS,TMO,TDY) — blocked by closed market. Net-buy SELLs: 5 (FDXF,AME,VRT,IRM,MNST) — none held. Surge: 1 (ES +2709%). CB: daily +0.10%/weekly +0.15% OK. Acct=$222.60. BP=$179.19. Positions=0. Universe=503.
 
