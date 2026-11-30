@@ -1,3 +1,6 @@
+## 2026-11-30T15:16:38Z
+- SUMMARY: Market OPEN (10:16 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema regime (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surges). RSI SELLs: 5 (ASTS,CAT,FTNT,PANW,PCG — none held). Net-buy SELLs: 10 (MBLY,BAC,IREN,TSM,BE+5 — none held). Surge: 0. CB: daily 0.00%/weekly 0.00% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached (103 in signals).
+
 ## 2026-11-30T14:20:00Z
 - SUMMARY: Market CLOSED (pre-market). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 1 RSI SELL (WMT overbought, not held). Net-buy BUYs: 0. Net-buy SELLs: 10 (NVDA,CRWV,INTC,IREN,CIFR+5) — none held. Surge: 0. CB: daily 0.00%/weekly 0.00% OK (new day+week). Acct=$222.60. BP=$222.60. Positions=0. Universe=103.
 
