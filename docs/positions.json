@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T15:16:38Z",
-  "buying_power": 222.60,
+  "updated_at": "2026-11-30T16:17:47Z",
+  "buying_power": 222.6,
   "market_regime": "bearish_ema",
-  "account_value": 222.60,
+  "account_value": 222.6,
   "peak_value": 249.0,
-  "day_start_value": 222.60,
+  "day_start_value": 222.6,
   "day_start_date": "2026-11-30",
-  "week_start_value": 222.60,
+  "week_start_value": 222.6,
   "week_start_date": "2026-11-30",
   "trading_enabled": true,
-  "kill_switch_pct": 0.20,
+  "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
-    "2026-11-30T15:16Z Market OPEN (10:16 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
-    "2026-11-30T14:20Z Market CLOSED (pre-market). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 1 RSI SELL (WMT overbought, not held). Net-buy BUYs: 0. Net-buy SELLs: 10 (NVDA,CRWV,INTC+7) — none held. CB: daily 0%/weekly 0% OK (new day+week). Acct=$222.60. BP=$222.60. Positions=0. Universe=103.",
-    "2026-11-27T20:14Z Market CLOSED (after hours). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 73 RSI SELLs (none held). Net-buy BUYs: 5 (VTRS,DHR,NWS,TMO,TDY). Surge: 1 (ES). CB: daily +0.10%/weekly +0.15% OK. Acct=$222.60. BP=$179.19. Positions=0. Universe=503."
+    "2026-11-30T16:17Z Market OPEN (11:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf\u22653 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
+    "2026-11-30T15:16Z Market OPEN (10:16 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf\u22653 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
+    "2026-11-30T14:20Z Market CLOSED (pre-market). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 1 RSI SELL (WMT overbought, not held). Net-buy BUYs: 0. Net-buy SELLs: 10 (NVDA,CRWV,INTC+7) \u2014 none held. CB: daily 0%/weekly 0% OK (new day+week). Acct=$222.60. BP=$222.60. Positions=0. Universe=103."
   ]
 }
