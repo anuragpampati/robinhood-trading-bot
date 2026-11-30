@@ -1,3 +1,6 @@
+## 2026-11-30T18:18:03Z
+- SUMMARY: Market OPEN (13:17 ET). bearish_ema regime (SPY $733.84 < EMA200 $744.10). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surge signals: EQIX count=2 (INTRADAY candidate, BUT 106% buy_surge_pct is data artifact — actual daily change only +2.2%), GS/COHR/GEV count=1 (not yet ≥2). CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached.
+
 ## 2026-11-30T17:17:00Z
 - SUMMARY: Market OPEN (12:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema regime (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 intraday surges [IREN/EQIX/AEHR at count=1, need 2]). RSI SELLs conf≥2: 15 (ASTS,AUR,IONQ,COHR,ARE+10 — none held). Net-buy SELLs: 10 (TGT,JNJ,WMT,ISRG,MSFT+5 — none held). Surge first-seen: IREN,EQIX,AEHR. CB: daily 0.00%/weekly 0.00% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached (103 in signals).
 ## 2026-11-30T16:17:47Z
