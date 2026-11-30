@@ -1,3 +1,6 @@
+## 2026-11-30T20:18:42Z
+- SUMMARY: Market OPEN (15:14 ET). bearish_ema regime (SPY $732.83 < EMA200 $744.07, RSI=61.4). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Intraday surge candidates: COHR count=3 (RSI=69.1 near-overbought + BB=ABOVE_BAND → skipped), MRVL count=2 (BB=ABOVE_BAND → skipped). New surges (count=1): IREN/TGT/EQIX/GEV/ISRG/GOOGL/CRM/MRNA/SBUX. Net-buy SELLs (not held): MSFT/AEHR/GS/AAOI/ASML/LRCX/TSM/NBIS/AMAT/BE. CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached (543 symbols fetched via RH historicals).
+
 ## 2026-11-30T18:18:03Z
 - SUMMARY: Market OPEN (13:17 ET). bearish_ema regime (SPY $733.84 < EMA200 $744.10). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surge signals: EQIX count=2 (INTRADAY candidate, BUT 106% buy_surge_pct is data artifact — actual daily change only +2.2%), GS/COHR/GEV count=1 (not yet ≥2). CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached.
 
