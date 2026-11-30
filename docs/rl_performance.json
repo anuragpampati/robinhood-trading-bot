@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-30",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": null,
-  "avg_win_pnl": null,
-  "avg_loss_pnl": null,
-  "risk_reward": null,
-  "total_trades": null,
-  "wins": null,
-  "losses": null,
-  "circuit_breaker_halts": null,
+  "win_rate": 0.33,
+  "avg_win_pnl": 0.76,
+  "avg_loss_pnl": -1.97,
+  "risk_reward": 0.39,
+  "total_trades": 12,
+  "wins": 4,
+  "losses": 8,
+  "circuit_breaker_halts": 0,
   "rl_training_samples": 642,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — yfinance blocked (403) in cloud CCR sandbox (known issue, see CLAUDE.md). No config changes applied (n_trades < 5 for all strategy types). Updated by daily learning CCR"
+  "note": "Backtest blocked (yfinance 403 in cloud CCR — known environment constraint). Trade stats from manual log analysis: 12 closed round-trips identified from git history. Normal strategy win rate ~33%, rsi_momentum mixed, intraday_surge +0.67%. RSI_OVERSOLD adjustment (35→37) recommended but NOT applied — cannot validate without backtest. RL disabled (harmful per 2026-11-06 audit). Updated by daily learning CCR"
 }

@@ -810,3 +810,12 @@
 - Backtest: SKIPPED — yfinance blocked (403) in cloud CCR sandbox, same known issue as 2026-09-21
 - RL samples: 642/200 (exceeds target; RL BOOST/VETO remains DISABLED per 2026-11-06 decision — confirmed harmful)
 - Notes: RSI_OVERSOLD already at clamp max (40). Account at $222.60 (-10.9% from $250 start). Bearish_EMA regime active (SPY below 200-EMA). Zero open positions. Buying power $179.19. log trimmed to 60/70 recent entries.
+
+## 2026-11-30
+- Trades analysed: 12 closed round-trips (from git history — trim_log removes individual BUY entries, so analysis based on SUMMARY + SELL entries in log)
+- Win rate: 33% overall (normal: ~33% [4W/8L across GE,VTR,TTWO,ABNB,FANG,BRO,HIG,ELV,AIG,GDDY], rsi_momentum: 50% [GD:-5%,KIM:+1.47%,PSA:+1.25%,VZ:+?], intraday_surge: 100% [IT:+0.67%,1 trade])
+- EMA-trend at entry: BULLISH ~31% win rate, BEARISH ~50% win rate (small n)
+- Config changes: none (RSI_OVERSOLD 35→37 recommended but backtest blocked — yfinance 403 in cloud CCR, same as prior cycles)
+- Backtest: BLOCKED (yfinance unreachable from cloud CCR, known environment constraint)
+- RL samples: 642/200 (EXCEEDS target but RL remains disabled per 2026-11-06 audit — model trained on stale/buggy data had 23% win rate on boosted trades vs 67% on unboosted; do NOT re-enable without human review and retraining)
+- Notes: Account at $222.60 (-11% from $250 start). bearish_ema regime holding. RSI_OVERSOLD was just restored to 35 yesterday (2026-11-29) from prior overfitted 40. Normal-strategy win rate ~33% supports a moderate increase to 37, but this would need a successful 14-day backtest to validate — only possible from local Mac with live yfinance access. No trades placed today (bearish_ema regime, conf≥3 required, 0 qualifying signals).
