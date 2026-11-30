@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:17:47Z",
+  "updated_at": "2026-11-30T17:17:00Z",
   "buying_power": 222.6,
   "market_regime": "bearish_ema",
   "account_value": 222.6,
@@ -14,8 +14,8 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
-    "2026-11-30T16:17Z Market OPEN (11:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf\u22653 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
-    "2026-11-30T15:16Z Market OPEN (10:16 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf\u22653 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
-    "2026-11-30T14:20Z Market CLOSED (pre-market). 0 SELLs (no positions). 0 BUYs (market closed). Regime: bearish_ema. 0 RSI BUYs; 1 RSI SELL (WMT overbought, not held). Net-buy BUYs: 0. Net-buy SELLs: 10 (NVDA,CRWV,INTC+7) \u2014 none held. CB: daily 0%/weekly 0% OK (new day+week). Acct=$222.60. BP=$222.60. Positions=0. Universe=103."
+    "2026-11-30T17:17Z Market OPEN (12:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 intraday surges). Surges first-seen: IREN/EQIX/AEHR (count=1). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
+    "2026-11-30T16:17Z Market OPEN (11:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached.",
+    "2026-11-30T15:16Z Market OPEN (10:16 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surges: 0. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached."
   ]
 }

@@ -1,3 +1,5 @@
+## 2026-11-30T17:17:00Z
+- SUMMARY: Market OPEN (12:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema regime (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 intraday surges [IREN/EQIX/AEHR at count=1, need 2]). RSI SELLs conf≥2: 15 (ASTS,AUR,IONQ,COHR,ARE+10 — none held). Net-buy SELLs: 10 (TGT,JNJ,WMT,ISRG,MSFT+5 — none held). Surge first-seen: IREN,EQIX,AEHR. CB: daily 0.00%/weekly 0.00% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached (103 in signals).
 ## 2026-11-30T16:17:47Z
 - SUMMARY: Market OPEN (11:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema regime (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surges). RSI SELLs conf≥2: 16 (DIS,CAT,ARES,AXON,FTNT+11 — none held). Net-buy SELLs: 10 (WFC,JNJ,WMT,BAC,IREN+5 — none held). Surge: 0. CB: daily 0.00%/weekly 0.00% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=543 cached (103 in signals).
 ## 2026-11-30T15:16:38Z
