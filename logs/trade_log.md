@@ -1,3 +1,6 @@
+## 2026-12-01T16:16:11Z
+- SUMMARY: Market OPEN (11:16 ET). bearish_ema (SPY RSI=65.8, EMA=BULLISH, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=43 overbought tickers (none held). Net-buy SELLs=2 (LAZR,F — none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 (543 symbols cached).
+
 ## 2026-12-01T14:17:11Z
 - SUMMARY: Market CLOSED. bearish_ema regime (SPY below 200-EMA). Kill switch: trading_enabled=true. 0 SELLs (no positions). 0 BUYs (market closed). Net BUY signals (not acted on — market closed): CVS/TECH/ATO/ACGL. Net SELL signals (not acted on — no positions): 10 tickers. 0 RSI BUY/SELL signals. 0 surge signals. CB: daily 0%/weekly 0% OK (new day+week Mon). Acct=$222.60. BP=$222.60. Positions=0. Universe=503 (543 symbols fetched via RH historicals).
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:18:00Z",
+  "updated_at": "2026-12-01T16:16:11Z",
   "buying_power": 222.6,
   "market_regime": "bearish_ema",
   "account_value": 222.6,
@@ -14,8 +14,8 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-01T16:16Z Market OPEN (11:16 ET). bearish_ema (SPY RSI=65.8, EMA=BULLISH, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=43 overbought (none held). Net-buy SELLs=2 (none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 (543 cached).",
     "2026-12-01T15:18Z Market OPEN (10:18 ET). bearish_ema (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs). Net-buy BUYs (10) blocked by regime. Surge tracker: 16 new count=1 tickers (no count≥2). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=503.",
-    "2026-12-01T14:17Z Market CLOSED. bearish_ema (SPY below 200-EMA). 0 SELLs (no positions). 0 BUYs (market closed). Net BUY candidates: CVS/TECH/ATO/ACGL (not acted on). CB: daily 0%/weekly 0% OK (new Mon week). Acct=$222.60. BP=$222.60. Positions=0. Universe=503.",
-    "2026-11-30T20:18Z Market OPEN (15:14 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). COHR count=3 RSI=69/BB above band → skipped. MRVL count=2 BB above band → skipped. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached."
+    "2026-12-01T14:17Z Market CLOSED. bearish_ema (SPY below 200-EMA). 0 SELLs (no positions). 0 BUYs (market closed). Net BUY candidates: CVS/TECH/ATO/ACGL (not acted on). CB: daily 0%/weekly 0% OK (new Mon week). Acct=$222.60. BP=$222.60. Positions=0. Universe=503."
   ]
 }
