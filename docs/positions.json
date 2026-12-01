@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T20:18:42Z",
+  "updated_at": "2026-12-01T14:17:11Z",
   "buying_power": 222.6,
   "market_regime": "bearish_ema",
   "account_value": 222.6,
   "peak_value": 249.0,
   "day_start_value": 222.6,
-  "day_start_date": "2026-11-30",
+  "day_start_date": "2026-12-01",
   "week_start_value": 222.6,
-  "week_start_date": "2026-11-30",
+  "week_start_date": "2026-12-01",
   "trading_enabled": true,
   "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-01T14:17Z Market CLOSED. bearish_ema (SPY below 200-EMA). 0 SELLs (no positions). 0 BUYs (market closed). Net BUY candidates: CVS/TECH/ATO/ACGL (not acted on). CB: daily 0%/weekly 0% OK (new Mon week). Acct=$222.60. BP=$222.60. Positions=0. Universe=503.",
     "2026-11-30T20:18Z Market OPEN (15:14 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). COHR count=3 RSI=69/BB above band → skipped. MRVL count=2 BB above band → skipped. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached.",
-    "2026-11-30T19:16Z Market OPEN (14:15 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). COHR intraday_surge count=2 but RSI=70 overbought/ATR=3.2% too high → skipped. Surge first-seen: HSY/SBAC/ACN/VRSN/FOXA/FOX/FFIV/WDC/PFE/MRVL/TSLA/DDOG/AME/MU (count=1). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=503 cached.",
-    "2026-11-30T18:18Z Market OPEN (13:17 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Surge signals: EQIX count=2 (INTRADAY candidate, BUT 106% buy_surge_pct is data artifact — actual daily change only +2.2%), GS/COHR/GEV count=1 (not yet ≥2). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached."
+    "2026-11-30T19:16Z Market OPEN (14:15 ET). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). COHR intraday_surge count=2 but RSI=70 overbought/ATR=3.2% too high → skipped. Surge first-seen: HSY/SBAC/ACN/VRSN/FOXA/FOX/FFIV/WDC/PFE/MRVL/TSLA/DDOG/AME/MU (count=1). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=503 cached."
   ]
 }
