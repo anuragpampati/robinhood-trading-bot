@@ -1,3 +1,6 @@
+## 2026-12-01T20:17:55Z
+- SUMMARY: Market OPEN (15:17 ET). bearish_ema (SPY $739.20 < EMA200 $744.54). 0 SELLs (ASTS/MRVL/VRT/ONDS all <3h held, no stop/take-profit triggers). 0 BUYs: 0 RSI buys, 0 net-buy buys, 0 intraday_surge (TSM/EQIX/MRCY/GS/BE all count=1). Surge ≥5%: BE +19.65% intraday qualifies but amount=$13.65 < $15 minimum (bearish_ema halved twice: investable×0.25=$54.61×0.25=$13.65). CB: daily -0.02%/weekly -0.02% OK. Acct=$222.55. BP=$104.61. Positions=4. Universe=103 (543 cached).
+
 ## 2026-12-01T19:19:00Z
 - Action   : BUY ONDS
 - Price    : $4.36
