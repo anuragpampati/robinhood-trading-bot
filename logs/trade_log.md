@@ -1,3 +1,6 @@
+## 2026-12-01T17:23:45Z
+- SUMMARY: Market OPEN (12:23 ET). bearish_ema (SPY $737.75 RSI=64.5, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=54 overbought (none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=484 cached (103 in signals).
+
 ## 2026-12-01T16:16:11Z
 - SUMMARY: Market OPEN (11:16 ET). bearish_ema (SPY RSI=65.8, EMA=BULLISH, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=43 overbought tickers (none held). Net-buy SELLs=2 (LAZR,F — none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 (543 symbols cached).
 
