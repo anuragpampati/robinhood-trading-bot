@@ -1,3 +1,6 @@
+## 2026-12-01T15:18:00Z
+- SUMMARY: Market OPEN (10:18 ET). bearish_ema regime (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 RSI BUY+net-buy combos). Net-buy BUYs (10, blocked by regime): VTRS/HSY/CVS/CNC/ACN/VRSN/FOXA/LHX/FOX and others. Surge tracker: 16 new count=1 tickers for Dec-01 (no count≥2 intraday candidates yet). CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=503 (502 symbols cached via RH historicals).
+
 ## 2026-11-30T20:18:42Z
 - SUMMARY: Market OPEN (15:14 ET). bearish_ema regime (SPY $732.83 < EMA200 $744.07, RSI=61.4). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Intraday surge candidates: COHR count=3 (RSI=69.1 near-overbought + BB=ABOVE_BAND → skipped), MRVL count=2 (BB=ABOVE_BAND → skipped). New surges (count=1): IREN/TGT/EQIX/GEV/ISRG/GOOGL/CRM/MRNA/SBUX. Net-buy SELLs (not held): MSFT/AEHR/GS/AAOI/ASML/LRCX/TSM/NBIS/AMAT/BE. CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached (543 symbols fetched via RH historicals).
 
