@@ -1,3 +1,47 @@
+## 2026-12-01T19:19:00Z
+- Action   : BUY ONDS
+- Price    : $4.36
+- Amount   : $18.21 | Shares: 4.179193
+- RSI      : 61.4 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null
+- Stop     : $4.19 (ATR trail, 2×2%) | Target: $4.80 (+10%)
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy vol surge +82.1% vs prior day (10.9M net buy). Price +6.5% intraday ($4.08→$4.37). bearish_ema halved size (investable×0.5×0.5=$18.21). Tier-4 surge. RSI=61.4 HOLD, EMA BULLISH.
+
+## 2026-12-01T19:18:39Z
+- Action   : BUY VRT
+- Price    : $202.28
+- Amount   : $24.27 | Shares: 0.119985
+- RSI      : 72.8 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null
+- Stop     : $194.19 (ATR trail, 2×2%) | Target: $222.51 (+10%)
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy vol surge +40.4% vs prior day (1.1M net buy). Price +7.8% intraday ($187.74→$202.28). bearish_ema halved size (investable×0.5×0.5=$24.27). Tier-4 surge. NOTE: RSI signal=SELL conf=2 (overbought) — bought on surge volume basis; expect RSI-based exit rule to apply in next cycle (3h+ rule).
+
+## 2026-12-01T18:20:30Z
+- Action   : BUY MRVL
+- Price    : $153.11
+- Amount   : $32.36 | Shares: 0.211351
+- RSI      : 55.4 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null
+- Stop     : $146.96 (ATR trail, 2×2%) | Target: $168.42 (+10%)
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy vol surge +30.9% vs prior day, +5.7% intraday. bearish_ema halved size. Tier-4 surge. (Logged late — from prior cycle record.)
+
+## 2026-12-01T18:19:53Z
+- Action   : BUY ASTS
+- Price    : $30.07
+- Amount   : $43.15 | Shares: 1.434985
+- RSI      : 55.5 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null
+- Stop     : $28.87 (ATR trail, 2×2%) | Target: $33.08 (+10%)
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy vol surge +115% vs prior day, +5.1% intraday. bearish_ema halved size. Tier-4 surge. (Logged late — from prior cycle record.)
+
 ## 2026-12-01T17:23:45Z
 - SUMMARY: Market OPEN (12:23 ET). bearish_ema (SPY $737.75 RSI=64.5, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=54 overbought (none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=484 cached (103 in signals).
 
