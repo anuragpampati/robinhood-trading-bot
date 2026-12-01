@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T17:23:45Z",
-  "buying_power": 222.6,
+  "updated_at": "2026-12-01T18:20:30Z",
+  "buying_power": 147.09,
   "market_regime": "bearish_ema",
   "account_value": 222.6,
   "peak_value": 249.0,
@@ -9,14 +9,43 @@
   "week_start_value": 222.6,
   "week_start_date": "2026-12-01",
   "trading_enabled": true,
-  "kill_switch_pct": 0.2,
+  "kill_switch_pct": 0.20,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
-  "positions": [],
+  "positions": [
+    {
+      "ticker": "ASTS",
+      "quantity": 1.43498,
+      "avg_cost": 30.07,
+      "current_price": 30.07,
+      "pnl_pct": 0.0,
+      "value": 43.15,
+      "entry_atr_pct": 0.02,
+      "entry_time": "2026-12-01T18:19:53Z",
+      "trail_stop": 28.87,
+      "take_profit": 33.08,
+      "strategy": "surge",
+      "sell_date": "2026-12-02"
+    },
+    {
+      "ticker": "MRVL",
+      "quantity": 0.21139,
+      "avg_cost": 153.08,
+      "current_price": 153.16,
+      "pnl_pct": 0.05,
+      "value": 32.37,
+      "entry_atr_pct": 0.02,
+      "entry_time": "2026-12-01T18:20:01Z",
+      "trail_stop": 146.96,
+      "take_profit": 168.39,
+      "strategy": "surge",
+      "sell_date": "2026-12-02"
+    }
+  ],
   "last_actions": [
+    "2026-12-01T18:20Z Market OPEN (13:20 ET). bearish_ema (SPY $738.10 < EMA200 $744.51). 0 SELLs (no positions). 2 BUYs: ASTS $43.15 surge (+115% buy vol, +5.1% intraday), MRVL $32.36 surge (+30.9% buy vol, +5.7% intraday). Both surge trades (count=1 tracker, tier-4 priority). bearish_ema halved size. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$147.09. Positions=2. Universe=103 cached.",
     "2026-12-01T17:23Z Market OPEN (12:23 ET). bearish_ema (SPY $737.75 RSI=64.5, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=54 overbought (none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=484 cached.",
     "2026-12-01T16:16Z Market OPEN (11:16 ET). bearish_ema (SPY RSI=65.8, EMA=BULLISH, below 200-EMA). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs, 0 surge). RSI SELLs=43 overbought (none held). Net-buy SELLs=2 (none held). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 (543 cached).",
-    "2026-12-01T15:18Z Market OPEN (10:18 ET). bearish_ema (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs). Net-buy BUYs (10) blocked by regime. Surge tracker: 16 new count=1 tickers (no count≥2). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=503.",
-    "2026-12-01T14:17Z Market CLOSED. bearish_ema (SPY below 200-EMA). 0 SELLs (no positions). 0 BUYs (market closed). Net BUY candidates: CVS/TECH/ATO/ACGL (not acted on). CB: daily 0%/weekly 0% OK (new Mon week). Acct=$222.60. BP=$222.60. Positions=0. Universe=503."
+    "2026-12-01T15:18Z Market OPEN (10:18 ET). bearish_ema (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs). Net-buy BUYs (10) blocked by regime. Surge tracker: 16 new count=1 tickers (no count≥2). CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$222.60. Positions=0. Universe=503."
   ]
 }

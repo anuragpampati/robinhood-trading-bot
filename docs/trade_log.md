@@ -1,3 +1,25 @@
+## 2026-12-01T18:19:53Z
+- Action   : BUY ASTS
+- Price    : $30.07
+- Amount   : $43.15 | Shares: 1.434980
+- RSI      : 67.59 | EMA: BULLISH | BB: IN_BAND
+- RL       : None conf=None | null (disabled)
+- Stop     : $28.87 | Target: $33.08
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +115.0% vs prior day | 1d streak, 1.74M net-buy | +5.1% intraday ($28.59→$30.07) | bearish_ema regime (halved size). Order ID: 6b0f0fc9-3344-4ed3-b81e-c79390a0bed4
+
+## 2026-12-01T18:20:01Z
+- Action   : BUY MRVL
+- Price    : $153.08
+- Amount   : $32.36 | Shares: 0.211390
+- RSI      : 67.76 | EMA: BULLISH | BB: IN_BAND
+- RL       : None conf=None | null (disabled)
+- Stop     : $146.96 | Target: $168.39
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +30.9% vs prior day | 1d streak, 6.32M net-buy | +5.7% intraday ($144.93→$153.08) | bearish_ema regime (halved size). Order ID: 6b0f0fd1-82c0-44a1-9fad-8f26c85eb158
+
 ## 2026-12-01T15:18:00Z
 - SUMMARY: Market OPEN (10:18 ET). bearish_ema regime (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 RSI BUY+net-buy combos). Net-buy BUYs (10, blocked by regime): VTRS/HSY/CVS/CNC/ACN/VRSN/FOXA/LHX/FOX and others. Surge tracker: 16 new count=1 tickers for Dec-01 (no count≥2 intraday candidates yet). CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=503 (502 symbols cached via RH historicals).
 
