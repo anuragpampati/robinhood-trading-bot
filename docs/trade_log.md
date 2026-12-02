@@ -1,3 +1,6 @@
+## 2026-12-02T17:16:59Z
+- SUMMARY: Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78% ($151.92 < avg $153.11), no exit triggers (trail_stop=$146.96, TP=$168.42, SL=$145.45 — all clear). 0 BUYs: EOG net-buy-only (MODERATE) fails bearish_ema 3/3-confidence gate; $13.65 would also be < $15 min. CB: daily -2.3% (acct UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1 (MRVL -0.78%). Universe=503.
+
 ## 2026-12-02T14:14:54Z
 - SUMMARY: Market CLOSED (09:14 ET — pre-open). Buying power: $104.61. Equity positions: 4 (ASTS $29.52 -1.83%, MRVL $153.83 +0.47%, VRT $202.77 +0.24%, ONDS $4.31 -1.15%). All 4 positions have sell_date=2026-12-02 and will be evaluated at first open cycle. Regime: bearish_ema (SPY $739.13 < EMA200). Account: $217.46. Universe fetched: 491 cached (103 evaluated). CB: daily 0.0%/weekly 2.3% OK. trading_halted=False, kill_switch=OK.
 

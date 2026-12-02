@@ -1,3 +1,6 @@
+## 2026-12-02T17:16:59Z
+- SUMMARY: Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78% ($151.92 < avg $153.11), no exit triggers. 0 BUYs: EOG net-buy-only fails bearish_ema 3/3-confidence gate. CB: daily -2.3% (UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1 (MRVL). Universe=503.
+
 ## 2026-12-02T16:16:11Z
 - Action   : SELL ONDS
 - Price    : $4.415
