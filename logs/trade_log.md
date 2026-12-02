@@ -1,3 +1,17 @@
+## 2026-12-02T18:19:56Z
+- Action   : SELL MRVL
+- Price    : $153.945
+- Amount   : $32.54 | Shares: 0.211351
+- RSI      : 64.4 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $146.96 (ATR trail) | Target was: $168.42
+- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
+- Regime   : bearish_ema
+- Reason   : Surge sell_date=today, current $153.945 > avg_cost $153.11 (+0.55%). Surge date exit.
+
+## 2026-12-02T18:19:56Z (cycle summary)
+- SUMMARY: Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. 0 surge signals. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503 (542 cached).
+
 ## 2026-12-02T17:16:59Z
 - SUMMARY: Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78% ($151.92 < avg $153.11), no exit triggers. 0 BUYs: EOG net-buy-only fails bearish_ema 3/3-confidence gate. CB: daily -2.3% (UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1 (MRVL). Universe=503.
 
