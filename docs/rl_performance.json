@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": null,
-  "avg_win_pnl": null,
-  "avg_loss_pnl": null,
-  "risk_reward": null,
-  "total_trades": null,
-  "wins": null,
-  "losses": null,
+  "win_rate": 0.33,
+  "avg_win_pnl": 0.76,
+  "avg_loss_pnl": -1.97,
+  "risk_reward": 0.39,
+  "total_trades": 12,
+  "wins": 4,
+  "losses": 8,
   "circuit_breaker_halts": 0,
-  "rl_training_samples": 642,
+  "rl_training_samples": 647,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — yfinance blocked in CCR sandbox (documented in CLAUDE.md). No config changes proposed (RSI_OVERSOLD just restored 2026-11-29; momentum signal unwired; n<3 for surge). Live trade analysis: 11 normal trades, 36% win rate, avg_pnl -0.47%. RL disabled per CLAUDE.md (harmful per 2026-11-06 audit). Updated by daily learning CCR"
+  "note": "Backtest blocked (yfinance 403 in cloud CCR — known environment constraint). Trade stats from manual log analysis: 12 closed round-trips; 33% win rate; surge 75% wr +0.44% avg, normal-RSI 25% wr -1.01% avg, net_buy 67% wr +0.44% avg. NO_CHANGE to thresholds (n<5 for RSI_OVERSOLD adjustment, momentum unwired). RL disabled (harmful per 2026-11-06 audit). Updated by daily learning CCR"
 }
