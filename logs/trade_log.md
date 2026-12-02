@@ -1,3 +1,17 @@
+## 2026-12-02T15:17:23Z
+- Action   : SELL VRT
+- Price    : $201.77
+- Amount   : $24.21 | Shares: 0.119985
+- RSI      : 72.27 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $194.19 (ATR trail) | Target was: $222.51
+- Strategy : surge | Sell date: 2026-12-02 (RSI signal override)
+- Regime   : bearish_ema
+- Reason   : RSI overbought 72.3 | price above BB upper band | sell_date=today | conf=2 ≥ 2 | held ~20h
+
+## 2026-12-02T15:17:23Z (cycle summary)
+- SUMMARY: Market OPEN (10:17 ET). bearish_ema (SPY $739.13 < EMA200 $744.70). 1 SELL: VRT RSI-overbought (RSI=72.27, ABOVE_BAND, conf=2). 0 BUYs: 0 RSI buys, 0 net buys. Surge tracker: TSM (count=1, 536% buy vol surge), DELL (count=1, 163% buy vol surge) — both count<2, no trade. ASTS/MRVL/ONDS: all surge sell_date=today but price below avg_cost (surge exit requires profit), no stop/take-profit. CB: daily -1.6%/weekly +0.75% OK. Acct=$220.93. BP=$104.61 (VRT proceeds settling). Positions=3. Universe=103 (541 cached).
+
 ## 2026-12-01T20:17:55Z
 - SUMMARY: Market OPEN (15:17 ET). bearish_ema (SPY $739.20 < EMA200 $744.54). 0 SELLs (ASTS/MRVL/VRT/ONDS all <3h held, no stop/take-profit triggers). 0 BUYs: 0 RSI buys, 0 net-buy buys, 0 intraday_surge (TSM/EQIX/MRCY/GS/BE all count=1). Surge ≥5%: BE +19.65% intraday qualifies but amount=$13.65 < $15 minimum (bearish_ema halved twice: investable×0.25=$54.61×0.25=$13.65). CB: daily -0.02%/weekly -0.02% OK. Acct=$222.55. BP=$104.61. Positions=4. Universe=103 (543 cached).
 

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T14:14:54Z",
+  "updated_at": "2026-12-02T15:17:23Z",
   "buying_power": 104.61,
   "market_regime": "bearish_ema",
-  "account_value": 217.46,
+  "account_value": 220.93,
   "peak_value": 249.0,
   "day_start_value": 217.46,
   "day_start_date": "2026-12-02",
@@ -17,9 +17,9 @@
       "ticker": "ASTS",
       "quantity": 1.434985,
       "avg_cost": 30.07,
-      "current_price": 29.52,
-      "pnl_pct": -0.0183,
-      "value": 42.36,
+      "current_price": 29.63,
+      "pnl_pct": -0.0146,
+      "value": 42.52,
       "entry_atr_pct": 0.02,
       "entry_time": "2026-12-01T18:19:53Z",
       "trail_stop": 28.87,
@@ -31,9 +31,9 @@
       "ticker": "MRVL",
       "quantity": 0.211351,
       "avg_cost": 153.11,
-      "current_price": 153.83,
-      "pnl_pct": 0.0047,
-      "value": 32.52,
+      "current_price": 148.43,
+      "pnl_pct": -0.0306,
+      "value": 31.37,
       "entry_atr_pct": 0.02,
       "entry_time": "2026-12-01T18:20:01Z",
       "trail_stop": 146.96,
@@ -42,26 +42,12 @@
       "sell_date": "2026-12-02"
     },
     {
-      "ticker": "VRT",
-      "quantity": 0.119985,
-      "avg_cost": 202.28,
-      "current_price": 202.77,
-      "pnl_pct": 0.0024,
-      "value": 24.33,
-      "entry_atr_pct": 0.019,
-      "entry_time": "2026-12-01T19:18:39Z",
-      "trail_stop": 194.19,
-      "take_profit": 222.51,
-      "strategy": "surge",
-      "sell_date": "2026-12-02"
-    },
-    {
       "ticker": "ONDS",
       "quantity": 4.179193,
       "avg_cost": 4.36,
-      "current_price": 4.31,
-      "pnl_pct": -0.0115,
-      "value": 18.01,
+      "current_price": 4.358,
+      "pnl_pct": -0.0005,
+      "value": 18.21,
       "entry_atr_pct": 0.0255,
       "entry_time": "2026-12-01T19:18:45Z",
       "trail_stop": 4.19,
@@ -71,9 +57,9 @@
     }
   ],
   "last_actions": [
+    "2026-12-02T15:17Z Market OPEN (10:17 ET). bearish_ema (SPY $739.13 < EMA200). 1 SELL: VRT $201.77 (RSI=72.27 overbought, conf=2, ABOVE_BAND, surge sell_date=today). 0 BUYs: no RSI/net-buy signals; TSM/DELL surge count=1 (need 2). CB: daily -1.6%/weekly +0.75% OK. Acct=$220.93. BP=$104.61. Positions=3.",
     "2026-12-02T14:14Z Market CLOSED (09:14 ET pre-open). bearish_ema (SPY $739.13 < EMA200). No trades (market closed). 4 positions with sell_date=today pending open: ASTS -1.83%, MRVL +0.47%, VRT +0.24%, ONDS -1.15%. CB: daily 0.0%/weekly 2.3% OK. Acct=$217.46. BP=$104.61.",
     "2026-12-01T20:17Z Market OPEN (15:17 ET). bearish_ema (SPY $739.20 < EMA200 $744.54). 0 SELLs (all <3h held). 0 BUYs: 0 RSI, 0 net-buy, 0 intraday_surge, 1 surge≥5% (BE +19.65%) but amount=$13.65 < $15 min. CB: daily/weekly -0.02% OK. Acct=$222.55. BP=$104.61. Positions=4. Universe=103 cached.",
-    "2026-12-01T19:19Z Market OPEN (14:19 ET). bearish_ema (SPY below 200-EMA). 0 SELLs (ASTS/MRVL trail_stop not hit, <3h held). 2 BUYs: VRT $24.27 surge (+40.4% buy vol, +7.8% intraday) [NOTE: RSI=72.8 SELL signal, bought on surge vol basis], ONDS $18.21 surge (+82.1% buy vol, +6.5% intraday). Both tier-4 surge, bearish_ema halved size (investable×0.25). Universe=103 (note: --from-cache read 543 symbols but universe_size=103 in signals). CB: daily -0%/weekly 0% OK. Acct=$222.91. BP=$104.61. Positions=4.",
-    "2026-12-01T18:20Z Market OPEN (13:20 ET). bearish_ema (SPY $738.10 < EMA200 $744.51). 0 SELLs (no positions). 2 BUYs: ASTS $43.15 surge (+115% buy vol, +5.1% intraday), MRVL $32.36 surge (+30.9% buy vol, +5.7% intraday). Both surge trades (count=1 tracker, tier-4 priority). bearish_ema halved size. CB: daily 0%/weekly 0% OK. Acct=$222.60. BP=$147.09. Positions=2. Universe=103 cached."
+    "2026-12-01T19:19Z Market OPEN (14:19 ET). bearish_ema (SPY below 200-EMA). 0 SELLs. 2 BUYs: VRT $24.27 surge, ONDS $18.21 surge. Both tier-4 surge, bearish_ema halved size. Acct=$222.91. BP=$104.61. Positions=4."
   ]
 }
