@@ -1,3 +1,28 @@
+## 2026-12-02T16:16:11Z
+- Action   : SELL ONDS
+- Price    : $4.415
+- Amount   : $18.45 | Shares: 4.179193
+- RSI      : 62.6 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $4.19 (ATR trail) | Target was: $4.80
+- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
+- Regime   : bearish_ema
+- Reason   : Surge sell_date=today, current $4.415 > avg_cost $4.36 (+1.26%). Surge date exit.
+
+## 2026-12-02T16:16:08Z
+- Action   : SELL ASTS
+- Price    : $30.125
+- Amount   : $43.24 | Shares: 1.434985
+- RSI      : 66.1 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $28.87 (ATR trail) | Target was: $33.08
+- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
+- Regime   : bearish_ema
+- Reason   : Surge sell_date=today, current $30.125 > avg_cost $30.07 (+0.18%). Surge date exit.
+
+## 2026-12-02T16:16:12Z (cycle summary)
+- SUMMARY: Market OPEN (11:16 ET). bearish_ema (SPY $738.76 < EMA200). 2 SELLs: ASTS surge-date-exit (+0.18%), ONDS surge-date-exit (+1.26%). 0 BUYs: bearish_ema requires 3/3 conf; only EOG net-buy at conf=2 (fails gate). 0 surge signals. Surge tracker cleared (TSM/DELL no longer 10%+ surge). MRVL HOLD (current $150.80 < avg_cost $153.11, no stop/take-profit). CB: daily +2.2%/weekly -0.2% OK. Acct=$222.25. BP=$104.61 (proceeds settling). Positions=1. Universe=503 (541 cached).
+
 ## 2026-12-02T15:17:23Z
 - Action   : SELL VRT
 - Price    : $201.77

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T15:17:23Z",
+  "updated_at": "2026-12-02T16:16:12Z",
   "buying_power": 104.61,
   "market_regime": "bearish_ema",
-  "account_value": 220.93,
+  "account_value": 222.25,
   "peak_value": 249.0,
   "day_start_value": 217.46,
   "day_start_date": "2026-12-02",
@@ -14,52 +14,24 @@
   "disabled_reason": null,
   "positions": [
     {
-      "ticker": "ASTS",
-      "quantity": 1.434985,
-      "avg_cost": 30.07,
-      "current_price": 29.63,
-      "pnl_pct": -0.0146,
-      "value": 42.52,
-      "entry_atr_pct": 0.02,
-      "entry_time": "2026-12-01T18:19:53Z",
-      "trail_stop": 28.87,
-      "take_profit": 33.08,
-      "strategy": "surge",
-      "sell_date": "2026-12-02"
-    },
-    {
       "ticker": "MRVL",
       "quantity": 0.211351,
       "avg_cost": 153.11,
-      "current_price": 148.43,
-      "pnl_pct": -0.0306,
-      "value": 31.37,
+      "current_price": 150.80,
+      "pnl_pct": -0.0151,
+      "value": 31.87,
       "entry_atr_pct": 0.02,
       "entry_time": "2026-12-01T18:20:01Z",
       "trail_stop": 146.96,
       "take_profit": 168.42,
       "strategy": "surge",
       "sell_date": "2026-12-02"
-    },
-    {
-      "ticker": "ONDS",
-      "quantity": 4.179193,
-      "avg_cost": 4.36,
-      "current_price": 4.358,
-      "pnl_pct": -0.0005,
-      "value": 18.21,
-      "entry_atr_pct": 0.0255,
-      "entry_time": "2026-12-01T19:18:45Z",
-      "trail_stop": 4.19,
-      "take_profit": 4.80,
-      "strategy": "surge",
-      "sell_date": "2026-12-02"
     }
   ],
   "last_actions": [
+    "2026-12-02T16:16Z Market OPEN (11:16 ET). bearish_ema (SPY $738.76 < EMA200). 2 SELLs: ASTS surge-date-exit (+0.18%), ONDS surge-date-exit (+1.26%). 0 BUYs: bearish_ema requires 3/3 conf; EOG only at conf=2 (fails). Acct=$222.25. BP=$104.61. Positions=1.",
     "2026-12-02T15:17Z Market OPEN (10:17 ET). bearish_ema (SPY $739.13 < EMA200). 1 SELL: VRT $201.77 (RSI=72.27 overbought, conf=2, ABOVE_BAND, surge sell_date=today). 0 BUYs: no RSI/net-buy signals; TSM/DELL surge count=1 (need 2). CB: daily -1.6%/weekly +0.75% OK. Acct=$220.93. BP=$104.61. Positions=3.",
     "2026-12-02T14:14Z Market CLOSED (09:14 ET pre-open). bearish_ema (SPY $739.13 < EMA200). No trades (market closed). 4 positions with sell_date=today pending open: ASTS -1.83%, MRVL +0.47%, VRT +0.24%, ONDS -1.15%. CB: daily 0.0%/weekly 2.3% OK. Acct=$217.46. BP=$104.61.",
-    "2026-12-01T20:17Z Market OPEN (15:17 ET). bearish_ema (SPY $739.20 < EMA200 $744.54). 0 SELLs (all <3h held). 0 BUYs: 0 RSI, 0 net-buy, 0 intraday_surge, 1 surge≥5% (BE +19.65%) but amount=$13.65 < $15 min. CB: daily/weekly -0.02% OK. Acct=$222.55. BP=$104.61. Positions=4. Universe=103 cached.",
-    "2026-12-01T19:19Z Market OPEN (14:19 ET). bearish_ema (SPY below 200-EMA). 0 SELLs. 2 BUYs: VRT $24.27 surge, ONDS $18.21 surge. Both tier-4 surge, bearish_ema halved size. Acct=$222.91. BP=$104.61. Positions=4."
+    "2026-12-01T20:17Z Market OPEN (15:17 ET). bearish_ema (SPY $739.20 < EMA200 $744.54). 0 SELLs (all <3h held). 0 BUYs: 0 RSI, 0 net-buy, 0 intraday_surge, 1 surge≥5% (BE +19.65%) but amount=$13.65 < $15 min. CB: daily/weekly -0.02% OK. Acct=$222.55. BP=$104.61. Positions=4. Universe=103 cached."
   ]
 }
