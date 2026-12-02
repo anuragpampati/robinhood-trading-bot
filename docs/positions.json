@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:19:56Z",
+  "updated_at": "2026-12-02T19:16:39Z",
   "buying_power": 104.61,
   "market_regime": "bearish_ema",
   "account_value": 222.88,
@@ -14,9 +14,9 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-02T19:16Z Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-conf gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503.",
     "2026-12-02T18:19Z Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0.",
     "2026-12-02T17:16Z Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78%, no exit triggers (trail=$146.96 not hit, TP=$168.42, SL=$145.45). 0 BUYs: EOG net-buy-only fails bearish_ema 3/3-conf gate. CB: daily -2.3% (UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1.",
-    "2026-12-02T16:16Z Market OPEN (11:16 ET). bearish_ema (SPY $738.76 < EMA200). 2 SELLs: ASTS surge-date-exit (+0.18%), ONDS surge-date-exit (+1.26%). 0 BUYs: bearish_ema requires 3/3 conf; EOG only at conf=2 (fails). Acct=$222.25. BP=$104.61. Positions=1.",
-    "2026-12-02T15:17Z Market OPEN (10:17 ET). bearish_ema (SPY $739.13 < EMA200). 1 SELL: VRT $201.77 (RSI=72.27 overbought, conf=2, ABOVE_BAND, surge sell_date=today). 0 BUYs: no RSI/net-buy signals; TSM/DELL surge count=1 (need 2). CB: daily -1.6%/weekly +0.75% OK. Acct=$220.93. BP=$104.61. Positions=3."
+    "2026-12-02T16:16Z Market OPEN (11:16 ET). bearish_ema (SPY $738.76 < EMA200). 2 SELLs: ASTS surge-date-exit (+0.18%), ONDS surge-date-exit (+1.26%). 0 BUYs: bearish_ema requires 3/3 conf; EOG only at conf=2 (fails). Acct=$222.25. BP=$104.61. Positions=1."
   ]
 }
