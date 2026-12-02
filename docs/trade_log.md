@@ -1,3 +1,6 @@
+## 2026-12-02T14:14:54Z
+- SUMMARY: Market CLOSED (09:14 ET — pre-open). Buying power: $104.61. Equity positions: 4 (ASTS $29.52 -1.83%, MRVL $153.83 +0.47%, VRT $202.77 +0.24%, ONDS $4.31 -1.15%). All 4 positions have sell_date=2026-12-02 and will be evaluated at first open cycle. Regime: bearish_ema (SPY $739.13 < EMA200). Account: $217.46. Universe fetched: 491 cached (103 evaluated). CB: daily 0.0%/weekly 2.3% OK. trading_halted=False, kill_switch=OK.
+
 ## 2026-12-01T18:19:53Z
 - Action   : BUY ASTS
 - Price    : $30.07
