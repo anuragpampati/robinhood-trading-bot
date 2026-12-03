@@ -819,3 +819,21 @@
 - Backtest: BLOCKED (yfinance unreachable from cloud CCR, known environment constraint)
 - RL samples: 642/200 (EXCEEDS target but RL remains disabled per 2026-11-06 audit — model trained on stale/buggy data had 23% win rate on boosted trades vs 67% on unboosted; do NOT re-enable without human review and retraining)
 - Notes: Account at $222.60 (-11% from $250 start). bearish_ema regime holding. RSI_OVERSOLD was just restored to 35 yesterday (2026-11-29) from prior overfitted 40. Normal-strategy win rate ~33% supports a moderate increase to 37, but this would need a successful 14-day backtest to validate — only possible from local Mac with live yfinance access. No trades placed today (bearish_ema regime, conf≥3 required, 0 qualifying signals).
+
+## 2026-12-01
+- Trades analysed: 11 normal (closed), 1 surge (VZ closed), 4 surge (open: ASTS/MRVL/VRT/ONDS)
+- Win rate: 36% overall (normal: 36% [4W/7L], momentum: unwired/0 trades, surge: insufficient n)
+- EMA-trend breakdown: BULLISH-entry ~38% win, BEARISH-entry ~0% win (small sample)
+- Config changes: none (RSI_OVERSOLD just restored 2026-11-29; momentum unwired; insufficient surge data)
+- Backtest: skipped — yfinance/Wikipedia blocked in CCR sandbox (known issue per CLAUDE.md); no changes to validate anyway
+- RL samples: 642/200 (READY, but RL disabled per 2026-11-06 audit — harmful until retrained)
+- Notes: Dependencies needed reinstalling (pandas/numpy had wrong CPython ABI from pip3 targeting py3.13 dist-packages). Fixed by using /usr/bin/python3.11 -m pip. trim_log kept 61/61 entries (last 2 days). Current positions: 4 surge trades (ASTS/MRVL/VRT/ONDS, all entered 2026-12-01, bearish_ema regime, sell_date 2026-12-02).
+
+## 2026-12-02
+- Trades analysed: 11 (4 surge, 4 normal-RSI, 3 net_buy)
+- Win rate: 55% overall (surge: 75%, normal-RSI: 25%, net_buy: 67%)
+- EMA-trend entry win rate: BULLISH 67%, BEARISH 67%
+- Config changes: none — RSI_OVERSOLD n=4 < 5 required; momentum signal unwired; ATR hold ~22h not < 2h
+- Backtest: skipped — yfinance blocked in CCR sandbox (documented issue)
+- RL samples: 647/200 (target met — but RL disabled per 2026-11-06 audit until retrained on corrected data)
+- Notes: Surge strategy outperforming (75% wr, +0.44% avg). Normal-RSI underperforming (25% wr, -1.01% avg) — consistent with prior finding that RSI mean-reversion in bearish regime picks losing dips. bearish_ema regime active all recent cycles. trim_log.py kept 64/71 entries.

@@ -1,3 +1,68 @@
+## 2026-12-03T18:16:30Z
+- SUMMARY: Market OPEN (13:16 ET). bearish_ema (SPY $739.39 < EMA200 ~$744). 0 SELLs: ROK HOLD ($407.31, stop=$400.77 OK) + AMKR HOLD ($36.32, stop=$34.66 OK). No sell signals, no stop/TP triggers (hours_held<3 for ATR/signal rules; sell_date=2026-12-04). 0 BUYs: no RSI BUY signals (0); SBUX surge count=1 (need 2); XOM/CVX net-buy blocked by bearish_ema 3/3-conf gate. CB: daily -0.03%/weekly -0.15% OK (account UP). Acct=$222.94. BP=$147.24. Positions=2 (ROK+AMKR). Universe=541(cache).
+
+## 2026-12-03T17:19:46Z
+- Action   : BUY ROK
+- Price    : $407.46
+- Amount   : $43.22 | Shares: 0.106070
+- RSI      : 62.85 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $400.77 (ATR trail) | Target: $448.21
+- Strategy : surge | Sell date: 2026-12-04
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +2441.9% vs prior day (buy_surge_pct=24.42). Priority-4 surge trade. bearish_ema halved sizing ($172.88×0.5×0.5=$43.22). RSI neutral/BULLISH EMA.
+
+## 2026-12-03T17:19:54Z
+- Action   : BUY AMKR
+- Price    : $36.22
+- Amount   : $32.42 | Shares: 0.895080
+- RSI      : 59.01 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $34.65 (ATR trail) | Target: $39.84
+- Strategy : surge | Sell date: 2026-12-04
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +19.1% vs prior day (buy_surge_pct=0.191). Priority-4 surge trade. bearish_ema halved sizing ($129.66×0.5×0.5=$32.42). RSI neutral/BULLISH EMA.
+
+## 2026-12-03T17:20:00Z (cycle summary)
+- SUMMARY: Market OPEN (12:19 ET). bearish_ema (SPY $739.13 < EMA200 $744.28). 0 SELLs: no open positions at start. 2 BUYs: ROK surge (+2441.9% buy vol, $43.22) + AMKR surge (+19.1% buy vol, $32.42). No RSI BUY signals (0); no STRONG/MODERATE buys. CB: daily 0.0%/weekly -0.1% OK. Acct=$222.88→$222.88 (orders pending). BP=$222.88→~$147.24. Positions=0→2. Universe=103 (527 cached).
+
+## 2026-12-03T15:18:24Z
+- SUMMARY: Market OPEN (10:18 ET). bearish_ema (SPY below EMA200, RSI=62.1). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals (28 RSI SELL overbought signals on untouched tickers; 0 net-buy BUY). CB: daily 0.0%/weekly +0.1% OK. Acct=$222.88. BP=$222.88. Positions=0. Universe=103(cache-watchlist; full cache=541 symbols fetched).
+
+## 2026-12-02T19:16:39Z
+- SUMMARY: Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-confidence gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503.
+
+## 2026-12-02T17:16:59Z
+- SUMMARY: Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78% ($151.92 < avg $153.11), no exit triggers (trail_stop=$146.96, TP=$168.42, SL=$145.45 — all clear). 0 BUYs: EOG net-buy-only (MODERATE) fails bearish_ema 3/3-confidence gate; $13.65 would also be < $15 min. CB: daily -2.3% (acct UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1 (MRVL -0.78%). Universe=503.
+
+## 2026-12-02T14:14:54Z
+- SUMMARY: Market CLOSED (09:14 ET — pre-open). Buying power: $104.61. Equity positions: 4 (ASTS $29.52 -1.83%, MRVL $153.83 +0.47%, VRT $202.77 +0.24%, ONDS $4.31 -1.15%). All 4 positions have sell_date=2026-12-02 and will be evaluated at first open cycle. Regime: bearish_ema (SPY $739.13 < EMA200). Account: $217.46. Universe fetched: 491 cached (103 evaluated). CB: daily 0.0%/weekly 2.3% OK. trading_halted=False, kill_switch=OK.
+
+## 2026-12-01T18:19:53Z
+- Action   : BUY ASTS
+- Price    : $30.07
+- Amount   : $43.15 | Shares: 1.434980
+- RSI      : 67.59 | EMA: BULLISH | BB: IN_BAND
+- RL       : None conf=None | null (disabled)
+- Stop     : $28.87 | Target: $33.08
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +115.0% vs prior day | 1d streak, 1.74M net-buy | +5.1% intraday ($28.59→$30.07) | bearish_ema regime (halved size). Order ID: 6b0f0fc9-3344-4ed3-b81e-c79390a0bed4
+
+## 2026-12-01T18:20:01Z
+- Action   : BUY MRVL
+- Price    : $153.08
+- Amount   : $32.36 | Shares: 0.211390
+- RSI      : 67.76 | EMA: BULLISH | BB: IN_BAND
+- RL       : None conf=None | null (disabled)
+- Stop     : $146.96 | Target: $168.39
+- Strategy : surge | Sell date: 2026-12-02
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +30.9% vs prior day | 1d streak, 6.32M net-buy | +5.7% intraday ($144.93→$153.08) | bearish_ema regime (halved size). Order ID: 6b0f0fd1-82c0-44a1-9fad-8f26c85eb158
+
+## 2026-12-01T15:18:00Z
+- SUMMARY: Market OPEN (10:18 ET). bearish_ema regime (SPY $732.05 < EMA200 $744.75, RSI=60.3). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 RSI BUY+net-buy combos). Net-buy BUYs (10, blocked by regime): VTRS/HSY/CVS/CNC/ACN/VRSN/FOXA/LHX/FOX and others. Surge tracker: 16 new count=1 tickers for Dec-01 (no count≥2 intraday candidates yet). CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=503 (502 symbols cached via RH historicals).
+
 ## 2026-11-30T20:18:42Z
 - SUMMARY: Market OPEN (15:14 ET). bearish_ema regime (SPY $732.83 < EMA200 $744.07, RSI=61.4). 0 SELLs (no positions). 0 BUYs: bearish_ema (conf≥3 required, 0 RSI BUYs, 0 net-buy BUYs). Intraday surge candidates: COHR count=3 (RSI=69.1 near-overbought + BB=ABOVE_BAND → skipped), MRVL count=2 (BB=ABOVE_BAND → skipped). New surges (count=1): IREN/TGT/EQIX/GEV/ISRG/GOOGL/CRM/MRNA/SBUX. Net-buy SELLs (not held): MSFT/AEHR/GS/AAOI/ASML/LRCX/TSM/NBIS/AMAT/BE. CB: daily 0%/weekly 0% OK. Kill switch: trading_enabled=true. Acct=$222.60. BP=$222.60. Positions=0. Universe=103 cached (543 symbols fetched via RH historicals).
 
