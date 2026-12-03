@@ -1,3 +1,6 @@
+## 2026-12-03T20:18:43Z
+- SUMMARY: Market OPEN (15:18 ET, in trade window). bearish_ema (SPY $738.69 < EMA200). 0 SELLs: ROK HOLD ($406.91, <3h held, stop=$400.77) + AMKR HOLD ($36.60, <3h held, stop=$34.66) + XOM HOLD ($161.67, <3h held, stop=$160.82) + NBIS HOLD ($115.53, <3h held, stop=$108.54). 0 BUYs: 0 RSI BUY signals; net-buy BUY=XOM (already held); surge MRNA count=1 (need 2). CB: daily -0.07%/weekly +0.28% OK. Acct≈$223.23. BP≈$104.70. Positions=4. Universe=502(cache).
+
 ## 2026-12-03T19:18:46Z
 - Action   : BUY XOM
 - Price    : $162.42
