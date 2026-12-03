@@ -1,3 +1,28 @@
+## 2026-12-03T17:19:46Z
+- Action   : BUY ROK
+- Price    : $407.46
+- Amount   : $43.22 | Shares: 0.106070
+- RSI      : 62.85 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $400.77 (ATR trail) | Target: $448.21
+- Strategy : surge | Sell date: 2026-12-04
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +2441.9% vs prior day (buy_surge_pct=24.42). Priority-4 surge trade. bearish_ema halved sizing ($172.88×0.5×0.5=$43.22). RSI neutral/BULLISH EMA.
+
+## 2026-12-03T17:19:54Z
+- Action   : BUY AMKR
+- Price    : $36.22
+- Amount   : $32.42 | Shares: 0.895080
+- RSI      : 59.01 | EMA: BULLISH | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $34.65 (ATR trail) | Target: $39.84
+- Strategy : surge | Sell date: 2026-12-04
+- Regime   : bearish_ema
+- Reason   : Buy volume surge +19.1% vs prior day (buy_surge_pct=0.191). Priority-4 surge trade. bearish_ema halved sizing ($129.66×0.5×0.5=$32.42). RSI neutral/BULLISH EMA.
+
+## 2026-12-03T17:20:00Z (cycle summary)
+- SUMMARY: Market OPEN (12:19 ET). bearish_ema (SPY $739.13 < EMA200 $744.28). 0 SELLs: no open positions at start. 2 BUYs: ROK surge (+2441.9% buy vol, $43.22) + AMKR surge (+19.1% buy vol, $32.42). No RSI BUY signals (0); no STRONG/MODERATE buys. CB: daily 0.0%/weekly -0.1% OK. Acct=$222.88→$222.88 (orders pending). BP=$222.88→~$147.24. Positions=0→2. Universe=103 (527 cached).
+
 ## 2026-12-03T15:18:24Z
 - SUMMARY: Market OPEN (10:18 ET). bearish_ema (SPY below EMA200, RSI=62.1). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals (28 RSI SELL overbought signals on untouched tickers; 0 net-buy BUY). CB: daily 0.0%/weekly +0.1% OK. Acct=$222.88. BP=$222.88. Positions=0. Universe=103(cache-watchlist; full cache=541 symbols fetched).
 
