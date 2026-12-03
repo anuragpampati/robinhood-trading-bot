@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-03
+- Trades analysed: 0 new closed pairs today (4 open: ROK/AMKR/XOM/NBIS surge, sell_date=2026-12-04); cumulative: 12 closed round-trips
+- Win rate: 33% overall (surge: 75% [n=4 recent: ASTS/MRVL/ONDS WIN, VRT LOSS]; normal: 25% [n≤11 cumulative, 0/3 in recent log entries]); momentum: n/a [unwired]
+- EMA-trend win rate: BULLISH entry 60% (3/5 recent), BEARISH entry 0% (1/1 recent)
+- Config changes: none — RSI_OVERSOLD=35 (n_normal<5 → NO_CHANGE); MOMENTUM_VOL_MIN: n=0 momentum trades (NO_CHANGE); ATR_VOLATILITY_THRESHOLD: avg_hold ~22h >> 2h (NO_CHANGE)
+- Backtest: SKIPPED (NO_CHANGE — no threshold adjustments; yfinance proxy blocked in this environment regardless)
+- RL samples: 647/200 (READY — +0 new rows today; 19 states in Q-table)
+- Notes: Account $223.23, 4 open surge positions (ROK/AMKR/XOM/NBIS all bearish_ema, sell_date=2026-12-04). BP=$104.70. Market BEARISH_EMA regime. Trade log trimmed: 66 entries remain. RL READY (647/200) — do NOT re-enable RL boost/veto without human validation per CLAUDE.md 2026-11-06 note.
+
+---
+
 ## 2026-11-26
 - Trades analysed: 0 new closed pairs today (no new BUY→SELL exits; IT intraday_surge still open, sell_date=today but price $184.76 < avg_cost $187.14 so surge date exit didn't trigger; market closed Thanksgiving)
 - Win rate: 45.5% overall (normal: 45.5% [n=11]; momentum: n/a [n=0 — unwired]; surge: n/a [n≤3 — insufficient data])
