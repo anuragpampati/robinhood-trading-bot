@@ -1,3 +1,6 @@
+## 2026-12-03T16:14:47Z
+- SUMMARY: Market OPEN (11:13 ET). bearish_ema (SPY below 200-EMA at $744.33, SPY=$736.80). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals (53 RSI SELL overbought); net-buy XOM/CVX conf=None fail bearish_ema 3/3-conf gate; BA surge +30.3% (count=1, need 2). Circuit breaker: daily 0.0%/weekly -0.1% OK. Buying power: $222.88. Equity positions: 0. Regime: bearish_ema. Account: $222.88. Universe fetched: 541 symbols (103 analyzed via cache mode). Notable: BA first surge sighting ($171.95, +30.3%) — if still surging next cycle will be intraday BUY candidate.
+
 ## 2026-12-03T14:14:00Z
 - SUMMARY: Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% (UP) OK. trading_halted=false. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache, 103 per signal file).
 
