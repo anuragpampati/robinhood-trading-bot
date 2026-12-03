@@ -1,3 +1,6 @@
+## 2026-12-03T18:16:30Z
+- SUMMARY: Market OPEN (13:16 ET). bearish_ema (SPY $739.39 < EMA200 ~$744). 0 SELLs: ROK HOLD ($407.31, stop=$400.77 OK) + AMKR HOLD ($36.32, stop=$34.66 OK). No sell signals, no stop/TP triggers. 0 BUYs: no RSI BUY signals; SBUX surge count=1 (need 2); XOM/CVX net-buy blocked (bearish_ema 3/3-conf required). CB: daily -0.03%/weekly -0.15% OK. Acct=$222.94. BP=$147.24. Positions=2. Universe=541(cache).
+
 ## 2026-12-03T17:19:46Z
 - Action   : BUY ROK
 - Price    : $407.46
