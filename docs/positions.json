@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:14:00Z",
+  "updated_at": "2026-12-03T15:18:24Z",
   "buying_power": 222.88,
   "market_regime": "bearish_ema",
   "account_value": 222.88,
@@ -14,9 +14,9 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-03T15:18Z Market OPEN (10:18 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals (28 RSI SELL overbought on untouched tickers). CB: daily 0.0%/weekly +0.1% OK. Acct=$222.88. BP=$222.88. Positions=0. Universe=103(cache).",
     "2026-12-03T14:14Z Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% OK. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache).",
     "2026-12-02T20:18:47Z Market OPEN (15:18 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; surge AAOI/NVDA (count=1, need 2 for intraday; surge amt $54.61*0.5*0.5=$13.65 < $15 min). CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=544(cache).",
-    "2026-12-02T19:16Z Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-conf gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503.",
-    "2026-12-02T18:19Z Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0."
+    "2026-12-02T19:16Z Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-conf gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503."
   ]
 }
