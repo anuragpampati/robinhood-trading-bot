@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T20:18:47Z",
-  "buying_power": 104.61,
+  "updated_at": "2026-12-03T14:14:00Z",
+  "buying_power": 222.88,
   "market_regime": "bearish_ema",
   "account_value": 222.88,
   "peak_value": 249.0,
-  "day_start_value": 217.46,
-  "day_start_date": "2026-12-02",
+  "day_start_value": 222.88,
+  "day_start_date": "2026-12-03",
   "week_start_value": 222.6,
   "week_start_date": "2026-12-01",
   "trading_enabled": true,
@@ -14,9 +14,9 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-03T14:14Z Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% OK. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache).",
     "2026-12-02T20:18:47Z Market OPEN (15:18 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; surge AAOI/NVDA (count=1, need 2 for intraday; surge amt $54.61*0.5*0.5=$13.65 < $15 min). CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=544(cache).",
     "2026-12-02T19:16Z Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-conf gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503.",
-    "2026-12-02T18:19Z Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0.",
-    "2026-12-02T17:16Z Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78%, no exit triggers (trail=$146.96 not hit, TP=$168.42, SL=$145.45). 0 BUYs: EOG net-buy-only fails bearish_ema 3/3-conf gate. CB: daily -2.3% (UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1."
+    "2026-12-02T18:19Z Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0."
   ]
 }

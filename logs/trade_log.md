@@ -1,3 +1,6 @@
+## 2026-12-03T14:14:00Z
+- SUMMARY: Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% (UP) OK. trading_halted=false. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache, 103 per signal file).
+
 ## 2026-12-02T20:18:52Z
 - SUMMARY: Market OPEN (15:18 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; surge AAOI/NVDA count=1 (need 2 for intraday_surge, single-occurrence surge would be $13.65 after bearish_ema halving, below $15 min). CB: daily +2.5% (acct UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=544(cache).
 
