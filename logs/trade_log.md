@@ -1,3 +1,6 @@
+## 2026-12-04T19:14:15Z (cycle summary)
+- SUMMARY: Market OPEN (~2:14 ET). bearish_ema. 0 trades. ROK HOLD ($402.14, stop=$400.77 OK, surge_date exit NOT triggered price $402.14<avg $407.46). No RSI BUYs; CIFR/C net-buy conf=2 SKIP (bearish_ema requires conf=3); ONDS/COHR/LITE surge count=1 (need 2). CB: daily -0.85%/weekly -2.19% OK. Acct=$217.72. BP=$104.70. Positions=1. Universe=103(watchlist,541 fetched).
+
 ## 2026-12-04T18:18:00Z (cycle summary)
 - SUMMARY: Market OPEN (~1:18 ET, in trade window). bearish_ema. 1 SELL: XOM surge_date_exit ($162.50>avg$162.42, +0.05%). 0 BUYs: 0 RSI BUY signals; C net-buy MODERATE SKIPPED (bearish_ema conf<3); MRVL surge +30.0% count=1 amt~$13.68<$15 SKIP. ROK HOLD ($402.32, stop=$400.77 OK, sell_date=today but price<avg). CB: daily -0.84%/weekly -2.18% OK. Acct=$217.74. BP=$104.70 (XOM proceeds unsettled). Positions=1. Universe=103(watchlist,541 fetched).
 
