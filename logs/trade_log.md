@@ -1,3 +1,6 @@
+## 2026-12-04T16:18:48Z (cycle summary)
+- SUMMARY: Market OPEN (~11:18 ET, in trade window). bearish_ema (SPY below 200-EMA). 0 trades. ROK HOLD ($403.01, stop=$400.77 OK) + XOM HOLD ($162.22, stop=$160.82 OK). No RSI BUY signals. 1 net-buy BUY signal (C, conf=2 SKIPPED — bearish_ema requires conf=3). 1 surge signal (LITE +57.9%, amt=$13.68 < $15 min-order SKIP; count=1 in tracker). Surge tracker updated: INTC removed (no longer >=10% today), LITE added count=1. CB: daily -0.82%/weekly -2.17% OK. Acct=$217.78. BP=$104.70. Positions=2. Universe=103(watchlist from cache, 541 fetched).
+
 ## 2026-12-04T15:17:25Z
 - Action   : SELL AMKR
 - Price    : $33.28
