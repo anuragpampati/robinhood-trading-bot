@@ -1,3 +1,17 @@
+## 2026-12-04T18:18:00Z (cycle summary)
+- SUMMARY: Market OPEN (~1:18 ET, in trade window). bearish_ema. 1 SELL: XOM surge_date_exit ($162.50>avg$162.42, +0.05%). 0 BUYs: 0 RSI BUY signals; C net-buy MODERATE SKIPPED (bearish_ema conf<3); MRVL surge +30.0% count=1 amt~$13.68<$15 SKIP. ROK HOLD ($402.32, stop=$400.77 OK, sell_date=today but price<avg). CB: daily -0.84%/weekly -2.18% OK. Acct=$217.74. BP=$104.70 (XOM proceeds unsettled). Positions=1. Universe=103(watchlist,541 fetched).
+
+## 2026-12-04T18:17:21Z
+- Action   : SELL XOM
+- Price    : $162.50
+- Amount   : $24.32 | Shares: 0.149673
+- RSI      : 53.05 | EMA: NEUTRAL | BB: IN_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $160.82 | Target: $178.66
+- Strategy : surge | Sell date: 2026-12-04
+- Regime   : bearish_ema
+- Reason   : Surge date exit — sell_date 2026-12-04 reached, price $162.50 > avg_cost $162.42. P&L: +0.05% (+$0.02)
+
 ## 2026-12-04T16:18:48Z (cycle summary)
 - SUMMARY: Market OPEN (~11:18 ET, in trade window). bearish_ema (SPY below 200-EMA). 0 trades. ROK HOLD ($403.01, stop=$400.77 OK) + XOM HOLD ($162.22, stop=$160.82 OK). No RSI BUY signals. 1 net-buy BUY signal (C, conf=2 SKIPPED — bearish_ema requires conf=3). 1 surge signal (LITE +57.9%, amt=$13.68 < $15 min-order SKIP; count=1 in tracker). Surge tracker updated: INTC removed (no longer >=10% today), LITE added count=1. CB: daily -0.82%/weekly -2.17% OK. Acct=$217.78. BP=$104.70. Positions=2. Universe=103(watchlist from cache, 541 fetched).
 

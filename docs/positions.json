@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T17:18:52Z",
+  "updated_at": "2026-12-04T18:18:00Z",
   "buying_power": 104.70,
   "market_regime": "bearish_ema",
-  "account_value": 217.96,
+  "account_value": 217.74,
   "peak_value": 249.0,
   "day_start_value": 219.59,
   "day_start_date": "2026-12-04",
@@ -17,35 +17,21 @@
       "ticker": "ROK",
       "quantity": 0.106071,
       "avg_cost": 407.46,
-      "current_price": 404.57,
-      "pnl_pct": -0.00710,
-      "value": 42.91,
+      "current_price": 402.32,
+      "pnl_pct": -0.01262,
+      "value": 42.67,
       "entry_atr_pct": 0.0082,
       "entry_time": "2026-12-03T17:19:46Z",
       "trail_stop": 400.77,
       "take_profit": 448.21,
       "strategy": "surge",
       "sell_date": "2026-12-04"
-    },
-    {
-      "ticker": "XOM",
-      "quantity": 0.149673,
-      "avg_cost": 162.42,
-      "current_price": 162.33,
-      "pnl_pct": -0.00055,
-      "value": 24.30,
-      "entry_atr_pct": 0.0049,
-      "entry_time": "2026-12-03T19:18:46Z",
-      "trail_stop": 160.82,
-      "take_profit": 178.66,
-      "strategy": "surge",
-      "sell_date": "2026-12-04"
     }
   ],
   "last_actions": [
+    "2026-12-04T18:18Z Market OPEN (~1:18 ET). bearish_ema. 1 SELL: XOM surge_date_exit ($162.50>avg$162.42, +0.05%). 0 BUYs: 0 RSI BUYs; C net-buy MODERATE SKIP (bearish_ema conf<3); MRVL surge count=1 amt~$13.68<$15 SKIP. ROK HOLD ($402.32, stop=$400.77 OK). CB: daily -0.84%/weekly -2.18% OK. Acct=$217.74. BP=$104.70. Positions=1. Universe=103(watchlist,541 fetched).",
     "2026-12-04T17:18Z Market OPEN (~12:18 ET). bearish_ema. 0 trades. ROK HOLD ($404.57, stop=$400.77 OK) + XOM HOLD ($162.33, stop=$160.82 OK). No RSI BUY signals; C net-buy BUY SKIPPED (bearish_ema conf<3). Surge: LITE cleared. CB: daily -0.74%/weekly -2.09% OK. Acct=$217.96. BP=$104.70. Positions=2. Universe=534(cache).",
     "2026-12-04T16:18Z Market OPEN (~11:18 ET). bearish_ema. 0 trades. ROK HOLD ($403.01, stop=$400.77 OK) + XOM HOLD ($162.22, stop=$160.82 OK). No RSI BUY signals. C net-buy conf=2 SKIPPED (bearish_ema). LITE surge +57.9% count=1 amt=$13.68<$15 SKIP. CB: daily -0.82%/weekly -2.17% OK. Acct=$217.78. BP=$104.70. Positions=2. Universe=103(cache).",
-    "2026-12-04T15:17Z Market OPEN (~10:17 ET). bearish_ema. 2 SELLs: AMKR stop-loss ($33.28<trail $34.66, -8.1%) + NBIS stop-loss ($99.75<trail $108.54, -12.6%). 0 BUYs: 0 RSI BUY signals, bearish_ema requires conf=3, INTC surge count=1 (need 2). ROK HOLD ($402.07, stop=$400.77 OK) + XOM HOLD ($161.59, stop=$160.82 OK). CB: daily -0.9%/weekly -2.2% OK. Acct=$217.63. BP=$104.70. Positions=2. Universe=481(cache).",
-    "2026-12-04T14:15Z Market CLOSED (pre-mkt ~9:16 ET). bearish_ema. 0 trades. 4 surge positions (sell_date=today): ROK $402.46 (-1.2%), AMKR $34.42 (-5.0% BELOW stop $34.66), XOM $162.55 (+0.1%), NBIS $106.83 (-6.4% BELOW stop $108.54). CB: daily 0.0%/weekly 1.4% OK. Day reset $219.59. Universe=541(cache)."
+    "2026-12-04T15:17Z Market OPEN (~10:17 ET). bearish_ema. 2 SELLs: AMKR stop-loss ($33.28<trail $34.66, -8.1%) + NBIS stop-loss ($99.75<trail $108.54, -12.6%). 0 BUYs: 0 RSI BUY signals, bearish_ema requires conf=3, INTC surge count=1 (need 2). ROK HOLD ($402.07, stop=$400.77 OK) + XOM HOLD ($161.59, stop=$160.82 OK). CB: daily -0.9%/weekly -2.2% OK. Acct=$217.63. BP=$104.70. Positions=2. Universe=481(cache)."
   ]
 }
