@@ -25,7 +25,7 @@ from strategy.config import (
     MAX_OPEN_POSITIONS, STOP_LOSS_PCT, TAKE_PROFIT_PCT, MARKET_REGIME_RSI_MIN,
     ATR_STOP_MULTIPLIER, TRAIL_LOCK1_PROFIT, TRAIL_LOCK1_STOP,
     TRAIL_LOCK2_PROFIT, TRAIL_LOCK2_STOP,
-    BEARISH_EMA_SIZE_FRACTION, BEARISH_EMA_MIN_CONFIDENCE, MIN_HOLD_BARS,
+    BEARISH_EMA_SIZE_FRACTION, BEARISH_EMA_MIN_CONFIDENCE, MIN_HOLD_BARS, REGIME_TREND_DAYS,
     DAILY_LOSS_HALT, WEEKLY_LOSS_HALT, TOTAL_CAPITAL,
     MARKET_OPEN_HOUR, MARKET_OPEN_MINUTE, MARKET_CLOSE_HOUR,
     AVOID_FIRST_MINUTES, AVOID_LAST_MINUTES,
@@ -124,8 +124,15 @@ def run():
         spy_rsi = float(spy_slice["rsi"].iloc[-1]) if not spy_slice.empty else 50.0
         market_bearish = spy_rsi < MARKET_REGIME_RSI_MIN
         spy_close_now  = float(spy_slice["close"].iloc[-1]) if not spy_slice.empty else 0.0
-        spy_ema200_now = float(spy_slice["ema200"].iloc[-1]) if not spy_slice.empty else spy_close_now
-        market_bearish_ema = spy_close_now < spy_ema200_now
+        # Regime anchor matches live run.py (2026-12-04): SPY daily close vs
+        # REGIME_TREND_DAYS EMA on daily bars resampled from the hourly series
+        # (the old code used the ema200 column on hourly bars here too).
+        _spy_daily = spy_slice["close"].resample("D").last().dropna()
+        if len(_spy_daily) >= 10:
+            spy_regime_ema = float(_spy_daily.ewm(span=REGIME_TREND_DAYS, adjust=False).mean().iloc[-1])
+            market_bearish_ema = float(_spy_daily.iloc[-1]) < spy_regime_ema
+        else:
+            market_bearish_ema = False
 
         # ── SELL: stop-loss / take-profit / signal ────────────────────────────
         for tk in list(positions):
@@ -149,7 +156,8 @@ def run():
             elif price >= entry * (1 + TAKE_PROFIT_PCT):
                 reason = f"TAKE_PROFIT {price/entry-1:+.1%}"
             else:
-                sig = generate_signal(tk, raw[tk].loc[:bar_ts], market_bearish=False)
+                sig = generate_signal(tk, raw[tk].loc[:bar_ts], market_bearish=market_bearish,
+                                      market_bearish_ema=market_bearish_ema)
                 reason = f"SIGNAL SELL" if sig.action == "SELL" else None
 
             if reason:

@@ -19,6 +19,7 @@ def _load_token():
         return open(TOKEN_FILE).read().strip()
     token = secrets.token_urlsafe(24)
     open(TOKEN_FILE, 'w').write(token)
+    os.chmod(TOKEN_FILE, 0o600)  # token guards the /api/run trigger -- keep it private
     return token
 
 TOKEN = _load_token()

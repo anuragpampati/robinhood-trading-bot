@@ -128,6 +128,15 @@ def run_analysis() -> dict:
 
     strong_amt = MAX_POSITION_SIZE
     moderate_amt = max(MIN_TRADE_SIZE, round(MAX_POSITION_SIZE * 0.5, 2))
+    # Bearish-EMA regime halves size (crypto_prompt Step 4 has always told
+    # the executing agent to halve, but the amounts printed/emitted here
+    # ignored the regime -- fixed 2026-12-04 so signals.json is correct as
+    # written, not only after the agent re-derives the rule).
+    if market_bearish_ema:
+        strong_amt = round(strong_amt * 0.5, 2)
+        moderate_amt = round(moderate_amt * 0.5, 2)
+    actionable = [s for s in actionable
+                  if (strong_amt if s.confidence >= 3 else moderate_amt) >= MIN_TRADE_SIZE]
     print(f"\n  Actionable (conf>=2): {len(actionable)}")
     for s in actionable:
         amt = strong_amt if s.confidence >= 3 else moderate_amt

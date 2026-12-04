@@ -20,11 +20,10 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 echo "[$TS] Starting trading cycle" >> "$LOGFILE"
 
 # ── Step 1: Generate signals ──────────────────────────────────────────────────
-# Full universe (~503 S&P 500 tickers + core watchlist), not --quick. Backtested
-# 2026-09-15: this underperforms the curated watchlist significantly (-4.8% vs
-# +5.9% over the same 90-day window) -- more tickers surfaced more low-quality
-# mean-reversion setups, not better ones. Explicit user decision to run it
-# live anyway (wants full-market coverage over the better backtest number).
+# Curated watchlist only (--quick, the default since 2026-11-29). The
+# full-universe scan backtested -4.8% vs +5.9% for the watchlist over the
+# same 90-day window (2026-09-15) -- more tickers surfaced more low-quality
+# mean-reversion setups, not better ones. Do not re-add --full here.
 # The kill switch (strategy/circuit_breaker.py) is the safety net regardless.
 $PY -m strategy.run --quick >> "$LOGFILE" 2>&1
 echo "[$TS] Signals generated." >> "$LOGFILE"
@@ -43,12 +42,19 @@ Do the following in order:
    - get_accounts → use account_number=837287598 (agentic_allowed=true)
    - get_portfolio  → buying_power, account value
    - get_equity_positions → open positions and their average_buy_price
-5. SELL checks — for each position you hold, get current price via get_equity_quotes:
+5. SELL checks — for each position you hold, get current price via get_equity_quotes.
+   Read docs/positions.json for each position's trail_stop, strategy and sell_date
+   (the cloud routine maintains that file; read it, never write it). Rules match
+   the cloud routine's Step 4 exactly — the two executors must not diverge:
+   - SURGE DATE EXIT: strategy is surge/intraday_surge AND today >= sell_date → SELL
+     (win or lose; the surge hold is 1 trading day by design)
+   - ATR TRAILING STOP: price <= trail_stop from docs/positions.json AND held >= 3 hours → SELL
+     (print: SOLD <ticker> <shares> @ $<price> | TRAIL_STOP). If a position has no
+     trail_stop recorded, fall back to price <= avg_cost * 0.95 → SELL | STOP_LOSS.
    - If ticker in net_buy_sell_signals AND held >= 3 hours → SELL (print: SOLD <ticker> <shares> @ $<price> | signal)
    - If ticker in rsi_signals with action=SELL and confidence>=2 AND held >= 3 hours → SELL
      (the >=3h hold matches the cloud routine and prevents the hourly-whipsaw exits
-      fixed 2026-09-13; stop-loss / take-profit below fire immediately, no hold)
-   - If price <= avg_cost * 0.95 → SELL (print: SOLD <ticker> ... | STOP_LOSS)
+      fixed 2026-09-13; take-profit below fires immediately, no hold)
    - If price >= avg_cost * 1.10 → SELL (print: SOLD <ticker> ... | TAKE_PROFIT)
 6. BUY checks (skip entirely if step 3 halted trading) — capital rules (HARD LIMITS — never violate):
    - Keep >=$50 cash buffer at all times (buying_power - amount >= $50 after the trade)
@@ -59,6 +65,10 @@ Do the following in order:
      Skip the trade if the resulting amount < $15 (min order size)
    - Max 5 open positions total — skip if len(held) >= 5
    - Never buy a ticker you already hold
+   - If market_regime in latest_signals.json is bearish_ema: halve every amount
+     (after the tier calculation) and require confidence 3/3, same as the cloud routine
+   - RE-ENTRY COOLDOWN: skip if this ticker was sold at a loss within the last
+     3 trading days (see recent SOLD entries in the trade log)
    - Skip if SPY RSI < 30 in rsi_signals (market regime filter — broad market panic)
    Priority:
    a. Ticker in BOTH net_buy_buy_signals (trend_days>=3) AND rsi_signals (action=BUY, confidence>=3) → STRONG

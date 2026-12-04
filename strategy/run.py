@@ -22,6 +22,7 @@ from .circuit_breaker import check as check_kill_switch
 from .config import (
     WATCHLIST, TOTAL_CAPITAL, CASH_BUFFER, TRADEABLE_CAPITAL, MARKET_REGIME_RSI_MIN,
     BEARISH_EMA_SIZE_FRACTION, FIB_TARGETS, SECTOR_GROUPS, MIN_TRADE_SIZE,
+    ATR_VOLATILITY_THRESHOLD, REGIME_TREND_DAYS, SURGE_ENABLED,
 )
 # RL filter REMOVED from the live path 2026-11-29. It was declared disabled
 # 2026-11-06 in CLAUDE.md / equity_prompt.txt after boosted trades showed a
@@ -53,6 +54,62 @@ def _merged_action(rsi_action: str, nb_action: str) -> str:
     if rsi_action != "HOLD":
         return rsi_action
     return nb_action
+
+
+def _nb_buy_blocked(ticker: str, rs) -> bool:
+    """Guards for a BUY that comes from the net-buy strategy alone.
+
+    _merged_action() lets a net-buy BUY override an RSI HOLD -- including
+    HOLDs that are actually safety suppressions ("ATR too high", "own EMA
+    trend BEARISH / falling knife"). Before 2026-12-04 those guards only
+    bound the RSI strategy, so the riskiest names could re-enter through
+    the net-buy side door. A net-buy-only BUY is now blocked when the
+    ticker's own EMA trend is BEARISH or its ATR%% exceeds the volatility
+    gate -- the same two guards the RSI path enforces. SPY exempt (it is
+    the regime anchor), mirroring generate_signal().
+    """
+    if rs is None or ticker == "SPY":
+        return False
+    return rs.ema_trend == "BEARISH" or rs.atr_pct > ATR_VOLATILITY_THRESHOLD
+
+
+def _surge_eligible(nb, rs) -> bool:
+    """Surge-entry gate (tightened 2026-12-04).
+
+    Previously a surge candidate needed only EMA BULLISH -- it bypassed the
+    ATR volatility gate entirely, so the Dec 3-4 live surge buys (AMKR,
+    NBIS) entered names at ~4-6% ATR that the RSI strategy would have
+    skipped as too volatile, and both stopped out at -7.6% / -11.8%. It
+    could also fire while the ticker's own RSI signal was SELL (overbought)
+    -- buying the exact condition the SELL rules exit on. Now: EMA BULLISH,
+    ATR within the gate, and the RSI signal must not be SELL.
+    """
+    if rs is None:
+        return False
+    return (nb.buy_surge_pct >= BUY_SURGE_MIN and nb.net_buy_d3 > 0
+            and rs.ema_trend == "BULLISH"
+            and rs.atr_pct <= ATR_VOLATILITY_THRESHOLD
+            and rs.action != "SELL")
+
+
+def _regime_bearish(spy_hourly_df) -> tuple[bool, float, float]:
+    """Market-regime anchor: SPY daily close vs its REGIME_TREND_DAYS EMA.
+
+    Replaces the old check against the 'ema200' column, which is a
+    200-period EMA *on hourly bars* (~30 trading days) despite the
+    200-day name -- it flipped the account into the halved-size / 3-of-3
+    regime far more often than a real 200-day trend would, and had been
+    near-continuously 'bearish' since late Oct 2026. Daily bars are
+    resampled from the hourly series so this works identically for the
+    yfinance path and the Robinhood cache path. (Crypto's BTC anchor in
+    crypto_engine.py is a true 200-day EMA on daily bars and is unchanged.)
+    """
+    daily = spy_hourly_df["close"].resample("D").last().dropna()
+    if len(daily) < 10:
+        return False, float(daily.iloc[-1]) if len(daily) else 0.0, 0.0
+    ema = daily.ewm(span=REGIME_TREND_DAYS, adjust=False).mean()
+    close_now, ema_now = float(daily.iloc[-1]), float(ema.iloc[-1])
+    return close_now < ema_now, close_now, ema_now
 
 
 def run_analysis() -> dict:
@@ -101,6 +158,17 @@ def run_analysis() -> dict:
     if _CACHE_FILE:
         print(f"[2/4] Loading watchlist data from cache: {_CACHE_FILE}")
         data_map = fetch_all_from_cache(_CACHE_FILE)
+        if QUICK_MODE:
+            # Defense in depth (2026-12-01): the cache may contain the full
+            # ~543-symbol fetch, but quick mode must only ever signal on the
+            # curated watchlist. Before this filter, RSI signals were computed
+            # for every cached symbol and non-watchlist names could become
+            # actionable BUYs in "quick" runs.
+            keep = set(fetch_universe) | {"SPY"}
+            dropped = len(data_map) - len(keep & set(data_map))
+            data_map = {t: df for t, df in data_map.items() if t in keep}
+            if dropped:
+                print(f"      Quick mode: ignored {dropped} non-watchlist symbols from cache.")
     else:
         print(f"[2/4] Computing RSI / BB / EMA on {len(fetch_universe)} tickers...")
         data_map = fetch_all_watchlist(fetch_universe)
@@ -115,11 +183,9 @@ def run_analysis() -> dict:
             spy_sig = generate_signal("SPY", spy_df)
             rsi_signals["SPY"] = spy_sig
             spy_rsi = spy_sig.rsi
-            spy_close  = float(spy_df["close"].iloc[-1])
-            spy_ema200 = float(spy_df["ema200"].iloc[-1])
-            market_bearish_ema = spy_close < spy_ema200
-            regime_tag = "BEARISH (SPY below 200 EMA)" if market_bearish_ema else "BULLISH (SPY above 200 EMA)"
-            print(f"  [REGIME] SPY ${spy_close:.2f} vs EMA200 ${spy_ema200:.2f} → {regime_tag}")
+            market_bearish_ema, spy_close, spy_regime_ema = _regime_bearish(data_map["SPY"])
+            regime_tag = f"BEARISH (SPY below {REGIME_TREND_DAYS}-day EMA)" if market_bearish_ema else f"BULLISH (SPY above {REGIME_TREND_DAYS}-day EMA)"
+            print(f"  [REGIME] SPY ${spy_close:.2f} vs {REGIME_TREND_DAYS}-day EMA ${spy_regime_ema:.2f} → {regime_tag}")
             if market_bearish_ema:
                 print(f"  [REGIME] Position size halved, 3/3 confidence required")
         except Exception as exc:
@@ -234,6 +300,8 @@ def run_analysis() -> dict:
         nb_act  = nb.action if nb else "HOLD"
         merged  = _merged_action(rsi_act, nb_act)
         both_agree = rsi_act == nb_act and rsi_act != "HOLD"
+        if merged == "BUY" and rsi_act != "BUY" and _nb_buy_blocked(ticker, rs):
+            continue  # net-buy side door closed: BEARISH own-trend or ATR over gate
         if merged in ("BUY", "SELL"):
             price = rs.price if rs else (nb.price if nb else 0)
             tag = "STRONG" if both_agree else "MODERATE"
@@ -309,16 +377,17 @@ def run_analysis() -> dict:
         ],
         # Surge strategy: buy vol spike ≥5% vs prior day → buy now, sell next trading day
         # Require EMA BULLISH to avoid buying volume spikes in downtrends (e.g. PYPL bearish EMA)
-        "surge_signals": [
+        # Emission gated by SURGE_ENABLED (2026-12-04): negative expectancy in
+        # backtest in every variant -- see config.py. Empty list idles both the
+        # prompt's surge buy tier and its intraday-surge tracker.
+        "surge_signals": [] if not SURGE_ENABLED else [
             {"ticker": s.ticker, "price": s.price,
              "buy_surge_pct": round(s.buy_surge_pct, 4),
              "buy_vol_d2": round(s.buy_vol_d2), "buy_vol_d3": round(s.buy_vol_d3),
              "net_buy_d3": round(s.net_buy_d3),
              "reason": f"Buy vol ↑{s.buy_surge_pct:.1%} vs prior day | {s.reason}"}
             for s in nb_results
-            if (s.buy_surge_pct >= BUY_SURGE_MIN and s.net_buy_d3 > 0
-                and rsi_signals.get(s.ticker) is not None
-                and rsi_signals[s.ticker].ema_trend == "BULLISH")
+            if _surge_eligible(s, rsi_signals.get(s.ticker))
         ],
     }
 

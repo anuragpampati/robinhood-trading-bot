@@ -7,7 +7,7 @@ IMPORTANT: You MUST complete Steps 5, 6, and 7 on EVERY run — even if the mark
 pip install -r requirements.txt -q
 ```
 
-## Step 2 — Generate signals (full universe, Robinhood-sourced OHLCV)
+## Step 2 — Generate signals (curated watchlist ONLY, Robinhood-sourced OHLCV)
 
 CONFIRMED 2026-09-21: this sandbox's general internet egress is restricted — yfinance (403) and Wikipedia are both unreachable here, which silently zeroed out every signal cycle from 2026-09-15 through 2026-09-21 (universe_size=0, no trades placed for 6 days, though existing positions kept being monitored fine via the Robinhood MCP tools below). The MCP connector to Robinhood IS reachable (proven every cycle via quotes/positions/orders), so price data now comes from get_equity_historicals instead of yfinance.
 
@@ -16,14 +16,13 @@ CONFIRMED 2026-09-21: this sandbox's general internet egress is restricted — y
 python3 -c "
 import json
 from strategy.config import WATCHLIST
-from strategy.universe import full_universe
 # 2026-11-29: curated watchlist is the default again (full-universe scan
 # backtested -4.8% vs +5.9% for the watchlist). Use WATCHLIST only.
 tickers = list(WATCHLIST)
 print(json.dumps(tickers))
 "
 ```
-full_universe() scrapes Wikipedia for S&P 500 + NASDAQ 100; if that fails here (expected) it falls back to strategy/sp500_snapshot.json automatically (~503 tickers) — no action needed, just use whatever list this prints.
+The list is EXACTLY the 103-ticker WATCHLIST printed above — nothing else. Do NOT call full_universe(), do NOT use the sp500_snapshot fallback, and do NOT add tickers. (Full-universe scanning backtested −4.8% vs +5.9% for the watchlist, and on 2026-11-30/12-01 several cycles drifted back to ~503 symbols because this step used to describe the full list — that is the bug this wording replaces.)
 
 ### Step 2b — Fetch OHLCV via Robinhood historicals, build a cache file
 For EVERY batch of up to 10 symbols from the Step 2a list, call:
@@ -32,13 +31,13 @@ get_equity_historicals(symbols=<batch of ≤10>, start_time=<60 days ago, RFC333
 ```
 For each symbol in the response's data.results[], take result.symbol and result.bars (each bar already has begins_at/open_price/high_price/low_price/close_price/volume — use them as-is). Accumulate into one dict: `{"SPY": [...bars...], "AAPL": [...bars...], ...}`. Skip any symbol whose call errors or returns empty bars — do not let one bad symbol stop the rest. Write the accumulated dict as JSON to `logs/rh_historicals_cache.json` (this file is gitignored/ephemeral — do not commit it in Step 7).
 
-This is ~55-60 tool calls for the full universe. That's expected and fine — work through all batches, don't stop early.
+This is ~11 batches for the 103-ticker watchlist. Work through all of them, don't stop early — and do not expand the list beyond the watchlist.
 
 ### Step 2c — Run the strategy against the cache
 ```bash
 python -m strategy.run --quick --from-cache logs/rh_historicals_cache.json
 ```
-Read logs/latest_signals.json after it finishes. Note: timestamp, market_open, in_trade_window, market_regime, trading_halted, halt_reason, rsi_signals, net_buy_buy_signals, surge_signals, and universe_size (should now be ~503+, not 0 — if it's still 0 or data_map came back mostly empty, say so explicitly in the Step 5 log entry instead of silently proceeding as if signals are trustworthy).
+Read logs/latest_signals.json after it finishes. Note: timestamp, market_open, in_trade_window, market_regime, trading_halted, halt_reason, rsi_signals, net_buy_buy_signals, surge_signals, and universe_size (should be ~103 — if it is ~503 the run went full-universe: STOP, note it explicitly in the Step 5 log entry, and do not place BUYs from that run. If it's 0 or data_map came back mostly empty, also say so explicitly in the Step 5 log entry instead of silently proceeding as if signals are trustworthy). NEVER run strategy.run with --full; the only approved command is the --quick --from-cache one above.
 
 If market_open is false → skip Steps 2d-4 and go directly to Step 5.
 
@@ -56,6 +55,7 @@ config.py's AVOID_FIRST_MINUTES/AVOID_LAST_MINUTES): skip Step 4b for this cycle
 (it's not a persistent halt like the kill switch -- next cycle re-checks).
 
 ## Step 2e — Intraday surge tracker (2-cycle confirmation)
+SURGE TRADING IS DISABLED (2026-12-04, strategy/config.py SURGE_ENABLED=False): surge_backtest.py showed the surge signal is negative-expectancy in every variant (-$0.13 to -$0.30 per $40 trade over 90 days), so strategy.run emits an empty surge_signals list. If surge_signals is empty, this step and the surge/intraday_surge buy tiers in Step 4b simply never fire -- that is expected, not a data failure. Do not re-enable surge from this prompt; it requires the config flag and a positive backtest.
 Only when market_open is true.
 
 Load docs/surge_tracker.json if it exists, else start with {}.
@@ -82,8 +82,8 @@ Read docs/positions.json. For each equity position, get current_price via get_eq
   profit_pct    = (current_price − avg_cost) / avg_cost
 
   Ratchet UP only:
-  - profit_pct ≥ 0.050: new_stop = max(current_stop, avg_cost × 1.025)
-  - profit_pct ≥ 0.025: new_stop = max(current_stop, avg_cost × 1.005)
+  - profit_pct ≥ 0.07: new_stop = max(current_stop, avg_cost × 1.04)
+  - profit_pct ≥ 0.04: new_stop = max(current_stop, avg_cost × 1.015)
   - else:               new_stop = current_stop
 
 ## Step 3c — Circuit breaker check (soft, resets daily/weekly)
@@ -99,11 +99,12 @@ Read docs/positions.json (prior). Compute:
       day_start_value = prior.day_start_value (default: account_value)
       day_start_date  = prior.day_start_date
 
-  if now_weekday == 0 and prior.week_start_date != now_et_date:
-      week_start_value = account_value; week_start_date = now_et_date
+  this_monday = now_et_date minus now_weekday days (the Monday of the current week)
+  if prior.week_start_date != this_monday:
+      week_start_value = account_value; week_start_date = this_monday
   else:
       week_start_value = prior.week_start_value (default: account_value)
-      week_start_date  = prior.week_start_date (default: now_et_date)
+      week_start_date  = prior.week_start_date
 
   peak_value = max(prior.peak_value if prior.peak_value else 250.0, account_value)
 
@@ -119,7 +120,7 @@ Read docs/positions.json (prior). Compute:
 
 SELL RULES (b and c require hours_held ≥ 3):
 
-a. SURGE DATE EXIT: If strategy in ["surge","intraday_surge"] AND today >= sell_date AND current_price > avg_cost → SELL.
+a. SURGE DATE EXIT: If strategy in ["surge","intraday_surge"] AND today >= sell_date → SELL (win or lose -- the surge strategy is a 1-trading-day hold by design; do NOT condition this exit on being green, that condition turned Dec 2026's red surge trades into open-ended losers).
 
 b. ATR TRAILING STOP: If current_price ≤ trail_stop AND hours_held ≥ 3 → SELL.
 
@@ -162,6 +163,7 @@ Buy priority (first match wins, per ticker):
 4. surge (≥5%)
 
 Skip if: already holding, positions ≥ 5, buying_power − amount < $50, or amount < $15.
+RE-ENTRY COOLDOWN (added 2026-12-04): skip a BUY if this ticker was SOLD at a loss within the last 3 trading days (check the recent entries at the top of docs/trade_log.md) -- re-entering a name immediately after a stop-out is the whipsaw pattern behind several Nov/Dec losses. A ticker sold at a profit has no cooldown.
 Real-money note: the $50 cap is a hard limit -- verify the computed amount against
 live buying_power one more time immediately before
 calling place_equity_order -- this is the step in the whole cycle with the most money on
@@ -249,7 +251,7 @@ CRITICAL: Only stage DATA files. NEVER stage or modify strategy/*.py, backtest.p
 
 ```bash
 git pull --rebase origin main
-git add logs/trade_log.md logs/latest_signals.json docs/signals.json docs/positions.json docs/surge_tracker.json
+git add logs/trade_log.md docs/trade_log.md logs/latest_signals.json docs/signals.json docs/positions.json docs/surge_tracker.json
 git commit -m "chore: trading cycle <UTC timestamp>"
 git push origin main
 ```

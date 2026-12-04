@@ -182,6 +182,18 @@ MOMENTUM_RSI_MIN = 45   # must have some upside momentum already
 MOMENTUM_RSI_MAX = 62   # not yet overbought
 MOMENTUM_VOL_MIN = 1.3  # volume ≥ 30% above 20-bar average confirms real buying interest
 
+# ── Surge strategy switch ─────────────────────────────────────────────────────
+# DISABLED 2026-12-04. The surge strategy (buy a >=5% buy-volume spike, sell
+# next day) produced every live trade in Dec 2026 but had never been
+# backtested. surge_backtest.py (90d, $40/trade, 787-948 signals) found it
+# negative-expectancy in EVERY variant: -$0.30/trade with the original gate
+# and exit, improving to -$0.13/trade with the 2026-12-04 gate/exit fixes --
+# better, but still a losing signal in a falling market. run.py emits no
+# surge_signals while this is False, which also idles the prompt's
+# intraday-surge tracker. Re-enable only with a positive out-of-sample
+# backtest, not on a good week.
+SURGE_ENABLED = False
+
 # ── Market data ───────────────────────────────────────────────────────────────
 DATA_PERIOD = "60d"            # lookback window for indicator warmup
 DATA_INTERVAL = "1h"           # 1-hour bars
@@ -192,17 +204,26 @@ VOLUME_LOOKBACK = 20           # days for avg-volume filter
 MARKET_REGIME_RSI_MIN = 30
 # 200-period EMA regime: if SPY close < SPY EMA200 → bearish trend
 # Effect: position size halved, require 3/3 signal confidence
-EMA200_PERIOD = 200
+EMA200_PERIOD = 200   # still used for crypto's BTC anchor (daily bars = a true
+                      # 200-day EMA there). Equities no longer use this column
+                      # for the regime -- see REGIME_TREND_DAYS below.
+# Equity regime anchor (2026-12-04): SPY daily close vs a 50-day EMA computed
+# on daily bars resampled from the hourly series. The old anchor was the
+# ema200 column on HOURLY bars (~30 trading days) -- mislabeled as a 200-day
+# trend, it kept the account in the halved-size / 3-of-3 regime almost
+# continuously. 50 daily bars is also the longest honest trend the 60-day
+# data window can support in both the yfinance and Robinhood-cache paths.
+REGIME_TREND_DAYS = 50
 BEARISH_EMA_SIZE_FRACTION = 0.5   # halves whatever normal-regime sizing would be
 BEARISH_EMA_MIN_CONFIDENCE = 3    # require 3/3 vs normal 2/3
 
 # ── ATR trailing stop ─────────────────────────────────────────────────────────
 ATR_STOP_MULTIPLIER = 2.0   # initial stop = entry − ATR_STOP_MULTIPLIER × ATR (wider = less whipsaw on hourly bars)
 MIN_HOLD_BARS = 3           # don't fire ATR stop in first N bars — gives trade room to breathe
-TRAIL_LOCK1_PROFIT  = 0.025 # when profit ≥ +2.5 %, ratchet stop to entry + 0.5 %
-TRAIL_LOCK1_STOP    = 0.005
-TRAIL_LOCK2_PROFIT  = 0.050 # when profit ≥ +5.0 %, ratchet stop to entry + 2.5 %
-TRAIL_LOCK2_STOP    = 0.025
+TRAIL_LOCK1_PROFIT  = 0.04 # when profit ≥ +4 %, ratchet stop to entry + 1.5 % (widened 2026-12-01: 90d backtest avg win $1.18→$2.26, return −3.46%→−2.98%)
+TRAIL_LOCK1_STOP    = 0.015
+TRAIL_LOCK2_PROFIT  = 0.07 # when profit ≥ +7 %, ratchet stop to entry + 4 % (widened 2026-12-01, same backtest)
+TRAIL_LOCK2_STOP    = 0.04
 
 # ── Market hours (ET) ─────────────────────────────────────────────────────────
 MARKET_OPEN_HOUR = 9

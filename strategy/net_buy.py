@@ -169,8 +169,9 @@ def run_net_buy_scan(
     data_cache: dict | None = None,
 ) -> list[NetBuySignal]:
     """
-    Scan *tickers* in parallel. Returns top_n BUY signals (ranked) +
-    all SELL signals + a sample of HOLDs.
+    Scan *tickers* in parallel. Returns ALL signals: BUYs ranked by score,
+    then SELLs, then HOLDs. (top_n is retained for signature compatibility
+    but no longer truncates -- see the note at the return.)
 
     data_cache: optional dict of {ticker: hourly_df} from Robinhood historicals.
     When provided, skips yfinance and uses pre-fetched data instead.
@@ -209,4 +210,9 @@ def run_net_buy_scan(
     sells = sorted([r for r in results if r.action == "SELL"], key=lambda x: x.score, reverse=True)
     holds = [r for r in results if r.action == "HOLD"]
 
-    return buys[:top_n] + sells + holds[:5]
+    # Return EVERYTHING (fixed 2026-12-04): the old `buys[:top_n] + sells +
+    # holds[:5]` truncation was a display concern leaking into logic --
+    # run.py builds its actionable list and the surge scan from this return
+    # value, so net-buy signals past #20 and surge candidates sitting in
+    # HOLD territory were silently dropped. Callers slice for display.
+    return buys + sells + holds
