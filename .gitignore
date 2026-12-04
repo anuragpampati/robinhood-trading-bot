@@ -28,6 +28,9 @@ logs/tunnel_url.txt
 logs/rh_historicals_cache.json
 logs/rh_historicals_cache_2.json
 
+# Local pip install target (session-specific, not project code)
+.deps/
+
 # Qanat integration spike (see qanat_project/) — isolated venv + regenerable data
 .qanat-venv/
 qanat_project/data/
