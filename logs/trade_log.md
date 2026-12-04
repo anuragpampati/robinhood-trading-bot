@@ -1,3 +1,6 @@
+## 2026-12-04T14:15:53Z
+- SUMMARY: Market closed (pre-market ~9:16 ET). Buying power: $104.70. Equity positions: 4. Regime: bearish_ema. Account: $219.59. Universe fetched: 541(cache). All 4 positions are surge strategy with sell_date=today (2026-12-04). Pre-mkt prices: ROK $402.46 (-1.2% vs avg $407.46), AMKR $34.42 (-4.99% vs avg $36.23, BELOW trail_stop $34.66), XOM $162.55 (+0.08% vs avg $162.42), NBIS $106.83 (-6.44% vs avg $114.18, BELOW trail_stop $108.54). No trades placed (market closed). Circuit breaker: daily 0.0%/weekly 1.4% OK. Day reset to $219.59.
+
 ## 2026-12-03T20:18:43Z
 - SUMMARY: Market OPEN (15:18 ET, in trade window). bearish_ema (SPY $738.69 < EMA200). 0 SELLs: ROK HOLD ($406.91, <3h held, stop=$400.77) + AMKR HOLD ($36.60, <3h held, stop=$34.66) + XOM HOLD ($161.67, <3h held, stop=$160.82) + NBIS HOLD ($115.53, <3h held, stop=$108.54). 0 BUYs: 0 RSI BUY signals; net-buy BUY=XOM (already held); surge MRNA count=1 (need 2). CB: daily -0.07%/weekly +0.28% OK. Acct≈$223.23. BP≈$104.70. Positions=4. Universe=502(cache).
 
