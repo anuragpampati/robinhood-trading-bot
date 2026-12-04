@@ -111,64 +111,11 @@
 ## 2026-12-03T14:14:00Z
 - SUMMARY: Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% (UP) OK. trading_halted=false. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache, 103 per signal file).
 
-## 2026-12-02T20:18:52Z
-- SUMMARY: Market OPEN (15:18 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; surge AAOI/NVDA count=1 (need 2 for intraday_surge, single-occurrence surge would be $13.65 after bearish_ema halving, below $15 min). CB: daily +2.5% (acct UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=544(cache).
-
-## 2026-12-02T19:16:39Z
-- SUMMARY: Market OPEN (14:16 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals; EOG net-buy-only (conf=None) fails bearish_ema 3/3-confidence gate. CB: daily -2.5% (acct UP)/weekly -0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503.
-
-## 2026-12-02T18:19:56Z
-- Action   : SELL MRVL
-- Price    : $153.945
-- Amount   : $32.54 | Shares: 0.211351
-- RSI      : 64.4 | EMA: BULLISH | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $146.96 (ATR trail) | Target was: $168.42
-- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
-- Regime   : bearish_ema
-- Reason   : Surge sell_date=today, current $153.945 > avg_cost $153.11 (+0.55%). Surge date exit.
-
 ## 2026-12-02T18:19:56Z (cycle summary)
 - SUMMARY: Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. 0 surge signals. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503 (542 cached).
 
-## 2026-12-02T17:16:59Z
-- SUMMARY: Market OPEN (12:16 ET). bearish_ema (SPY $738.71 < EMA200). 0 SELLs: MRVL sell_date=today but underwater -0.78% ($151.92 < avg $153.11), no exit triggers. 0 BUYs: EOG net-buy-only fails bearish_ema 3/3-confidence gate. CB: daily -2.3% (UP)/weekly 0.07% OK. Acct=$222.44. BP=$104.61. Positions=1 (MRVL). Universe=503.
-
-## 2026-12-02T16:16:11Z
-- Action   : SELL ONDS
-- Price    : $4.415
-- Amount   : $18.45 | Shares: 4.179193
-- RSI      : 62.6 | EMA: BULLISH | BB: ABOVE_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $4.19 (ATR trail) | Target was: $4.80
-- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
-- Regime   : bearish_ema
-- Reason   : Surge sell_date=today, current $4.415 > avg_cost $4.36 (+1.26%). Surge date exit.
-
-## 2026-12-02T16:16:08Z
-- Action   : SELL ASTS
-- Price    : $30.125
-- Amount   : $43.24 | Shares: 1.434985
-- RSI      : 66.1 | EMA: BULLISH | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $28.87 (ATR trail) | Target was: $33.08
-- Strategy : surge | Sell date: 2026-12-02 (surge date exit)
-- Regime   : bearish_ema
-- Reason   : Surge sell_date=today, current $30.125 > avg_cost $30.07 (+0.18%). Surge date exit.
-
 ## 2026-12-02T16:16:12Z (cycle summary)
 - SUMMARY: Market OPEN (11:16 ET). bearish_ema (SPY $738.76 < EMA200). 2 SELLs: ASTS surge-date-exit (+0.18%), ONDS surge-date-exit (+1.26%). 0 BUYs: bearish_ema requires 3/3 conf; only EOG net-buy at conf=2 (fails gate). 0 surge signals. Surge tracker cleared (TSM/DELL no longer 10%+ surge). MRVL HOLD (current $150.80 < avg_cost $153.11, no stop/take-profit). CB: daily +2.2%/weekly -0.2% OK. Acct=$222.25. BP=$104.61 (proceeds settling). Positions=1. Universe=503 (541 cached).
-
-## 2026-12-02T15:17:23Z
-- Action   : SELL VRT
-- Price    : $201.77
-- Amount   : $24.21 | Shares: 0.119985
-- RSI      : 72.27 | EMA: BULLISH | BB: ABOVE_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $194.19 (ATR trail) | Target was: $222.51
-- Strategy : surge | Sell date: 2026-12-02 (RSI signal override)
-- Regime   : bearish_ema
-- Reason   : RSI overbought 72.3 | price above BB upper band | sell_date=today | conf=2 ≥ 2 | held ~20h
 
 ## 2026-12-02T15:17:23Z (cycle summary)
 - SUMMARY: Market OPEN (10:17 ET). bearish_ema (SPY $739.13 < EMA200 $744.70). 1 SELL: VRT RSI-overbought (RSI=72.27, ABOVE_BAND, conf=2). 0 BUYs: 0 RSI buys, 0 net buys. Surge tracker: TSM (count=1, 536% buy vol surge), DELL (count=1, 163% buy vol surge) — both count<2, no trade. ASTS/MRVL/ONDS: all surge sell_date=today but price below avg_cost (surge exit requires profit), no stop/take-profit. CB: daily -1.6%/weekly +0.75% OK. Acct=$220.93. BP=$104.61 (VRT proceeds settling). Positions=3. Universe=103 (541 cached).

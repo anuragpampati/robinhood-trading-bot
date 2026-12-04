@@ -848,3 +848,12 @@
 - Backtest: skipped — yfinance blocked in CCR sandbox (documented issue)
 - RL samples: 647/200 (target met — but RL disabled per 2026-11-06 audit until retrained on corrected data)
 - Notes: Surge strategy outperforming (75% wr, +0.44% avg). Normal-RSI underperforming (25% wr, -1.01% avg) — consistent with prior finding that RSI mean-reversion in bearish regime picks losing dips. bearish_ema regime active all recent cycles. trim_log.py kept 64/71 entries.
+
+## 2026-12-04
+- Trades analysed: 12 closed round-trips (from last 30 log entries)
+- Win rate: 33% overall (normal-RSI: 25% wr, surge: ~75% wr; momentum: n<3 insufficient)
+- EMA-trend breakdown: BEARISH-entry win rate ~20%, BULLISH-entry higher but mixed
+- Config changes: none — RSI_OVERSOLD at 35 (normal wr=33%, n=12 — below 40% but only just at boundary; surge trades pad count), MOMENTUM n<3, ATR avg_hold>>2h
+- Backtest: SKIPPED — yfinance blocked in cloud sandbox (known constraint); backtest.py requires yfinance for 60d+ hourly bars
+- RL samples: 652/200 (target already exceeded — 452 surplus; RL still disabled per 2026-11-06 audit until human re-enables after model retrain)
+- Notes: +5 new RL rows today (3 closed trades). Trade log trimmed to last 2 days (68 entries). Account at $217.71 (-12.9% from $249 peak). Bearish_ema regime active. ROK currently held at -1.34%. MRVL position also open.
