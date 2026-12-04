@@ -1,3 +1,6 @@
+## 2026-12-04T20:15:24Z
+- SUMMARY: Market OPEN (~3:15 ET). bearish_ema (SPY $728.46 < EMA200 $743.94). 0 trades. ROK HOLD ($402.02, RSI=51.6 EMA=BULLISH BB=IN_BAND, stop=$400.77 OK, surge_date exit NOT triggered price $402.02 < entry $407.46). No RSI BUYs (0 BUY signals); C net-buy MODERATE SKIP (bearish_ema requires conf=3, C is net-buy-only conf=2). Surge tracker cleared (ONDS/COHR/LITE no longer ≥10% intraday). CB: daily -0.86%/weekly -2.20% OK. Acct=$217.71. BP=$104.70. Positions=1. Universe=103(watchlist,541 fetched).
+
 ## 2026-12-04T17:18:52Z
 - SUMMARY: Market OPEN (~12:18 ET). bearish_ema. 0 trades. ROK HOLD ($404.57, RSI=55.4 EMA=BULLISH BB=IN_BAND, stop=$400.77 OK, sell_date=today but price<cost) + XOM HOLD ($162.33, RSI=52.1 EMA=NEUTRAL BB=IN_BAND, stop=$160.82 OK, sell_date=today but price<cost). No RSI BUY signals (0); C net-buy BUY SKIPPED (bearish_ema requires conf=3, C is conf≤2). Surge: LITE cleared (no longer ≥10% intraday). CB: daily -0.74%/weekly -2.09% OK. Acct=$217.96. BP=$104.70. Positions=2. Universe=534(cache).
 
