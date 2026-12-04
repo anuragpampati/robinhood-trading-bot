@@ -1,3 +1,28 @@
+## 2026-12-04T15:17:25Z
+- Action   : SELL AMKR
+- Price    : $33.28
+- Amount   : $29.77 | Shares: 0.894841
+- RSI      : n/a (not in signal universe) | EMA: n/a | BB: n/a
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $34.66 triggered (ATR trail: $33.28 < $34.66) | Entry: $36.23
+- Strategy : surge exit | P&L: -8.1% (-$2.95)
+- Regime   : bearish_ema
+- Reason   : ATR trailing stop triggered. Price $33.28 < trail_stop $34.66. Hours held: ~22h. sell_date=2026-12-04 but price below avg_cost so surge date exit did not apply.
+
+## 2026-12-04T15:17:26Z
+- Action   : SELL NBIS
+- Price    : $99.75
+- Amount   : $15.93 | Shares: 0.159667
+- RSI      : n/a (not in signal universe) | EMA: n/a | BB: n/a
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $108.54 triggered (ATR trail: $99.75 < $108.54, also -12.6% loss) | Entry: $114.18
+- Strategy : surge exit | P&L: -12.6% (-$2.30)
+- Regime   : bearish_ema
+- Reason   : ATR trailing stop triggered. Price $99.75 < trail_stop $108.54 (also > -5% stop-loss: $99.75 < $108.47). Hours held: ~20h.
+
+## 2026-12-04T15:17:30Z (cycle summary)
+- SUMMARY: Market OPEN (~10:17 ET, in trade window). bearish_ema (SPY $729.92, down 1.3%). 2 SELLs: AMKR stop ($33.28<$34.66, -8.1%) + NBIS stop ($99.75<$108.54, -12.6%). 0 BUYs: 0 RSI BUY signals; bearish_ema requires conf=3; INTC surge count=1 (need 2). Remaining: ROK $402.07 (stop=$400.77 OK) + XOM $161.59 (stop=$160.82 OK). CB: daily -0.9%/weekly -2.2% OK. Acct≈$217.63. BP=$104.70 (cash $150.75 pending settlement). Positions=2. Universe=481(cache).
+
 ## 2026-12-04T14:15:53Z
 - SUMMARY: Market closed (pre-market ~9:16 ET). Buying power: $104.70. Equity positions: 4. Regime: bearish_ema. Account: $219.59. Universe fetched: 541(cache). All 4 positions are surge strategy with sell_date=today (2026-12-04). Pre-mkt prices: ROK $402.46 (-1.2% vs avg $407.46), AMKR $34.42 (-4.99% vs avg $36.23, BELOW trail_stop $34.66), XOM $162.55 (+0.08% vs avg $162.42), NBIS $106.83 (-6.44% vs avg $114.18, BELOW trail_stop $108.54). No trades placed (market closed). Circuit breaker: daily 0.0%/weekly 1.4% OK. Day reset to $219.59.
 
