@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:14:07Z",
+  "updated_at": "2026-12-07T18:19:48Z",
   "buying_power": 175.07,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -14,9 +14,9 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
-    "2026-12-07T17:14Z Market OPEN (~12:14 ET, in trade window). bearish_ema. 0 trades (0 RSI BUY signals; 0 net-buy BUYs; 0 surges; bearish_ema requires conf=3). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).",
-    "2026-12-07T16:12Z Market OPEN (~11:12 ET, in trade window). bearish_ema. 0 trades (0 RSI BUY signals; 0 net-buy BUYs; 0 surges; bearish_ema requires conf=3). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds ~$41.74 unsettled). Positions=0. Universe=103(540 fetched via cache).",
-    "2026-12-07T15:15Z Market OPEN (~10:15 ET, in trade window). bearish_ema. 1 SELL: ROK ATR_stop ($393.41<trail$400.77, -3.45% -$1.49). 0 BUYs (0 RSI buy signals, 0 net-buy buys, 0 surges). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (proceeds unsettled). Positions=0. Universe=103(553 fetched).",
-    "2026-12-07T14:16Z Market CLOSED (pre-market ~9:16 ET). bearish_ema. 0 trades. ROK HOLD ($402.84 last reg, stop=$400.77 OK, surge_date past price<avg; ⚠pre-market ~$396 below stop, likely stop at open). CB reset: daily 0.0%/weekly 0.0% (new Mon). Acct=$217.07. BP=$175.07. Positions=1. Universe=103(541 cached)."
+    "2026-12-07T18:19Z Market OPEN (~13:19 ET, in trade window). bearish_ema. 0 trades (1 RSI BUY SPY conf=2; bearish_ema requires conf=3; 0 net-buy BUYs; 0 surges). CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).",
+    "2026-12-07T17:14Z Market OPEN (~12:14 ET, in trade window). bearish_ema (SPY $721.47 < EMA200 $742.95, RSI=32.6). 0 trades. 0 RSI BUY signals; 0 net-buy BUY signals; 0 surges; bearish_ema requires conf=3. 16 RSI SELL signals (DIS/MCD/SHOP/RBLB/MO/AMT/AWK/AXON/CSCO/DASH/NWSA/WELL/GS/MNST/NWS/CVX — no positions held). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).",
+    "2026-12-07T16:12Z Market OPEN (~11:12 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUY signals; 0 net-buy BUY signals; 0 surges; bearish_ema regime requires conf=3. 21 RSI SELL signals + 10 net-buy SELL signals (no positions held — no action). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds ~$41.74 unsettled). Positions=0. Universe=103(540 fetched via cache).",
+    "2026-12-07T15:15Z Market OPEN (~10:15 ET, in trade window). bearish_ema. 1 SELL: ROK ATR_stop ($393.41<trail$400.77, -3.45% -$1.49). 0 BUYs (0 RSI buy signals, 0 net-buy buys, 0 surges). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (proceeds unsettled). Positions=0. Universe=103(553 fetched)."
   ]
 }
