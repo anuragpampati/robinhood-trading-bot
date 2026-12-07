@@ -1,3 +1,6 @@
+## 2026-12-07T14:16:09Z (cycle summary)
+- SUMMARY: Market CLOSED (pre-market ~9:16 ET). bearish_ema (SPY below 200-EMA). 0 trades. ROK HOLD ($402.84 last reg close, RSI=52.0 EMA=NEUTRAL BB=IN_BAND, stop=$400.77 OK; surge_date 2026-12-04 passed but price $402.84 < entry $407.46 — no surge exit; ⚠ pre-market ~$396 below trail_stop=$400.77, likely stop-loss at open). No RSI BUY signals; 10 net-buy SELL signals (market closed, no action). CB: daily 0.0%/weekly 0.0% (new day+week reset, Monday 12-07) OK. Acct=$217.07. BP=$175.07. Positions=1. Universe=103(541 cached, 8 skipped).
+
 ## 2026-12-04T20:15:24Z (cycle summary)
 - SUMMARY: Market OPEN (~3:15 ET). bearish_ema (SPY $728.46 < EMA200 $743.94). 0 trades. ROK HOLD ($402.02, stop=$400.77 OK, surge_date exit NOT triggered price $402.02 < avg $407.46). No RSI BUYs (0); C net-buy MODERATE SKIP (bearish_ema requires conf=3). Surge tracker cleared (ONDS/COHR/LITE no longer ≥10% intraday). CB: daily -0.86%/weekly -2.20% OK. Acct=$217.71. BP=$104.70. Positions=1. Universe=103(watchlist,541 fetched).
 
