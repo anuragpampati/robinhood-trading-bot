@@ -50,109 +50,17 @@
 ## 2026-12-04T18:18:00Z (cycle summary)
 - SUMMARY: Market OPEN (~1:18 ET, in trade window). bearish_ema. 1 SELL: XOM surge_date_exit ($162.50>avg$162.42, +0.05%). 0 BUYs: 0 RSI BUY signals; C net-buy MODERATE SKIPPED (bearish_ema conf<3); MRVL surge +30.0% count=1 amt~$13.68<$15 SKIP. ROK HOLD ($402.32, stop=$400.77 OK, sell_date=today but price<avg). CB: daily -0.84%/weekly -2.18% OK. Acct=$217.74. BP=$104.70 (XOM proceeds unsettled). Positions=1. Universe=103(watchlist,541 fetched).
 
-## 2026-12-04T18:17:21Z
-- Action   : SELL XOM
-- Price    : $162.50
-- Amount   : $24.32 | Shares: 0.149673
-- RSI      : 53.05 | EMA: NEUTRAL | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $160.82 | Target: $178.66
-- Strategy : surge | Sell date: 2026-12-04
-- Regime   : bearish_ema
-- Reason   : Surge date exit — sell_date 2026-12-04 reached, price $162.50 > avg_cost $162.42. P&L: +0.05% (+$0.02)
-
 ## 2026-12-04T16:18:48Z (cycle summary)
 - SUMMARY: Market OPEN (~11:18 ET, in trade window). bearish_ema (SPY below 200-EMA). 0 trades. ROK HOLD ($403.01, stop=$400.77 OK) + XOM HOLD ($162.22, stop=$160.82 OK). No RSI BUY signals. 1 net-buy BUY signal (C, conf=2 SKIPPED — bearish_ema requires conf=3). 1 surge signal (LITE +57.9%, amt=$13.68 < $15 min-order SKIP; count=1 in tracker). Surge tracker updated: INTC removed (no longer >=10% today), LITE added count=1. CB: daily -0.82%/weekly -2.17% OK. Acct=$217.78. BP=$104.70. Positions=2. Universe=103(watchlist from cache, 541 fetched).
-
-## 2026-12-04T15:17:25Z
-- Action   : SELL AMKR
-- Price    : $33.28
-- Amount   : $29.77 | Shares: 0.894841
-- RSI      : n/a (not in signal universe) | EMA: n/a | BB: n/a
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $34.66 triggered (ATR trail: $33.28 < $34.66) | Entry: $36.23
-- Strategy : surge exit | P&L: -8.1% (-$2.95)
-- Regime   : bearish_ema
-- Reason   : ATR trailing stop triggered. Price $33.28 < trail_stop $34.66. Hours held: ~22h. sell_date=2026-12-04 but price below avg_cost so surge date exit did not apply.
-
-## 2026-12-04T15:17:26Z
-- Action   : SELL NBIS
-- Price    : $99.75
-- Amount   : $15.93 | Shares: 0.159667
-- RSI      : n/a (not in signal universe) | EMA: n/a | BB: n/a
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $108.54 triggered (ATR trail: $99.75 < $108.54, also -12.6% loss) | Entry: $114.18
-- Strategy : surge exit | P&L: -12.6% (-$2.30)
-- Regime   : bearish_ema
-- Reason   : ATR trailing stop triggered. Price $99.75 < trail_stop $108.54 (also > -5% stop-loss: $99.75 < $108.47). Hours held: ~20h.
 
 ## 2026-12-04T15:17:30Z (cycle summary)
 - SUMMARY: Market OPEN (~10:17 ET, in trade window). bearish_ema (SPY $729.92, down 1.3%). 2 SELLs: AMKR stop ($33.28<$34.66, -8.1%) + NBIS stop ($99.75<$108.54, -12.6%). 0 BUYs: 0 RSI BUY signals; bearish_ema requires conf=3; INTC surge count=1 (need 2). Remaining: ROK $402.07 (stop=$400.77 OK) + XOM $161.59 (stop=$160.82 OK). CB: daily -0.9%/weekly -2.2% OK. Acct≈$217.63. BP=$104.70 (cash $150.75 pending settlement). Positions=2. Universe=481(cache).
 
-## 2026-12-04T14:15:53Z
-- SUMMARY: Market closed (pre-market ~9:16 ET). Buying power: $104.70. Equity positions: 4. Regime: bearish_ema. Account: $219.59. Universe fetched: 541(cache). All 4 positions are surge strategy with sell_date=today (2026-12-04). Pre-mkt prices: ROK $402.46 (-1.2% vs avg $407.46), AMKR $34.42 (-4.99% vs avg $36.23, BELOW trail_stop $34.66), XOM $162.55 (+0.08% vs avg $162.42), NBIS $106.83 (-6.44% vs avg $114.18, BELOW trail_stop $108.54). No trades placed (market closed). Circuit breaker: daily 0.0%/weekly 1.4% OK. Day reset to $219.59.
-
-## 2026-12-03T20:18:43Z
-- SUMMARY: Market OPEN (15:18 ET, in trade window). bearish_ema (SPY $738.69 < EMA200). 0 SELLs: ROK HOLD ($406.91, <3h held, stop=$400.77) + AMKR HOLD ($36.60, <3h held, stop=$34.66) + XOM HOLD ($161.67, <3h held, stop=$160.82) + NBIS HOLD ($115.53, <3h held, stop=$108.54). 0 BUYs: 0 RSI BUY signals; net-buy BUY=XOM (already held); surge MRNA count=1 (need 2). CB: daily -0.07%/weekly +0.28% OK. Acct≈$223.23. BP≈$104.70. Positions=4. Universe=502(cache).
-
-## 2026-12-03T19:18:46Z
-- Action   : BUY XOM
-- Price    : $162.42
-- Amount   : $24.31 | Shares: 0.149670
-- RSI      : 52.96 | EMA: BULLISH | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $160.82 (ATR trail) | Target: $178.66
-- Strategy : surge | Sell date: 2026-12-04
-- Regime   : bearish_ema
-- Reason   : Buy volume surge +113.9% vs prior day + 3-day net buy streak. Priority-4 surge trade. bearish_ema halved sizing ($97.24×0.5×0.5=$24.31).
-
-## 2026-12-03T19:18:56Z
-- Action   : BUY NBIS
-- Price    : $114.23
-- Amount   : $18.23 | Shares: 0.159590
-- RSI      : 67.25 | EMA: BULLISH | BB: ABOVE_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $108.54 (ATR trail) | Target: $125.65
-- Strategy : surge | Sell date: 2026-12-04
-- Regime   : bearish_ema
-- Reason   : Buy volume surge +43.9% vs prior day. Priority-4 surge trade. bearish_ema halved sizing ($72.93×0.5×0.5=$18.23).
-
 ## 2026-12-03T19:19:30Z (cycle summary)
 - SUMMARY: Market OPEN (14:19 ET). bearish_ema (SPY $738.35 < EMA200 $744.05). 0 SELLs: ROK HOLD ($406.71, <3h held) + AMKR HOLD ($36.22, <3h held). 2 BUYs: XOM surge +113.9% ($24.31, stop=$160.82) + NBIS surge +43.9% ($18.23, stop=$108.54). QBTS skipped (RSI SELL 85.75). No RSI BUY signals (0); CB: daily -0.05%/weekly -0.07% OK. Acct≈$222.77. BP≈$104.70. Positions=4. Universe=541(cache).
 
-## 2026-12-03T18:16:30Z
-- SUMMARY: Market OPEN (13:16 ET). bearish_ema (SPY $739.39 < EMA200 ~$744). 0 SELLs: ROK HOLD ($407.31, stop=$400.77 OK) + AMKR HOLD ($36.32, stop=$34.66 OK). No sell signals, no stop/TP triggers. 0 BUYs: no RSI BUY signals; SBUX surge count=1 (need 2); XOM/CVX net-buy blocked (bearish_ema 3/3-conf required). CB: daily -0.03%/weekly -0.15% OK. Acct=$222.94. BP=$147.24. Positions=2. Universe=541(cache).
-
-## 2026-12-03T17:19:46Z
-- Action   : BUY ROK
-- Price    : $407.46
-- Amount   : $43.22 | Shares: 0.106070
-- RSI      : 62.85 | EMA: BULLISH | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $400.77 (ATR trail) | Target: $448.21
-- Strategy : surge | Sell date: 2026-12-04
-- Regime   : bearish_ema
-- Reason   : Buy volume surge +2441.9% vs prior day (buy_surge_pct=24.42). Priority-4 surge trade. bearish_ema halved sizing ($172.88×0.5×0.5=$43.22).
-
-## 2026-12-03T17:19:54Z
-- Action   : BUY AMKR
-- Price    : $36.22
-- Amount   : $32.42 | Shares: 0.895080
-- RSI      : 59.01 | EMA: BULLISH | BB: IN_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $34.65 (ATR trail) | Target: $39.84
-- Strategy : surge | Sell date: 2026-12-04
-- Regime   : bearish_ema
-- Reason   : Buy volume surge +19.1% vs prior day (buy_surge_pct=0.191). Priority-4 surge trade. bearish_ema halved sizing ($129.66×0.5×0.5=$32.42).
-
 ## 2026-12-03T17:20:00Z (cycle summary)
 - SUMMARY: Market OPEN (12:19 ET). bearish_ema (SPY $739.13 < EMA200 $744.28). 0 SELLs: no open positions. 2 BUYs: ROK $43.22 (surge +2441.9%) + AMKR $32.42 (surge +19.1%). No RSI BUYs. CB: daily 0.0%/weekly -0.1% OK. Acct=$222.88. BP=~$147.24 post-orders. Positions=2. Universe=103(cache).
-
-## 2026-12-03T16:14:47Z
-- SUMMARY: Market OPEN (11:13 ET). bearish_ema (SPY below 200-EMA at $744.33, SPY=$736.80). 0 SELLs: no open positions. 0 BUYs: no RSI BUY signals (53 RSI SELL overbought); net-buy XOM/CVX conf=None fail bearish_ema 3/3-conf gate; BA surge +30.3% (count=1, need 2). Circuit breaker: daily 0.0%/weekly -0.1% OK. Buying power: $222.88. Equity positions: 0. Regime: bearish_ema. Account: $222.88. Universe fetched: 541 symbols (103 analyzed via cache mode). Notable: BA first surge sighting ($171.95, +30.3%) — if still surging next cycle will be intraday BUY candidate.
-
-## 2026-12-03T14:14:00Z
-- SUMMARY: Market CLOSED (09:14 ET). bearish_ema (SPY below EMA200). 0 SELLs: no open positions. 0 BUYs: market closed. CB: new day — day_start reset $222.88; weekly +0.1% (UP) OK. trading_halted=false. Acct=$222.88. BP=$222.88. Positions=0. Universe=529(cache, 103 per signal file).
 
 ## 2026-12-02T18:19:56Z (cycle summary)
 - SUMMARY: Market OPEN (13:19 ET). bearish_ema (SPY below EMA200). 1 SELL: MRVL surge-date-exit (+0.55%, $153.945 > avg $153.11). 0 BUYs: CBOE/EOG net-buy-only, fails bearish_ema 3/3-conf gate. 0 surge signals. CB: daily +2.5% (UP)/weekly +0.1% OK. Acct=$222.88. BP=$104.61 (unsettled). Positions=0. Universe=503 (542 cached).

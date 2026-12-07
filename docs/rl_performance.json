@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": 0.33,
-  "avg_win_pnl": 0.76,
-  "avg_loss_pnl": -1.97,
-  "risk_reward": 0.39,
-  "total_trades": 12,
-  "wins": 4,
-  "losses": 8,
+  "win_rate": 0.25,
+  "avg_win_pnl": 0.05,
+  "avg_loss_pnl": -8.05,
+  "risk_reward": null,
+  "total_trades": 4,
+  "wins": 1,
+  "losses": 3,
   "circuit_breaker_halts": 0,
-  "rl_training_samples": 652,
+  "rl_training_samples": 654,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest blocked (yfinance 403 in cloud CCR — known environment constraint). Trade stats from manual log analysis: 12 closed round-trips; 33% win rate; surge 75% wr +0.44% avg, normal-RSI 25% wr -1.01% avg. NO_CHANGE to thresholds (n<5 for RSI_OVERSOLD vs 40% threshold, momentum unwired, avg_hold>>2h). RL disabled (harmful per 2026-11-06 audit). Updated by daily learning CCR"
+  "note": "Backtest skipped — yfinance unavailable in cloud env, no historicals cache present. Win/loss stats from live closed trades (surge strategy only, n=4). NO_CHANGE to config — insufficient normal/momentum trades for threshold adjustment."
 }
