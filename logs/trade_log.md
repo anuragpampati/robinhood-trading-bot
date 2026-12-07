@@ -1,3 +1,6 @@
+## 2026-12-07T16:12:48Z (cycle summary)
+- SUMMARY: Market OPEN (~11:12 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUY signals; 0 net-buy BUY signals; 0 surges; bearish_ema regime requires conf=3. 21 RSI SELL signals + 10 net-buy SELL signals (no positions held — no action). CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds ~$41.74 unsettled). Positions=0. Universe=103(540 fetched via cache).
+
 ## 2026-12-07T15:15:30Z (cycle summary)
 - SUMMARY: Market OPEN (~10:15 ET, in trade window). bearish_ema. 1 SELL: ROK ATR_stop ($393.41<trail$400.77, -3.45% -$1.49). 0 BUYs: 0 RSI BUY signals; 0 net-buy BUYs; 0 surge signals; bearish_ema requires conf=3 for all buys. CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds ~$41.74 unsettled). Positions=0. Universe=103(watchlist; 553 fetched via cache but strategy used watchlist-only mode).
 
