@@ -1,3 +1,6 @@
+## 2026-12-07T19:15:00Z (cycle summary)
+- SUMMARY: Market OPEN (~14:15 ET, in trade window). bearish_ema (SPY RSI=33.8, EMA BEARISH). 0 trades. 1 RSI BUY (SPY conf=2 — bearish_ema requires conf=3, skipped); 0 net-buy BUYs; 0 surges. 5 RSI SELL signals (RBLX/NWS/REGN/CBOE/DPZ) + 10 net-buy SELLs (no positions held). CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
+
 ## 2026-12-07T18:19:48Z (cycle summary)
 - SUMMARY: Market OPEN (~13:19 ET, in trade window). bearish_ema (SPY RSI=32.0, EMA BEARISH). 0 trades. 1 RSI BUY (SPY conf=2 — bearish_ema requires conf=3, skipped); 0 net-buy BUYs; 0 surges. 10 net-buy SELL signals (no positions held). CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
 
