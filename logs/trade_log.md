@@ -1,3 +1,6 @@
+## 2026-12-08T14:15:24Z (cycle summary)
+- SUMMARY: Market closed (pre-open, ~09:15 ET). bearish_ema (SPY $721.05 < EMA50 $747.44). 0 trades. DIS held (surge exit pending when market opens: sell_date=2026-12-08, RSI=72.1 overbought, current $132.93 > avg $132.55). No RSI BUY signals; 0 net-buy BUYs; market closed — no surge scan. CB: daily 0.00%/weekly 0.08% OK. Acct=$216.89. BP=$185.54. Positions=1 (DIS). Universe=103(541 fetched via cache).
+
 ## 2026-12-07T20:21:39Z (cycle summary)
 - SUMMARY: Market OPEN (~15:21 ET, in trade window). bearish_ema. 1 BUY: DIS surge ($31.27, 0.2359 shares ~$132.56). 0 RSI BUYs; 0 net-buy BUYs; 1 volume surge signal (DIS buy_surge_pct=3.2467, 324.7% vs prior day). No positions prior — no SELL checks. CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP~$143.80 (est. after buy). Positions=1. Universe=103(541 via cache).
 
