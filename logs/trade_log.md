@@ -1,3 +1,17 @@
+## 2026-12-08T15:14:39Z (cycle summary)
+- SUMMARY: Market OPEN (~10:14 ET, in trade window). bearish_ema. SOLD DIS (RSI SELL conf=2 + surge date exit). 0 RSI BUYs; 0 net-buy BUYs; 0 surges (no buys in bearish_ema without conf=3). CB: daily 0.04%/weekly 0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
+
+## 2026-12-08T15:14:39Z
+- Action   : SELL DIS
+- Price    : $132.53
+- Amount   : $31.25 | Shares: 0.235910
+- RSI      : 72.1 | EMA: BULLISH | BB: ABOVE_BAND
+- RL       : null conf=null | null (RL disabled)
+- Stop     : $131.21 | Target: $145.82
+- Strategy : surge | Sell date: 2026-12-08
+- Regime   : bearish_ema
+- Reason   : RSI overbought (72.1) | price above BB upper band | surge sell_date=today | entry P&L: -0.02% ($132.53 vs avg $132.55)
+
 ## 2026-12-08T14:15:24Z (cycle summary)
 - SUMMARY: Market closed (pre-open, ~09:15 ET). bearish_ema (SPY $721.05 < EMA50 $747.44). 0 trades. DIS held (surge exit pending when market opens: sell_date=2026-12-08, RSI=72.1 overbought, current $132.93 > avg $132.55). No RSI BUY signals; 0 net-buy BUYs; market closed — no surge scan. CB: daily 0.00%/weekly 0.08% OK. Acct=$216.89. BP=$185.54. Positions=1 (DIS). Universe=103(541 fetched via cache).
 
