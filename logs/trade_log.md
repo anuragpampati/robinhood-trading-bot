@@ -1,3 +1,6 @@
+## 2026-12-08T16:13:45Z (cycle summary)
+- SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
+
 ## 2026-12-08T15:14:39Z (cycle summary)
 - SUMMARY: Market OPEN (~10:14 ET, in trade window). bearish_ema. SOLD DIS (RSI SELL conf=2 + surge date exit). 0 RSI BUYs; 0 net-buy BUYs; 0 surges (no buys in bearish_ema without conf=3). CB: daily 0.04%/weekly 0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
 
