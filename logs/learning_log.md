@@ -865,3 +865,11 @@
 - Backtest: skipped — yfinance unavailable, no historicals cache in cloud env
 - RL samples: 654/200 (READY — above threshold; run python -m strategy.rl_agent --train)
 - Notes: Account at $216.81 (-$33.19 from $250 start, -13.3%). Market in bearish_ema regime. Surge strategy losing: ROK -3.45%, AMKR -8.1%, NBIS -12.6%, XOM +0.05%. Only 1/4 surge trades profitable. DIS position open (surge, entry $132.56, sell_date=2026-12-08). Consider reviewing surge entry criteria — bearish_ema + surge may be systematically unprofitable.
+
+## 2026-12-08
+- Trades analysed: 8 (all surge strategy, last 30 log entries)
+- Win rate: 50% overall (surge: 50%, normal: n<5 insufficient, momentum: n<3 insufficient)
+- Config changes: none (n_trades below statistical threshold for all types; ATR condition not met)
+- Backtest: SKIPPED — yfinance blocked in cloud env, no RH historicals cache present
+- RL samples: 656/200 (threshold exceeded — RL READY, but RL DISABLED per CLAUDE.md, do not re-enable without human review)
+- Notes: Surge trades performing poorly recently — 4 stops hit (AMKR -8.1%, NBIS -12.6%, ROK -3.45%, DIS -0.02%) vs 4 small wins (avg +0.51%). Account at $216.81, down from $249 peak. bearish_ema regime continues to block most RSI/momentum signals. 2 open positions (ROK sold 2026-12-07, DIS sold 2026-12-08, currently 0 positions).

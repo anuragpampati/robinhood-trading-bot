@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": 0.25,
-  "avg_win_pnl": 0.05,
-  "avg_loss_pnl": -8.05,
+  "win_rate": 0.50,
+  "avg_win_pnl": 0.0051,
+  "avg_loss_pnl": -0.0604,
   "risk_reward": null,
-  "total_trades": 4,
-  "wins": 1,
-  "losses": 3,
+  "total_trades": 8,
+  "wins": 4,
+  "losses": 4,
   "circuit_breaker_halts": 0,
-  "rl_training_samples": 654,
+  "rl_training_samples": 656,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — yfinance unavailable in cloud env, no historicals cache present. Win/loss stats from live closed trades (surge strategy only, n=4). NO_CHANGE to config — insufficient normal/momentum trades for threshold adjustment."
+  "note": "Updated by daily learning CCR. Backtest skipped — yfinance blocked in cloud env, no RH historicals cache available. Trade metrics from last 8 closed surge trades in log (last 30 entries). Normal/momentum n_trades < threshold, no config changes warranted. RL disabled per CLAUDE.md (harmful — do not re-enable without human review)."
 }
