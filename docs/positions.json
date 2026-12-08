@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:13:45Z",
+  "updated_at": "2026-12-08T17:14:31Z",
   "buying_power": 185.54,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -9,15 +9,15 @@
   "week_start_value": 217.07,
   "week_start_date": "2026-12-07",
   "trading_enabled": true,
-  "kill_switch_pct": 0.20,
+  "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-08T17:14Z Market OPEN (~12:14 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges. CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54. Positions=0. Universe=103(499 via cache).",
     "2026-12-08T16:13Z Market OPEN (~11:13 ET). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema req conf=3). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS unsettled). Positions=0. Universe=103(541 via cache).",
     "2026-12-08T15:14Z SOLD DIS (RSI SELL conf=2 + surge date exit). Price $132.53, 0.235910 shares, $31.25. P&L -0.02%. bearish_ema. 0 BUY signals. Positions=0. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled).",
-    "2026-12-08T14:15Z Market CLOSED (pre-open ~09:15 ET). bearish_ema. 0 trades. DIS held — surge exit pending at open (sell_date=today, RSI=72.1). CB: daily 0.00%/weekly 0.08% OK. Acct=$216.89. BP=$185.54. Positions=1. Universe=103(541 via cache).",
-    "2026-12-07T20:21Z BUY DIS (surge) $31.27 at ~$132.56. bearish_ema. Stop=$131.21 (ATR), Target=$145.82. Buy vol ↑324.7% vs prior day. Acct=$216.81. BP~$143.80 (est.).",
-    "2026-12-07T19:15Z Market OPEN (~14:15 ET, in trade window). bearish_ema (SPY RSI=33.8). 0 trades (1 RSI BUY SPY conf=2; bearish_ema requires conf=3; 0 net-buy BUYs; 0 surges). 5 RSI SELLs + 10 net-buy SELLs (no positions). CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache)."
+    "2026-12-08T14:15Z Market CLOSED (pre-open ~09:15 ET). bearish_ema. 0 trades. DIS held \u2014 surge exit pending at open (sell_date=today, RSI=72.1). CB: daily 0.00%/weekly 0.08% OK. Acct=$216.89. BP=$185.54. Positions=1. Universe=103(541 via cache).",
+    "2026-12-07T20:21Z BUY DIS (surge) $31.27 at ~$132.56. bearish_ema. Stop=$131.21 (ATR), Target=$145.82. Buy vol \u2191324.7% vs prior day. Acct=$216.81. BP~$143.80 (est.)."
   ]
 }
