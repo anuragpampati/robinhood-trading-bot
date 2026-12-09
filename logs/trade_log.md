@@ -45,17 +45,6 @@
 ## 2026-12-07T20:21:39Z (cycle summary)
 - SUMMARY: Market OPEN (~15:21 ET, in trade window). bearish_ema. 1 BUY: DIS surge ($31.27, 0.2359 shares ~$132.56). 0 RSI BUYs; 0 net-buy BUYs; 1 volume surge signal (DIS buy_surge_pct=3.2467, 324.7% vs prior day). No positions prior — no SELL checks. CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP~$143.80 (est. after buy). Positions=1. Universe=103(541 via cache).
 
-## 2026-12-07T20:21:39Z
-- Action   : BUY DIS
-- Price    : $132.56
-- Amount   : $31.27 | Shares: 0.2359
-- RSI      : 69.66 | EMA: BULLISH | BB: ABOVE_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $131.21 (ATR trail) | Target: $145.82
-- Strategy : surge | Sell date: 2026-12-08
-- Regime   : bearish_ema
-- Reason   : Surge: Buy vol ↑324.7% vs prior day | 1d streak | latest 1.32M | OBV 0.9M/day
-
 ## 2026-12-07T19:15:00Z (cycle summary)
 - SUMMARY: Market OPEN (~14:15 ET, in trade window). bearish_ema (SPY RSI=33.8, EMA BEARISH). 0 trades. 1 RSI BUY (SPY conf=2 — bearish_ema requires conf=3, skipped); 0 net-buy BUYs; 0 surges. 5 RSI SELL signals (RBLX/NWS/REGN/CBOE/DPZ) + 10 net-buy SELLs (no positions held). CB: daily 0.12%/weekly 0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
 
@@ -70,17 +59,6 @@
 
 ## 2026-12-07T15:15:30Z (cycle summary)
 - SUMMARY: Market OPEN (~10:15 ET, in trade window). bearish_ema. 1 SELL: ROK ATR_stop ($393.41<trail$400.77, -3.45% -$1.49). 0 BUYs: 0 RSI BUY signals; 0 net-buy BUYs; 0 surge signals; bearish_ema requires conf=3 for all buys. CB: daily -0.12%/weekly -0.12% OK. Acct=$216.81. BP=$175.07 (ROK proceeds ~$41.74 unsettled). Positions=0. Universe=103(watchlist; 553 fetched via cache but strategy used watchlist-only mode).
-
-## 2026-12-07T15:15:18Z
-- Action   : SELL ROK
-- Price    : $393.41
-- Amount   : $41.74 | Shares: 0.106071
-- RSI      : 35.37 | EMA: BEARISH | BB: BELOW_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $400.77 (ATR trail hit) | Target: $448.21
-- Strategy : surge | Sell date: ATR trailing stop
-- Regime   : bearish_ema
-- Reason   : ATR trailing stop triggered. Price $393.41 < trail_stop $400.77. Entry 2026-12-03, hold ~93h. PnL -3.45% (-$1.49)
 
 ## 2026-12-07T14:16:09Z (cycle summary)
 - SUMMARY: Market CLOSED (pre-market ~9:16 ET). bearish_ema (SPY below 200-EMA). 0 trades. ROK HOLD ($402.84 last reg close, RSI=52.0 EMA=NEUTRAL BB=IN_BAND, stop=$400.77 OK; surge_date 2026-12-04 passed but price $402.84 < entry $407.46 — no surge exit; ⚠ pre-market ~$396 below trail_stop=$400.77, likely stop-loss at open). No RSI BUY signals; 10 net-buy SELL signals (market closed, no action). CB: daily 0.0%/weekly 0.0% (new day+week reset, Monday 12-07) OK. Acct=$217.07. BP=$175.07. Positions=1. Universe=103(541 cached, 8 skipped).

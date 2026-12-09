@@ -873,3 +873,11 @@
 - Backtest: SKIPPED — yfinance blocked in cloud env, no RH historicals cache present
 - RL samples: 656/200 (threshold exceeded — RL READY, but RL DISABLED per CLAUDE.md, do not re-enable without human review)
 - Notes: Surge trades performing poorly recently — 4 stops hit (AMKR -8.1%, NBIS -12.6%, ROK -3.45%, DIS -0.02%) vs 4 small wins (avg +0.51%). Account at $216.81, down from $249 peak. bearish_ema regime continues to block most RSI/momentum signals. 2 open positions (ROK sold 2026-12-07, DIS sold 2026-12-08, currently 0 positions).
+
+## 2026-12-09
+- Trades analysed: 8 closed trades (all surge strategy; normal n=2 < 5 threshold)
+- Win rate: 50% overall (surge: 4/8 = 50%; normal: 0/2 insufficient; momentum: n=0 never wired in)
+- Config changes: none (NO_CHANGE — insufficient sample sizes for all strategy types: normal n=2<5, momentum n=0<3, ATR avg hold ~41h not fast stop-outs)
+- Backtest: skipped — yfinance blocked in cloud env (no RH historicals cache available)
+- RL samples: 656/200 (threshold exceeded; RL remains disabled per CLAUDE.md — confirmed harmful 2026-11-06, do not re-enable without human review)
+- Notes: Surge strategy disabled 2026-12-04 (negative-expectancy backtest). Account in bearish_ema regime; 0 positions held. No new closed trades since yesterday. Trade log trimmed to 75 entries (last 2 days).
