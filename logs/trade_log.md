@@ -1,3 +1,6 @@
+## 2026-12-09T16:15Z
+- SUMMARY: Market OPEN (~11:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 1 net-buy BUY (AVAV — blocked: bearish_ema req conf=3, RSI SELL conflicts); 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs: AVAV/COIN (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache).
+
 ## 2026-12-09T15:15Z
 - SUMMARY: Market OPEN (~10:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs signaled: COIN/AVAV/KTOS (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(537 via cache).
 
