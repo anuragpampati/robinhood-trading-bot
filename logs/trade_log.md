@@ -1,3 +1,6 @@
+## 2026-12-09T18:15Z
+- SUMMARY: Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 1 net-buy BUY (AVAV — blocked: bearish_ema conf<3 + RSI SELL overbought conflicts); 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs: AVAV (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).
+
 ## 2026-12-09T17:15Z
 - SUMMARY: Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 2 net-buy BUYs (WMT — blocked: bearish_ema conf<3; AVAV — blocked: bearish_ema + RSI SELL conflicts); 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs: AVAV (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).
 
