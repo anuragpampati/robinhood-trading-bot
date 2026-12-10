@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-10T14:14:46.011749+00:00",
+  "timestamp": "2026-12-10T15:14:28.773223+00:00",
   "mode": "quick",
   "universe_size": 103,
-  "market_open": false,
-  "in_trade_window": false,
+  "market_open": true,
+  "in_trade_window": true,
   "trading_halted": false,
   "halt_reason": null,
   "market_regime": "bearish_ema",
@@ -1073,6 +1073,34 @@
       "rl_confidence": null
     },
     {
+      "ticker": "INFQ",
+      "action": "HOLD",
+      "price": 9.075,
+      "rsi": 51.75,
+      "ema_trend": "BEARISH",
+      "bb_signal": "IN_BAND",
+      "confidence": 0,
+      "atr_pct": 0.0281,
+      "reason": "RSI=51.7 (stable), BB=IN_BAND, EMA=BEARISH",
+      "fib_target": 10,
+      "rl_action": null,
+      "rl_confidence": null
+    },
+    {
+      "ticker": "ONDS",
+      "action": "HOLD",
+      "price": 4.13,
+      "rsi": 51.34,
+      "ema_trend": "BEARISH",
+      "bb_signal": "IN_BAND",
+      "confidence": 0,
+      "atr_pct": 0.0268,
+      "reason": "RSI=51.3 (stable), BB=IN_BAND, EMA=BEARISH",
+      "fib_target": 7,
+      "rl_action": null,
+      "rl_confidence": null
+    },
+    {
       "ticker": "AVAV",
       "action": "HOLD",
       "price": 139.99,
@@ -1674,6 +1702,15 @@
   ],
   "net_buy_sell_signals": [
     {
+      "ticker": "INFQ",
+      "price": 9.075,
+      "net_buy_d2": -53842,
+      "net_buy_d3": -483158,
+      "obv_slope": -2015874,
+      "score": 0.0,
+      "reason": "Net buy reversed: -0.05M \u2192 -0.48M | OBV -2.0M/day"
+    },
+    {
       "ticker": "RIVN",
       "price": 10.8,
       "net_buy_d2": 7931964,
@@ -1753,15 +1790,6 @@
       "obv_slope": -6660165,
       "score": 0.0,
       "reason": "Net buy reversed: 2.48M \u2192 -1.15M | OBV -6.7M/day"
-    },
-    {
-      "ticker": "MCD",
-      "price": 282.31,
-      "net_buy_d2": 353528,
-      "net_buy_d3": -97283,
-      "obv_slope": -367100,
-      "score": 0.0,
-      "reason": "Net buy reversed: 0.35M \u2192 -0.10M | OBV -0.4M/day"
     }
   ],
   "surge_signals": []
