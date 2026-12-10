@@ -1,5 +1,8 @@
 # Crypto Trade Log — Robinhood Agentic Account
 
+## 2026-12-10T01:15:00Z
+- SUMMARY: Crypto cycle — no trades. Positions: 0. Total crypto value: $0.00. Regime: unknown (yfinance blocked). NOTE: yfinance proxy-blocked in CCR sandbox; signal engine produced 0 signals. Kill switches clear (trading_halted=false, trading_enabled=true). No open positions to exit. Current spot (mark): BTC $49,585.87 | ETH $1,490.37 | SOL $61.11 | XRP $0.8069 | LTC $35.47 | ADA $0.12876 | LINK $7.430 | AVAX $5.695 | DOGE $0.04854 | BCH $185.85. Account value: $216.81. PERSISTENT OUTAGE: day 86 (since >=2026-09-16) — crypto engine non-functional in CCR sandbox; no get_crypto_historicals MCP endpoint exists to replace yfinance for OHLCV data. BTC +4.5% today ($47,437→$49,586).
+
 ## 2026-12-09T01:15:00Z
 - SUMMARY: Crypto cycle — no trades. Positions: 0. Total crypto value: $0.00. Regime: unknown (yfinance blocked). NOTE: yfinance proxy-blocked in CCR sandbox; signal engine produced 0 signals. Kill switches clear (trading_halted=false, trading_enabled=true). No open positions to exit. Current spot (mark): BTC $47,436.89 | ETH $1,427.38 | SOL $59.86 | XRP $0.7892 | LTC $34.83 | ADA $0.1277 | LINK $7.270 | AVAX $5.673 | DOGE $0.04848 | BCH $187.40. Account value: $216.81. PERSISTENT OUTAGE: day 85 (since >=2026-09-16) — crypto engine non-functional in CCR sandbox; no get_crypto_historicals MCP endpoint exists to replace yfinance for OHLCV data.
 
