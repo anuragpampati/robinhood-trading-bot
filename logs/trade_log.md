@@ -1,3 +1,6 @@
+## 2026-12-10T14:14Z
+- SUMMARY: Market CLOSED (~9:14 ET). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); net-buy BUYs: PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE (all blocked: market closed); RSI SELLs: RBLX (none held). 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(529 via cache).
+
 ## 2026-12-09T20:16Z
 - SUMMARY: Market OPEN (~15:16 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 4 net-buy BUYs (PLTR RSI=68.7 HOLD — blocked: bearish_ema conf<3; AVAV RSI=85.1 HOLD/overbought — blocked: bearish_ema conf<3; WMT RSI=40.2 HOLD — blocked: bearish_ema conf<3; PL RSI=58.2 HOLD — blocked: bearish_ema conf<3); 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(540 via cache).
 
