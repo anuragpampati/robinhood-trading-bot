@@ -881,3 +881,12 @@
 - Backtest: skipped — yfinance blocked in cloud env (no RH historicals cache available)
 - RL samples: 656/200 (threshold exceeded; RL remains disabled per CLAUDE.md — confirmed harmful 2026-11-06, do not re-enable without human review)
 - Notes: Surge strategy disabled 2026-12-04 (negative-expectancy backtest). Account in bearish_ema regime; 0 positions held. No new closed trades since yesterday. Trade log trimmed to 75 entries (last 2 days).
+
+## 2026-12-10
+- Trades analysed: 7 normal RSI + 11 surge (surge disabled 2026-12-04)
+- Win rate: 42.9% overall normal RSI (3W/4L); surge 63.6% (7W/4L, already disabled)
+- EMA-trend: BULLISH entry ~50% win, BEARISH entry ~50% win (bearish wins mostly surge exits)
+- Config changes: none (RSI_OVERSOLD win_rate 42.8% borderline/above 40% threshold; recently restored to 35 from 40 on 2026-11-29 — avoiding small-sample oscillation)
+- Backtest: SKIPPED — sandbox lacks yfinance, no historicals cache available
+- RL samples: 656/200 (target exceeded — RL READY)
+- Notes: SPY RSI at 24-27 all day (extreme panic zone, all BUYs blocked). Account $216.81, peak $249. Bearish_ema regime with 0 trades today. Surge strategy disabled after backtest showed negative expectancy. RL boost disabled since 2026-11-06.

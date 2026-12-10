@@ -28,31 +28,11 @@
 ## 2026-12-09T15:15Z
 - SUMMARY: Market OPEN (~10:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs signaled: COIN/AVAV/KTOS (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(537 via cache).
 
-## 2026-12-08T20:14Z
-- SUMMARY: Market OPEN (~15:14 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges. CB: daily 0.04%/weekly 0.12% OK. Acct=$216.81. BP=$185.54. Positions=0. Universe=103(541 via cache).
-
-## 2026-12-08T19:14Z
-- SUMMARY: Market OPEN (~14:14 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$185.54. Positions=0. Universe=103(541 via cache).
-
-## 2026-12-08T18:15Z
-- SUMMARY: Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 3 net-buy BUYs (HAS, COST, LH — blocked: bearish_ema requires conf=3/3, no RSI BUY confirms). 0 surges. CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54. Positions=0. Universe=503(541 via cache).
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 
 ## 2026-12-08T15:14:39Z (cycle summary)
 - SUMMARY: Market OPEN (~10:14 ET, in trade window). bearish_ema. SOLD DIS (RSI SELL conf=2 + surge date exit). 0 RSI BUYs; 0 net-buy BUYs; 0 surges (no buys in bearish_ema without conf=3). CB: daily 0.04%/weekly 0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0. Universe=103(541 fetched via cache).
-
-## 2026-12-08T15:14:39Z
-- Action   : SELL DIS
-- Price    : $132.53
-- Amount   : $31.25 | Shares: 0.235910
-- RSI      : 72.1 | EMA: BULLISH | BB: ABOVE_BAND
-- RL       : null conf=null | null (RL disabled)
-- Stop     : $131.21 | Target: $145.82
-- Strategy : surge | Sell date: 2026-12-08
-- Regime   : bearish_ema
-- Reason   : RSI overbought (72.1) | price above BB upper band | surge sell_date=today | entry P&L: -0.02% ($132.53 vs avg $132.55)
 
 ## 2026-12-08T14:15:24Z (cycle summary)
 - SUMMARY: Market closed (pre-open, ~09:15 ET). bearish_ema (SPY $721.05 < EMA50 $747.44). 0 trades. DIS held (surge exit pending when market opens: sell_date=2026-12-08, RSI=72.1 overbought, current $132.93 > avg $132.55). No RSI BUY signals; 0 net-buy BUYs; market closed — no surge scan. CB: daily 0.00%/weekly 0.08% OK. Acct=$216.89. BP=$185.54. Positions=1 (DIS). Universe=103(541 fetched via cache).
