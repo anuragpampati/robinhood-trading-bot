@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:15:07Z",
+  "updated_at": "2026-12-10T18:14:00Z",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -14,12 +14,11 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-10T18:14Z Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades. PANIC: SPY RSI=26.43 (<30) — ALL BUYs BLOCKED. 0 RSI BUYs (conf>=2); 0 net-buy BUYs; 0 surges. Net-buy SELLs: AUR/WFC/BE/BAC/C (none held). CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(536 via cache).",
     "2026-12-10T17:15Z Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. 1 RSI BUY: SPY RSI=29.0 conf=2 (blocked: panic SPY RSI<30; bearish_ema conf<3). 0 net-buy BUYs. RSI SELLs: PL (not held). Net-buy SELLs: 41 (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
     "2026-12-10T16:15Z Market OPEN (~11:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema conf<3); RSI SELLs: RBLX (not held). CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(518 via cache).",
     "2026-12-10T15:15Z Market OPEN (~10:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema conf<3); RSI SELLs: RBLX (none held); 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
     "2026-12-10T14:14Z Market CLOSED (~9:14 ET). bearish_ema. 0 trades. 0 RSI BUYs; net-buy BUYs: PLTR/DELL/RGTI/QQQ/SPY/AVAV (blocked: market closed); RSI SELLs: RBLX (none held). CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(529 via cache).",
-    "2026-12-09T20:16Z Market OPEN (~15:16 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 4 net-buy BUYs (PLTR/AVAV/WMT/PL — all blocked: bearish_ema conf<3); 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(540 via cache).",
-    "2026-12-09T19:15Z Market OPEN (~14:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 2 net-buy BUYs (PLTR RSI=68.5 HOLD blocked: bearish_ema conf<3; AVAV RSI=83.2 HOLD/overbought blocked: bearish_ema conf<3); 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-09T18:15Z Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 1 net-buy BUY (AVAV — blocked: bearish_ema conf<3 + RSI SELL overbought conflicts); 0 surges. CB: daily 0.0%/weekly 0.12% OK. RSI SELLs: AVAV (none held). Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache)."
+    "2026-12-09T20:16Z Market OPEN (~15:16 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); 4 net-buy BUYs (PLTR/AVAV/WMT/PL — all blocked: bearish_ema conf<3); 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(540 via cache)."
   ]
 }
