@@ -1,3 +1,6 @@
+## 2026-12-10T20:16:21Z
+- SUMMARY: Market OPEN (~15:16 ET, in trade window). bearish_ema. 0 trades. PANIC: SPY RSI=24.49 (<30) — ALL BUYs BLOCKED. 0 RSI BUYs (conf>=2); 0 net-buy BUYs. Net-buy SELLs: AUR/WFC/BAC/BE/C (10 total — none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).
+
 ## 2026-12-10T17:15:07Z
 - SUMMARY: Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades placed. 1 RSI BUY: SPY RSI=29.0 conf=2 — blocked (panic filter: SPY RSI<30; bearish_ema requires conf=3). 0 net-buy BUYs. RSI SELLs: PL (not held). Net-buy SELLs: 41 tickers (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103 (541 via cache).
 
