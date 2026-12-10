@@ -1,3 +1,6 @@
+## 2026-12-10T16:15:17Z
+- SUMMARY: Market OPEN (~11:15 ET, in trade window). bearish_ema. 0 trades placed. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema requires conf=3); RSI SELLs: RBLX (not held). Net-buy SELLs: RIVN/DKNG/TSLA/NOW/MRNA/GM/UBER/MCD/BAC/WFC (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(518 via cache).
+
 ## 2026-12-10T15:15:50Z
 - SUMMARY: Market OPEN (~10:15 ET, in trade window). Regime: bearish_ema. 0 trades placed. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema requires conf=3); RSI SELLs: RBLX (not held). 0 surges. Circuit breaker: daily 0.0%/weekly 0.1% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(541 via cache).
 
