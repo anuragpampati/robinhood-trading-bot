@@ -1,3 +1,6 @@
+## 2026-12-11T20:14:44Z
+- SUMMARY: Market OPEN (~15:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (not computed in cache run). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. RSI SELLs: AVGO conf=2 (not held). Net-buy SELLs: WMT/CRM/IREN/DELL/SBUX/DIS/BA/XOM/ONDS/GM (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
+
 ## 2026-12-11T18:15:00Z
 - SUMMARY: Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=38.05 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/NFLX/RBLX conf=2 (none held). Net-buy SELLs: WMT (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
 

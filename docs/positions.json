@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:14:23Z",
+  "updated_at": "2026-12-11T20:14:44Z",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -14,11 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-11T20:14Z Market OPEN (~15:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (not computed in cache run). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. RSI SELLs: AVGO conf=2 (not held). Net-buy SELLs: WMT/CRM/IREN/DELL/SBUX/DIS/BA/XOM/ONDS/GM (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
     "2026-12-11T19:14Z Market OPEN (~14:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=36.92 (not panic). 0 RSI BUYs (conf>=2, bearish_ema requires 3/3); 0 net-buy BUYs. RSI SELLs: AVGO/META conf=2 (none held). Net-buy SELLs: WMT/DIS/CRM/GM/SBUX (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(532 via cache).",
     "2026-12-11T18:15Z Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=38.05 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/NFLX/RBLX conf=2 (none held). Net-buy SELLs: WMT (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
     "2026-12-11T17:15Z Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=38.4 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: XOM/WMT (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-11T16:17Z Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.68 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: WMT/MCD/F (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-11T15:15Z Market OPEN (~10:15 ET, in trade window). bearish_ema. 0 trades. PANIC: SPY RSI=24.1 (<30) — ALL BUYs BLOCKED. 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: RBLX conf=2 (not held). Net-buy SELLs: MCD/WMT/GM (none held). 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-11T14:18Z Market CLOSED (~9:18 ET, pre-market). bearish_ema. 0 trades. SPY RSI=23.3 (PANIC<30) — ALL BUYs would be blocked. No RSI BUYs (conf>=2). No net-buy BUYs. Net-buy SELLs: T/KHC/KO/KDP/GIS (10 total — none held). CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=503(full_universe via cache)."
+    "2026-12-11T16:17Z Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.68 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: WMT/MCD/F (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache)."
   ]
 }
