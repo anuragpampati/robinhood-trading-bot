@@ -890,3 +890,11 @@
 - Backtest: SKIPPED — sandbox lacks yfinance, no historicals cache available
 - RL samples: 656/200 (target exceeded — RL READY)
 - Notes: SPY RSI at 24-27 all day (extreme panic zone, all BUYs blocked). Account $216.81, peak $249. Bearish_ema regime with 0 trades today. Surge strategy disabled after backtest showed negative expectancy. RL boost disabled since 2026-11-06.
+
+## 2026-12-11
+- Trades analysed: 10 closed round-trips (normal RSI: KIM+1.47%, PSA+1.25%, AIG+0.30%, GDDY+0.57% wins; ABNB-1.41%, TTWO-1.61%, BRO~-0.3%, HIG~-0.3%, GE-1.14%, VTR-1.87% losses)
+- Win rate: 40% overall (normal: 40% [4W/6L], momentum: n/a (unwired), surge: 50% [4W/4L, disabled 2026-12-04])
+- Config changes: none — RSI_OVERSOLD at exact 40% threshold (not <40%), momentum unwired (n=0<3), ATR threshold not triggered (avg_hold >>2h)
+- Backtest: skipped — sandbox lacks yfinance access and no rh_historicals_cache.json present for --from-cache mode
+- RL samples: 656/200 (target exceeded — RL still disabled per 2026-11-06 audit)
+- Notes: 0 new closed trades today; bearish_ema regime continues with SPY below 50-day EMA (RSI 33-39 range, panic block active Dec 10); 0 trades placed all week due to bearish_ema 3/3-conf gate; account at $216.81 (-13.3% from $250 peak, above $200 kill switch floor); surge strategy confirmed disabled; trim_log kept 76/85 entries

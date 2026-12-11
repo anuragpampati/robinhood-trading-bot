@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": 0.429,
-  "avg_win_pnl": 0.826,
-  "avg_loss_pnl": -1.608,
-  "risk_reward": 0.514,
-  "total_trades": 7,
-  "wins": 3,
-  "losses": 4,
+  "win_rate": 0.40,
+  "avg_win_pnl": 0.898,
+  "avg_loss_pnl": -1.105,
+  "risk_reward": 0.813,
+  "total_trades": 10,
+  "wins": 4,
+  "losses": 6,
   "circuit_breaker_halts": 0,
   "rl_training_samples": 656,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — sandbox lacks yfinance and no historicals cache; metrics from trade log analysis (normal RSI strategy, last 30 entries). Surge strategy (n=11, 63.6% win_rate) already disabled 2026-12-04. Config: NO_CHANGE (RSI win_rate 42.8% borderline, RSI_OVERSOLD recently restored to 35, small sample). Updated by daily learning CCR"
+  "note": "Backtest skipped — sandbox lacks yfinance and no historicals cache. Metrics from trade log analysis (normal RSI strategy, last 30 entries, Oct-Dec 2026 closed round-trips). Surge strategy disabled 2026-12-04. Config: NO_CHANGE — normal win_rate 40% not < 40%; momentum signal unwired (n=0 < 3); avg_hold_hours >>2h so ATR threshold unchanged. Updated by daily learning CCR"
 }
