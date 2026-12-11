@@ -1,3 +1,6 @@
+## 2026-12-11T14:18:09Z
+- SUMMARY: Market CLOSED (~9:18 ET, pre-market). Buying power: $216.81. Equity positions: 0. Regime: bearish_ema. Account: $216.81. Universe fetched: 503 (full_universe via cache). SPY RSI: 23.3 (very oversold, PANIC territory). No RSI BUYs (conf>=2). No net-buy BUYs. Net-buy SELLs: T/KHC/KO/KDP/GIS (10 total — none held). CB: daily 0.0%/weekly 0.1% OK. Kill switch: trading_enabled=true.
+
 ## 2026-12-10T19:15:00Z
 - SUMMARY: Market OPEN (~14:15 ET, in trade window). bearish_ema. 0 trades placed. PANIC: SPY RSI=25.15 (<30) — ALL BUYs BLOCKED (except surge/intraday_surge). 1 RSI BUY: SPY conf=2 (blocked: PANIC SPY RSI<30; bearish_ema conf<3). 0 net-buy BUYs. RSI SELLs: MRCY conf=2 (not held). Net-buy SELLs: AUR/WFC/CVX/BAC/BE/C/ASTS/UBER/SNOW (none held). 0 surges. CB: daily 0.00%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(541 via cache).
 
