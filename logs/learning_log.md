@@ -898,3 +898,13 @@
 - Backtest: skipped — sandbox lacks yfinance access and no rh_historicals_cache.json present for --from-cache mode
 - RL samples: 656/200 (target exceeded — RL still disabled per 2026-11-06 audit)
 - Notes: 0 new closed trades today; bearish_ema regime continues with SPY below 50-day EMA (RSI 33-39 range, panic block active Dec 10); 0 trades placed all week due to bearish_ema 3/3-conf gate; account at $216.81 (-13.3% from $250 peak, above $200 kill switch floor); surge strategy confirmed disabled; trim_log kept 76/85 entries
+
+## 2026-12-14
+- Trades analysed: 8 (all surge strategy, Dec 2-8 2026; normal RSI n=0 — blocked by bearish_ema 3/3 conf)
+- Win rate: 62.5% overall (normal: N/A n=0, surge: 62.5% n=8, intraday_surge: N/A n=0)
+- EMA-entry breakdown: 100% bearish_ema entries (0 bullish visible)
+- Avg P&L: -2.73% (wins avg +0.46%, losses avg -8.05% — skewed by AMKR -8.1%, NBIS -12.6%)
+- Config changes: none (RSI_OVERSOLD: n_trades=0 <5; MOMENTUM_VOL_MIN: unwired signal n=0 <3; ATR_VOLATILITY_THRESHOLD: stopped-out avg_hold=45h not <2h)
+- Backtest: skipped — sandbox lacks yfinance and no historicals cache available
+- RL samples: 656/200 (target met; RL boost disabled until human re-enables after retraining)
+- Notes: Surge strategy disabled 2026-12-04. Account in bearish_ema regime, 0 open positions, $216.81. No new trades since Dec 8. All 8 recent entries were BEARISH EMA — validating concern from prior audit (81% bearish-entry rate). Win rate inflated by 5 small surge-date exits; R:R 0.058 poor.

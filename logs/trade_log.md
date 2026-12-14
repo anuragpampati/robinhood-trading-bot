@@ -16,36 +16,6 @@
 ## 2026-12-14T14:16:35Z
 - SUMMARY: Market CLOSED (~9:16 ET, pre-open). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs. RSI SELLs: AVGO/META conf=2 (none held). Net-buy SELLs: F/XOM/GM/WMT/IREN/CRM/DIS/EOSE/ONDS/SBUX (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(548 via cache). Kill switch: trading_enabled=true.
 
-## 2026-12-11T20:14:44Z
-- SUMMARY: Market OPEN (~15:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (not computed in cache run). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. RSI SELLs: AVGO conf=2 (not held). Net-buy SELLs: WMT/CRM/IREN/DELL/SBUX/DIS/BA/XOM/ONDS/GM (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-11T19:14:23Z
-- SUMMARY: Market OPEN (~14:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=36.92 (not panic). 0 RSI BUYs (conf>=2, bearish_ema requires 3/3); 0 net-buy BUYs. RSI SELLs: AVGO/META conf=2 (none held). Net-buy SELLs: WMT/DIS/CRM/GM/SBUX (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(532 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-11T17:15:51Z
-- SUMMARY: Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=38.4 (not panic). 0 RSI BUYs (conf>=2, bearish_ema requires 3/3); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: XOM/WMT (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-11T16:17:16Z
-- SUMMARY: Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.68 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: WMT/MCD/F (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-11T16:15:47Z
-- SUMMARY: Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.68 (not panic). 0 RSI BUYs (conf>=2); 0 net-buy BUYs. RSI SELLs: AVGO/META/RBLX conf=2 (none held). Net-buy SELLs: WMT/MCD/F (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-10T19:15:00Z
-- SUMMARY: Market OPEN (~14:15 ET, in trade window). bearish_ema. 0 trades placed. PANIC: SPY RSI=25.15 (<30) — ALL BUYs BLOCKED (except surge/intraday_surge). 1 RSI BUY: SPY conf=2 (blocked: PANIC SPY RSI<30; bearish_ema conf<3). 0 net-buy BUYs. RSI SELLs: MRCY conf=2 (not held). Net-buy SELLs: AUR/WFC/CVX/BAC/BE/C/ASTS/UBER/SNOW (none held). 0 surges. CB: daily 0.00%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(541 via cache).
-
-## 2026-12-10T18:15:05Z
-- SUMMARY: Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades placed. PANIC: SPY RSI=26.43 (<30) — ALL BUYs BLOCKED (except surge/intraday_surge). 0 RSI BUYs (conf>=2); 0 net-buy BUYs; 0 surges. Net-buy SELLs: AUR/WFC/BE/BAC/C (none held). CB: daily 0.00%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(536 via cache).
-
-## 2026-12-10T16:15:17Z
-- SUMMARY: Market OPEN (~11:15 ET, in trade window). bearish_ema. 0 trades placed. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema requires conf=3); RSI SELLs: RBLX (not held). Net-buy SELLs: RIVN/DKNG/TSLA/NOW/MRNA/GM/UBER/MCD/BAC/WFC (none held). 0 surges. CB: daily 0.0%/weekly 0.12% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(518 via cache).
-
-## 2026-12-10T15:15:50Z
-- SUMMARY: Market OPEN (~10:15 ET, in trade window). Regime: bearish_ema. 0 trades placed. 0 RSI BUYs (conf>=2); 12 net-buy BUYs (PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE/QBTS/WMT — all blocked: bearish_ema requires conf=3); RSI SELLs: RBLX (not held). 0 surges. Circuit breaker: daily 0.0%/weekly 0.1% OK. Buying power: $216.81. Equity positions: 0. Account: $216.81. Universe fetched: 103(541 via cache).
-
-## 2026-12-10T14:14Z
-- SUMMARY: Market CLOSED (~9:14 ET). bearish_ema. 0 trades. 0 RSI BUYs (conf>=2); net-buy BUYs: PLTR/DELL/RGTI/QQQ/SPY/AVAV/AVGO/PL/HOOD/GE (all blocked: market closed); RSI SELLs: RBLX (none held). 0 surges. CB: daily 0.0%/weekly 0.1% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(529 via cache).
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 
