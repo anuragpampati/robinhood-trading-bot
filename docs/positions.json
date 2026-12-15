@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:13:07Z",
+  "updated_at": "2026-12-15T17:15:11Z",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -9,15 +9,15 @@
   "week_start_value": 216.81,
   "week_start_date": "2026-12-14",
   "trading_enabled": true,
-  "kill_switch_pct": 0.20,
+  "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
-    "2026-12-15T16:13Z Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. SPY RSI=26.0 (PANIC — RSI<30 blocks all buys). JNJ net-buy BUY blocked by panic. RSI SELLs: SHOP conf=2 (not held). Net-buy SELLs: WMT/TGT/PFE/SBUX/NOW/ASTS/GM/PL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-15T15:10Z Market OPEN (~10:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=27.53 (PANIC — RSI<30 blocks all buys except surges). 0 RSI BUYs (panic filter + bearish_ema requires 3/3 conf). Net-buy BUYs: AMZN/JNJ (both blocked by panic+regime). Net-buy SELLs: GM/PFE/ORCL/ASTS/LEU/PL/WMT/NOW/TGT/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache — watchlist only processed). Kill switch: trading_enabled=true.",
+    "2026-12-15T17:15Z Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=28.4 (PANIC \u2014 RSI<30 blocks all buys). JNJ net-buy BUY blocked by panic. RSI SELLs: ORCL conf=2 (not held). Net-buy SELLs: TGT/WMT/ASTS/PFE/SBUX/NOW/GM/HOOD (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(102 via cache).",
+    "2026-12-15T16:13Z Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. SPY RSI=26.0 (PANIC \u2014 RSI<30 blocks all buys). JNJ net-buy BUY blocked by panic. RSI SELLs: SHOP conf=2 (not held). Net-buy SELLs: WMT/TGT/PFE/SBUX/NOW/ASTS/GM/PL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
+    "2026-12-15T15:10Z Market OPEN (~10:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=27.53 (PANIC \u2014 RSI<30 blocks all buys except surges). 0 RSI BUYs (panic filter + bearish_ema requires 3/3 conf). Net-buy BUYs: AMZN/JNJ (both blocked by panic+regime). Net-buy SELLs: GM/PFE/ORCL/ASTS/LEU/PL/WMT/NOW/TGT/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache \u2014 watchlist only processed). Kill switch: trading_enabled=true.",
     "2026-12-15T14:14Z Market CLOSED (~9:14 ET, pre-open). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/GE/SOUN/MSFT/CRDO/TXN/RDW/INFQ/UBER/PYPL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache). Kill switch: trading_enabled=true.",
-    "2026-12-14T20:12Z Market OPEN (~15:12 ET, in trade window). bearish_ema. 0 trades. SPY RSI=34.15 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: MSFT/SOUN/ISRG/PYPL/LRCX/KLAC/PLTR/DKNG/GOOGL/INTC (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-14T19:10Z Market OPEN (~14:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: MSFT/SOUN/UBER/PYPL/RDW/KLAC/PLTR/GOOGL/TSM/META (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(540 via cache)."
+    "2026-12-14T20:12Z Market OPEN (~15:12 ET, in trade window). bearish_ema. 0 trades. SPY RSI=34.15 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: MSFT/SOUN/ISRG/PYPL/LRCX/KLAC/PLTR/DKNG/GOOGL/INTC (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache)."
   ]
 }
