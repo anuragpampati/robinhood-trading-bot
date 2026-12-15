@@ -908,3 +908,12 @@
 - Backtest: skipped — sandbox lacks yfinance and no historicals cache available
 - RL samples: 656/200 (target met; RL boost disabled until human re-enables after retraining)
 - Notes: Surge strategy disabled 2026-12-04. Account in bearish_ema regime, 0 open positions, $216.81. No new trades since Dec 8. All 8 recent entries were BEARISH EMA — validating concern from prior audit (81% bearish-entry rate). Win rate inflated by 5 small surge-date exits; R:R 0.058 poor.
+
+## 2026-12-15
+- Trades analysed: 8 closed round-trips (surge strategy, Dec 2-8 2026; 0 new today)
+- Win rate: 62.5% overall (surge: 62.5%; normal RSI: insufficient data n<5; momentum: unwired n=0)
+- EMA trend breakdown: all 8 bearish-EMA entries (bearish_ema regime throughout Dec)
+- Config changes: none (NO_CHANGE — same reasoning as 2026-12-14: insufficient normal-RSI data)
+- Backtest: skipped — sandbox lacks yfinance and no rh_historicals_cache.json present
+- RL samples: 656/200 (target met — +0 new rows, 0 closed trades found by rl_collector)
+- Notes: Account deep in bearish+panic regime today (SPY RSI 25-30, all buys blocked all day). 0 trades placed. $216.81 / $250.00 (-13.3% from start). Kill switch floor=$200 — buffer of $16.81 remaining. RL BOOST remains disabled per CLAUDE.md (confirmed harmful, needs human retraining first). Surge strategy disabled 2026-12-04. No open positions.

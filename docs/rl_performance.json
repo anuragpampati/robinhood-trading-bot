@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
@@ -14,5 +14,5 @@
   "rl_training_samples": 656,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — sandbox lacks yfinance and no historicals cache. Metrics from trade log analysis (surge strategy, last 30 entries, Dec 2-8 2026 closed round-trips). Surge strategy disabled 2026-12-04. Config: NO_CHANGE — normal RSI n_trades=0 (<5 needed); momentum signal unwired (n=0 <3); avg_hold_hours for stopped-out trades=45h not <2h, ATR threshold unchanged. Updated by daily learning CCR"
+  "note": "Backtest skipped — sandbox lacks yfinance and no historicals cache. Metrics from trade log analysis (surge strategy, Dec 2-8 2026 closed round-trips). Surge strategy disabled 2026-12-04. Config: NO_CHANGE — normal RSI n_trades insufficient (<5 needed); momentum signal unwired; avg_hold_hours not <2h, ATR threshold unchanged. Market in deep bearish+panic regime today (SPY RSI 25-30); 0 new closed trades since yesterday. Updated by daily learning CCR"
 }
