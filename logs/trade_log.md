@@ -1,3 +1,6 @@
+## 2026-12-15T15:10:00Z
+- SUMMARY: Market OPEN (~10:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=27.53 (PANIC — RSI<30 blocks all buys except surges). 0 RSI BUYs (panic filter + bearish_ema requires 3/3 conf). Net-buy BUYs: AMZN/JNJ (both blocked by panic+regime). Net-buy SELLs: GM/PFE/ORCL/ASTS/LEU/PL/WMT/NOW/TGT/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache — watchlist only processed). Kill switch: trading_enabled=true.
+
 ## 2026-12-15T14:14:00Z
 - SUMMARY: Market CLOSED (~9:14 ET, pre-open). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/GE/SOUN/MSFT/CRDO/TXN/RDW/INFQ/UBER/PYPL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache). Kill switch: trading_enabled=true.
 
