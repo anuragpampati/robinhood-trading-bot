@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T20:12:00Z",
+  "updated_at": "2026-12-15T14:14:00Z",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
   "peak_value": 249.0,
   "day_start_value": 216.81,
-  "day_start_date": "2026-12-14",
+  "day_start_date": "2026-12-15",
   "week_start_value": 216.81,
   "week_start_date": "2026-12-14",
   "trading_enabled": true,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-15T14:14Z Market CLOSED (~9:14 ET, pre-open). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/GE/SOUN/MSFT/CRDO/TXN/RDW/INFQ/UBER/PYPL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache).",
     "2026-12-14T20:12Z Market OPEN (~15:12 ET, in trade window). bearish_ema. 0 trades. SPY RSI=34.15 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: MSFT/SOUN/ISRG/PYPL/LRCX/KLAC/PLTR/DKNG/GOOGL/INTC (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
     "2026-12-14T19:10Z Market OPEN (~14:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: MSFT/SOUN/UBER/PYPL/RDW/KLAC/PLTR/GOOGL/TSM/META (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(540 via cache).",
     "2026-12-14T18:15Z Market OPEN (~13:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A (cache mode). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/SOUN/MSFT/RDW/IONQ/UBER/PYPL/INFQ/TSLA/AMAT (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache).",
-    "2026-12-14T17:10Z Market OPEN (~12:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=32.22 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/SOUN/IONQ/RDW/UBER/MSFT/PYPL/AMAT/TSLA/INFQ (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache).",
-    "2026-12-14T16:14Z Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=38.65 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf, none qualify); 0 net-buy BUYs. RSI SELLs: AVGO/SHOP/COHR conf=2 (none held). Net-buy SELLs: BE/SOUN/PYPL/UBER/AMAT/RDW/META/ASML/ARM/GOOGL (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache)."
+    "2026-12-14T17:10Z Market OPEN (~12:10 ET, in trade window). bearish_ema. 0 trades. SPY RSI=32.22 (not panic). 0 RSI BUYs (bearish_ema requires 3/3 conf); 0 net-buy BUYs. Net-buy SELLs: BE/SOUN/IONQ/RDW/UBER/MSFT/PYPL/AMAT/TSLA/INFQ (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(533 via cache)."
   ]
 }
