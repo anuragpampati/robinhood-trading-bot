@@ -917,3 +917,12 @@
 - Backtest: skipped — sandbox lacks yfinance and no rh_historicals_cache.json present
 - RL samples: 656/200 (target met — +0 new rows, 0 closed trades found by rl_collector)
 - Notes: Account deep in bearish+panic regime today (SPY RSI 25-30, all buys blocked all day). 0 trades placed. $216.81 / $250.00 (-13.3% from start). Kill switch floor=$200 — buffer of $16.81 remaining. RL BOOST remains disabled per CLAUDE.md (confirmed harmful, needs human retraining first). Surge strategy disabled 2026-12-04. No open positions.
+
+## 2026-12-16
+- Trades analysed: 10 normal RSI closed round-trips (from full log history; 0 new today)
+- Win rate: 40.0% overall (normal RSI: 40% [4W/6L]; momentum: n=0 unwired; surge: disabled 2026-12-04)
+- EMA-entry breakdown: 100% bearish_ema entries this month (all BUYs triggered in bearish_ema regime)
+- Config changes: none (NO_CHANGE — normal RSI win_rate=40.0% not strictly <0.40; momentum n=0<3; ATR avg_hold >>2h)
+- Backtest: SKIPPED — sandbox lacks yfinance and no rh_historicals_cache.json present
+- RL samples: 656/200 (target exceeded — RL BOOST disabled per 2026-11-06 audit, do not re-enable without human review)
+- Notes: SPY RSI 29-44 today (panic+bearish_ema regime, all BUYs blocked all day). 0 trades placed. Account $216.81 (-13.3% from $250 start, $16.81 above $200 kill switch floor). Log trimmed to 77 entries.

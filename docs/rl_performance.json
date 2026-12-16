@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": 0.625,
-  "avg_win_pnl": 0.464,
-  "avg_loss_pnl": -8.05,
-  "risk_reward": 0.058,
-  "total_trades": 8,
-  "wins": 5,
-  "losses": 3,
+  "win_rate": 0.40,
+  "avg_win_pnl": 0.0090,
+  "avg_loss_pnl": -0.0127,
+  "risk_reward": 0.71,
+  "total_trades": 10,
+  "wins": 4,
+  "losses": 6,
   "circuit_breaker_halts": 0,
   "rl_training_samples": 656,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — sandbox lacks yfinance and no historicals cache. Metrics from trade log analysis (surge strategy, Dec 2-8 2026 closed round-trips). Surge strategy disabled 2026-12-04. Config: NO_CHANGE — normal RSI n_trades insufficient (<5 needed); momentum signal unwired; avg_hold_hours not <2h, ATR threshold unchanged. Market in deep bearish+panic regime today (SPY RSI 25-30); 0 new closed trades since yesterday. Updated by daily learning CCR"
+  "note": "Backtest skipped — yfinance blocked in cloud sandbox, no rh_historicals_cache.json present. Win/loss stats from last 10 normal-RSI closed round-trips in trade log. RL BOOST disabled (confirmed harmful 2026-11-06). Updated by daily learning CCR"
 }
