@@ -1,3 +1,6 @@
+## 2026-12-16T19:18:08Z
+- SUMMARY: Market OPEN (~2:18 ET, in trade window). bearish_ema. 0 trades. SPY RSI=44.22 (HOLD — above PANIC threshold). 0 RSI BUYs. Net-buy BUYs: SNOW conf=MODERATE (blocked — bearish_ema requires 3/3). Net-buy SELLs: RGTI/AI/OKLO/AAOI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
+
 ## 2026-12-16T17:15:22Z
 - SUMMARY: Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.66 (HOLD — above PANIC threshold, no BUY signals). 0 RSI BUYs. Net-buy BUYs: none. Net-buy SELLs: WFC/AAOI/IONQ/OKLO/RGTI/PL/AI/CRWV/ASTS (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
 
