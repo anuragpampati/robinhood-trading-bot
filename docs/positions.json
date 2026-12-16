@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:18:08.000000+00:00",
+  "updated_at": "2026-12-16T20:15:07.000000+00:00",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-16T20:15Z Market OPEN (~3:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=43.68 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. Net-buy BUYs: SNOW conf=MODERATE (blocked \u2014 bearish_ema requires 3/3). Net-buy SELLs: RGTI/AI/AAOI/OKLO (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-16T19:18Z Market OPEN (~2:18 ET, in trade window). bearish_ema. 0 trades. SPY RSI=44.22 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. Net-buy BUYs: SNOW conf=MODERATE (blocked \u2014 bearish_ema requires 3/3). Net-buy SELLs: RGTI/AI/OKLO/AAOI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-16T18:14Z Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=36.47 (HOLD \u2014 above 30, below 40). 0 RSI BUYs. 0 Net-buy BUYs. Net-buy SELLs: PL/CRWV/IONQ/RGTI/AAOI/OKLO/AI/CRWD/ASTS/NOW (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-16T17:15Z Market OPEN (~12:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=33.66 (HOLD \u2014 above PANIC threshold, no BUY signals). 0 RSI BUYs. Net-buy BUYs: none. Net-buy SELLs: WFC/AAOI/IONQ/OKLO/RGTI/PL/AI/CRWV/ASTS (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
-    "2026-12-16T16:14Z Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=29.1 (PANIC \u2014 RSI<30 blocks all buys). 1 RSI BUY: SPY conf=2 (blocked by panic+bearish_ema requires 3/3). Net-buy BUYs: none. Net-buy SELLs: ONDS/COHR/CRWV/WFC/PL/CRWD/IREN/IONQ/CIFR/AAOI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
-    "2026-12-16T15:15Z Market OPEN (~10:17 ET, in trade window). bearish_ema. 0 trades. SPY RSI=25.53 (PANIC \u2014 RSI<30 blocks all buys). 0 RSI BUYs. Net-buy SELLs: WMT/TGT/PFE/GM/LEU/MRCY/DIS/SBUX/ASTS/HOOD (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true."
+    "2026-12-16T16:14Z Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=29.1 (PANIC \u2014 RSI<30 blocks all buys). 1 RSI BUY: SPY conf=2 (blocked by panic+bearish_ema requires 3/3). Net-buy BUYs: none. Net-buy SELLs: ONDS/COHR/CRWV/WFC/PL/CRWD/IREN/IONQ/CIFR/AAOI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true."
   ]
 }
