@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:14:00Z",
+  "updated_at": "2026-12-17T19:15:00Z",
   "buying_power": 216.81,
   "market_regime": "bearish_ema",
   "account_value": 216.81,
@@ -9,15 +9,15 @@
   "week_start_value": 216.81,
   "week_start_date": "2026-12-14",
   "trading_enabled": true,
-  "kill_switch_pct": 0.2,
+  "kill_switch_pct": 0.20,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-17T19:15Z Market OPEN (~14:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: MRVL/CRDO/CRWD/ALAB conf=MODERATE (blocked -- bearish_ema requires 3/3). RSI SELLs: QQQ/NVDA/AMD/AVGO/META/PLTR/AEHR/BE (none held). Net-buy SELLs: QBTS/CIFR/MBLY/RKLB/AI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-17T18:14Z Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: MRVL/CRDO conf=MODERATE (blocked -- bearish_ema requires 3/3). RSI SELLs: SMCI/VRT/EQIX/PLTR/ARM/CRDO/QQQ/NVDA/AMD/AVGO/TSM (none held). Net-buy SELLs: MBLY/CIFR/PL/MRCY/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-17T17:17Z Market OPEN (~12:17 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: ISRG conf=MODERATE (blocked -- bearish_ema requires 3/3). RSI SELLs: QQQ/NVDA/AMD/INTC/QCOM/AVGO/MU/META/PLTR/SMCI/VRT/DELL/EQIX/KLAC/MRVL/ASML/GEV/COHR/AEHR/AMKR/TSM/BE (none held). Net-buy SELLs: CIFR/QBTS/MBLY/PL/ASTS/MRCY/LEU/AI/DIS/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
     "2026-12-17T16:16Z Market OPEN (~11:16 ET, in trade window). bearish_ema. 0 trades. SPY RSI=62.93 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. RSI SELLs: NVDA/AMD/QCOM/AVGO/META/PLTR/ORCL/SMCI/VRT/DELL (none held). Net-buy SELLs: QBTS/PL/KTOS/RGTI/AAPL/ASTS/CIFR/TGT/ONDS/SOUN (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
-    "2026-12-17T15:13Z Market OPEN (~10:13 ET, in trade window). bearish_ema. 0 trades. SPY RSI=41.94 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. RSI SELLs: ORCL conf=2 (not held). Net-buy BUYs: 0. Net-buy SELLs: JNJ/DKNG/RGTI/GE/WMT/SBUX (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.",
-    "2026-12-17T14:14Z Market CLOSED (pre-open ~9:10 ET). bearish_ema. 0 trades. SPY RSI=41.94 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. Net-buy SELLs: NVDA/SOFI/INTC/CIFR/BAC/NFLX/ONDS/SMCI/SNAP/SPY (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true."
+    "2026-12-17T15:13Z Market OPEN (~10:13 ET, in trade window). bearish_ema. 0 trades. SPY RSI=41.94 (HOLD \u2014 above PANIC threshold). 0 RSI BUYs. RSI SELLs: ORCL conf=2 (not held). Net-buy BUYs: 0. Net-buy SELLs: JNJ/DKNG/RGTI/GE/WMT/SBUX (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true."
   ]
 }
