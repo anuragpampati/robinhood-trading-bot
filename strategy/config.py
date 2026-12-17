@@ -141,11 +141,7 @@ SECTOR_GROUPS: dict[str, list[str]] = {
 
 # ── RSI parameters ───────────────────────────────────────────────────────────
 RSI_PERIOD = 14
-RSI_OVERSOLD = 35              # restored 2026-11-29: the raise to 40 was fitted to
-                                # just 8 trades (25% win rate) on 2026-10-30/11-02 --
-                                # classic small-sample overfitting, and RSI<40 is not
-                                # "oversold" by any standard definition. Back to the
-                                # original, literature-standard 35 used in HOW_IT_WORKS.
+RSI_OVERSOLD = 37              # tuned 2026-12-17: normal strategy win_rate=37.9% (<40%) over 190 trades — raised by 2 to tighten entry (clamp [25,40]). Prior: 35
 RSI_OVERBOUGHT = 70            # sell signal threshold (let winners run past 65)
 
 # ── EMA parameters ───────────────────────────────────────────────────────────

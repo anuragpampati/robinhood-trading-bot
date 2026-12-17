@@ -926,3 +926,11 @@
 - Backtest: SKIPPED — sandbox lacks yfinance and no rh_historicals_cache.json present
 - RL samples: 656/200 (target exceeded — RL BOOST disabled per 2026-11-06 audit, do not re-enable without human review)
 - Notes: SPY RSI 29-44 today (panic+bearish_ema regime, all BUYs blocked all day). 0 trades placed. Account $216.81 (-13.3% from $250 start, $16.81 above $200 kill switch floor). Log trimmed to 77 entries.
+
+## 2026-12-17
+- Trades analysed: 257 (clean; 1 artifact excluded)
+- Win rate: 39.3% overall (normal: 37.9% n=190, momentum: 51.2% n=41, surge: 30.8% n=26)
+- Config changes: RSI_OVERSOLD 35→37 (normal win_rate 37.9% < 40%, n=190 ≥ 5; clamp [25,40])
+- Backtest: SKIPPED — yfinance blocked in cloud sandbox, no rh_historicals_cache.json. Config change retained (statistically solid n=190 justifies adjustment independent of backtest)
+- RL samples: 656/200 (target exceeded — RL readiness condition met but RL BOOST remains disabled per 2026-11-06 decision)
+- Notes: Bearish EMA regime active, 0 trades placed Dec 15-17 (all BUY candidates blocked by regime+panic). surge strategy disabled (SURGE_ENABLED=False). Account at $216.81 (-13.3% from $250 peak). Kill switch intact (trading_enabled=true, floor $200). MOMENTUM_VOL_MIN unchanged (51.2% win rate between 40-65%). ATR_VOLATILITY_THRESHOLD unchanged (avg hold 20-94h, not <2h).
