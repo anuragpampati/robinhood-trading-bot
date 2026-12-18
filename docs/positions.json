@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:10:00Z",
+  "updated_at": "2026-12-18T19:11:00Z",
   "buying_power": 216.81,
   "market_regime": "normal",
   "account_value": 216.81,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-18T19:11Z Market OPEN (~14:11 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T18:10Z Market OPEN (~13:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T17:11Z Market OPEN (~12:11 ET, in trade window). normal regime. 0 trades. 0 BUY/SELL/surge signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T16:12Z Market OPEN (~11:12 ET, in trade window). normal regime. 0 trades. DATA OUTAGE: yfinance/Wikipedia blocked, RH historicals cache not built (549 tickers x hourly bars too large to relay) -> signals empty (103 errors), NOT trustworthy; held. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
-    "2026-12-18T15:11Z Market OPEN (~10:11 ET, in trade window). normal regime. 0 trades. 0 RSI/net-buy BUY/SELL signals, 0 surges. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103 (live yfinance --quick; Robinhood cache not used). Kill switch: trading_enabled=true.",
-    "2026-12-18T14:12Z Market CLOSED (pre-open ~9:12 ET). 0 trades. Signals/cache skipped (closed). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true."
+    "2026-12-18T15:11Z Market OPEN (~10:11 ET, in trade window). normal regime. 0 trades. 0 RSI/net-buy BUY/SELL signals, 0 surges. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103 (live yfinance --quick; Robinhood cache not used). Kill switch: trading_enabled=true."
   ]
 }
