@@ -25,18 +25,6 @@
 ## 2026-12-17T14:14:12Z
 - SUMMARY: Market CLOSED (pre-open: ~14:14 UTC, 9:10 ET). bearish_ema. 0 trades. SPY RSI=41.94 (HOLD — above PANIC threshold). 0 RSI BUYs. Net-buy SELLs: NVDA/SOFI/INTC/CIFR/BAC/NFLX/ONDS/SMCI/SNAP/SPY (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
 
-## 2026-12-16T20:15:07Z
-- SUMMARY: Market OPEN (~3:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=43.68 (HOLD — above PANIC threshold). 0 RSI BUYs. Net-buy BUYs: SNOW conf=MODERATE (blocked — bearish_ema requires 3/3). Net-buy SELLs: RGTI/AI/AAOI/OKLO (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-16T18:14:00Z
-- SUMMARY: Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=36.47 (HOLD — above 30, below 40, no BUY signal). 0 RSI BUYs. Net-buy BUYs: none. Net-buy SELLs: PL/CRWV/IONQ/RGTI/AAOI/OKLO/AI/CRWD/ASTS/NOW/LEU/COIN (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-16T16:14:50Z
-- SUMMARY: Market OPEN (~11:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=29.1 (PANIC — RSI<30 blocks all buys). 1 RSI BUY: SPY conf=2 (blocked by panic+bearish_ema requires 3/3). Net-buy BUYs: none. Net-buy SELLs: ONDS/COHR/CRWV/WFC/PL/CRWD/IREN/IONQ/CIFR/AAOI (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-16T14:18:01Z
-- SUMMARY: Market CLOSED (~9:18 ET, pre-open). bearish_ema. 0 trades. SPY RSI=25.53 (PANIC — RSI<30 blocks all buys). 0 RSI BUYs. 0 Net-buy BUYs. Net-buy SELLs: RGTI/BAC/AI/AAOI/IONQ/NFLX/OKLO/CRWD/WFC (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=541 via cache (universe_size=103 watchlist-only). Kill switch: trading_enabled=true.
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 

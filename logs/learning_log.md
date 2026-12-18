@@ -934,3 +934,11 @@
 - Backtest: SKIPPED — yfinance blocked in cloud sandbox, no rh_historicals_cache.json. Config change retained (statistically solid n=190 justifies adjustment independent of backtest)
 - RL samples: 656/200 (target exceeded — RL readiness condition met but RL BOOST remains disabled per 2026-11-06 decision)
 - Notes: Bearish EMA regime active, 0 trades placed Dec 15-17 (all BUY candidates blocked by regime+panic). surge strategy disabled (SURGE_ENABLED=False). Account at $216.81 (-13.3% from $250 peak). Kill switch intact (trading_enabled=true, floor $200). MOMENTUM_VOL_MIN unchanged (51.2% win rate between 40-65%). ATR_VOLATILITY_THRESHOLD unchanged (avg hold 20-94h, not <2h).
+
+## 2026-12-18
+- Trades analysed: 0 new closed trades since 2026-12-17 (history unchanged: 257 clean)
+- Win rate: unchanged from 12-17 (overall 39.3%; normal 37.9%, momentum 51.2%, surge 30.8% disabled)
+- Config changes: none (NO_CHANGE — RSI_OVERSOLD already tightened 35→37 yesterday on the same data; no new trades to justify another step)
+- Backtest: SKIPPED — no config change; yfinance blocked in sandbox
+- RL samples: 656/200 (RL BOOST remains disabled per 2026-11-06 audit)
+- Notes: Account $216.81, 0 positions, kill switch intact (floor $200). No trades today.
