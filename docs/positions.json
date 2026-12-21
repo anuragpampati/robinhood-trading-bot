@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:10:00Z",
+  "updated_at": "2026-12-21T20:10:40Z",
   "buying_power": 216.81,
   "market_regime": "normal",
   "account_value": 216.81,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-21T20:10Z Market OPEN (~15:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick; RH cache path skipped). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-21T19:10Z Market OPEN (~14:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick; RH cache path skipped). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-21T18:12Z Market OPEN (~13:12 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick; RH cache path skipped). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-21T17:11Z Market OPEN (~12:11 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick; RH cache path skipped). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
-    "2026-12-21T16:10Z Market OPEN (~11:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
-    "2026-12-21T15:11Z Market OPEN (~10:11 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true."
+    "2026-12-21T16:10Z Market OPEN (~11:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true."
   ]
 }
