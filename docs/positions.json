@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-18T20:13:00Z",
+  "updated_at": "2026-12-21T14:10:00Z",
   "buying_power": 216.81,
   "market_regime": "normal",
   "account_value": 216.81,
   "peak_value": 249.0,
   "day_start_value": 216.81,
-  "day_start_date": "2026-12-18",
+  "day_start_date": "2026-12-21",
   "week_start_value": 216.81,
-  "week_start_date": "2026-12-14",
+  "week_start_date": "2026-12-21",
   "trading_enabled": true,
   "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-21T14:10Z Market CLOSED (~9:10 ET, pre-open). Signals skipped. 0 trades. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T20:13Z Market OPEN (~15:13 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T19:11Z Market OPEN (~14:11 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
     "2026-12-18T18:10Z Market OPEN (~13:10 ET, in trade window). normal regime. 0 trades. 0 signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
-    "2026-12-18T17:11Z Market OPEN (~12:11 ET, in trade window). normal regime. 0 trades. 0 BUY/SELL/surge signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true.",
-    "2026-12-18T16:12Z Market OPEN (~11:12 ET, in trade window). normal regime. 0 trades. DATA OUTAGE: yfinance/Wikipedia blocked, RH historicals cache not built (549 tickers x hourly bars too large to relay) -> signals empty (103 errors), NOT trustworthy; held. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true."
+    "2026-12-18T17:11Z Market OPEN (~12:11 ET, in trade window). normal regime. 0 trades. 0 BUY/SELL/surge signals. Universe=103 (live yfinance --quick). CB OK. Acct=$216.81. BP=$216.81. Positions=0. Kill switch: trading_enabled=true."
   ]
 }
