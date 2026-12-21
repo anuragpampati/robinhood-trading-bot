@@ -7,33 +7,6 @@
 ## 2026-12-21T16:10:00Z
 - SUMMARY: Market OPEN (~11:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
 
-## 2026-12-18T19:11:00Z
-- SUMMARY: Market OPEN (~14:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
-
-## 2026-12-18T18:10:00Z
-- SUMMARY: Market OPEN (~13:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick; full RH cache not built). 0 RSI/net-buy/surge signals. CB OK. Kill switch: trading_enabled=true.
-
-## 2026-12-18T17:11:00Z
-- SUMMARY: Market OPEN (~12:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked this cycle; full 549-ticker RH cache not built). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
-
-## 2026-12-18T16:12:00Z
-- SUMMARY: Market OPEN (~11:12 ET, in trade window). normal. 0 trades. DATA OUTAGE: yfinance/Wikipedia blocked and RH historicals cache not built this cycle, so signals are empty (103 errors) and NOT trustworthy; held. CB OK. Acct=$216.81. BP=$216.81. Positions=0. Universe fetched: 0 usable. Kill switch: trading_enabled=true.
-
-## 2026-12-17T20:15:06Z
-- SUMMARY: Market OPEN (~15:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=67.9 (HOLD — above PANIC threshold). 0 RSI BUYs. 0 Net-buy BUYs. RSI SELLs: QQQ/NVDA/AMD/INTC/AVGO/AAOI/COHR/AEHR/AMKR/BE/ALAB/LAZR/MU/GOOGL/META/PLTR/HOOD/ARM/SMCI/VRT/EQIX/LRCX/MRVL/ASML/CRDO (none held). Net-buy SELLs: none. 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-17T19:15:00Z
-- SUMMARY: Market OPEN (~14:15 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: MRVL/CRDO/CRWD/ALAB conf=MODERATE (blocked -- bearish_ema requires 3/3). RSI SELLs: QQQ/NVDA/AMD/AVGO/META/PLTR/AEHR/BE/COHR/BAC/F/DIS/SNAP/LEU/CVX/QBTS (none held). Net-buy SELLs: QBTS/CIFR/MBLY/RKLB/AI/BAC/SOFI/CRM/SNAP/LEU (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-17T18:14:00Z
-- SUMMARY: Market OPEN (~13:14 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: MRVL conf=MODERATE (blocked -- bearish_ema requires 3/3), CRDO conf=MODERATE but also RSI SELL (blocked). RSI SELLs: SMCI/VRT/EQIX/PLTR/ARM/CRDO/QQQ/NVDA/AMD/AVGO/TSM/BE/MU/MRVL/GEV/LITE/AEHR (none held). Net-buy SELLs: MBLY/CIFR/PL/MRCY/RKLB/TGT/ASTS/AI/LEU/UUUU (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-17T17:17:09Z
-- SUMMARY: Market OPEN (~12:17 ET, in trade window). bearish_ema. 0 trades. SPY RSI=N/A. 0 RSI BUYs. Net-buy BUYs: ISRG conf=MODERATE (blocked -- bearish_ema requires 3/3). RSI SELLs: QQQ/NVDA/AMD/INTC/QCOM/AVGO/MU/META/PLTR/SMCI/VRT/DELL/EQIX/KLAC/MRVL/ASML/GEV/COHR/AEHR/AMKR/TSM/BE (none held). Net-buy SELLs: CIFR/QBTS/MBLY/PL/ASTS/MRCY/LEU/AI/DIS/RKLB (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
-## 2026-12-17T14:14:12Z
-- SUMMARY: Market CLOSED (pre-open: ~14:14 UTC, 9:10 ET). bearish_ema. 0 trades. SPY RSI=41.94 (HOLD — above PANIC threshold). 0 RSI BUYs. Net-buy SELLs: NVDA/SOFI/INTC/CIFR/BAC/NFLX/ONDS/SMCI/SNAP/SPY (none held). 0 surges. CB: daily 0.0%/weekly 0.0% OK. Acct=$216.81. BP=$216.81. Positions=0. Universe=103(541 via cache). Kill switch: trading_enabled=true.
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 

@@ -942,3 +942,11 @@
 - Backtest: SKIPPED — no config change; yfinance blocked in sandbox
 - RL samples: 656/200 (RL BOOST remains disabled per 2026-11-06 audit)
 - Notes: Account $216.81, 0 positions, kill switch intact (floor $200). No trades today.
+
+## 2026-12-21
+- Trades analysed: 0 new closed trades (history unchanged: 257 clean)
+- Win rate: unchanged (overall 39.3%; normal 37.9%, momentum 51.2%, surge 30.8% disabled)
+- Config changes: none (NO_CHANGE — no new data since the 12-17 RSI_OVERSOLD 35→37 tune)
+- Backtest: SKIPPED — no config change; yfinance blocked in sandbox
+- RL samples: 656/200 (RL BOOST remains disabled per 2026-11-06 audit)
+- Notes: Account $216.81, 0 positions, kill switch intact (floor $200). Log trimmed to 69 entries.
