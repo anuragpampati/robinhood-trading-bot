@@ -258,3 +258,6 @@
 - SUMMARY: Market OPEN (1:22 PM ET), in_window=true. Regime: bearish_ema (SPY EMA=BEARISH). 0 SELLs: GD(+0.63% $366.70>trail$346.19 OK). 1 BUY: CFG $16.99 (surge +82.9% buy vol, 4d net-buy streak, bearish_ema 25% sizing). Surge tracker: 6 tickers at count=1 (HBAN/CFG/PNC/CHRW/SCHW/DELL); ICE excluded (7.5%<10%). CB: daily -0.34%(gain)/weekly +0.09%(OK). Acct=$227.45. BP=$100.95. Universe=503 (611 tickers fetched via RH historicals).
 ## 2026-12-22T15:15:00Z
 - SUMMARY: HOLD, 0 trades, acct $216.81, signal data unreliable (Yahoo blocked).
+
+## 2026-12-23T15:11:00Z
+- SUMMARY: Market OPEN (~10:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
