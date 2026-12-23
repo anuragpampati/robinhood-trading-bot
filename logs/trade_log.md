@@ -16,15 +16,6 @@
 ## 2026-12-22T14:10:40Z
 - SUMMARY: Market CLOSED (~09:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick; RH cache skipped, market closed). CB OK. Kill switch: trading_enabled=true.
 
-## 2026-12-21T20:10:40Z
-- SUMMARY: Market OPEN (~15:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
-
-## 2026-12-21T19:10:00Z
-- SUMMARY: Market OPEN (~14:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
-
-## 2026-12-21T16:10:00Z
-- SUMMARY: Market OPEN (~11:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 
