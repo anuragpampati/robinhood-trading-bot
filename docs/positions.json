@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:11:00Z",
+  "updated_at": "2026-12-23T16:11:00Z",
   "buying_power": 216.81,
   "market_regime": "normal",
   "account_value": 216.81,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-23T16:11Z Market OPEN (~11:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.",
     "2026-12-23T15:11Z Market OPEN (~10:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.",
     "2026-12-23T14:11:00Z Market CLOSED (~09:11 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Account: $216.81. Kill switch: trading_enabled=true.",
     "2026-12-22T20:10Z Market OPEN (~15:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe: 103 (live yfinance --quick; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true.",
-    "2026-12-22T19:10Z Market OPEN (~14:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. yfinance BLOCKED this run (103 errors, 0 scanned) and full-universe RH cache skipped, so 0 signals NOT trustworthy -- HOLD. CB OK. Kill switch: trading_enabled=true.",
-    "2026-12-22T18:11Z Market OPEN (~13:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (live yfinance --quick worked; full-universe RH cache skipped). 0 BUY/SELL/surge signals. CB OK. Kill switch: trading_enabled=true."
+    "2026-12-22T19:10Z Market OPEN (~14:10 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. yfinance BLOCKED this run (103 errors, 0 scanned) and full-universe RH cache skipped, so 0 signals NOT trustworthy -- HOLD. CB OK. Kill switch: trading_enabled=true."
   ]
 }
