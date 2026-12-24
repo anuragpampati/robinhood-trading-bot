@@ -1,3 +1,6 @@
+## 2026-12-24T18:11:00Z
+- SUMMARY: Market closed (~13:11 ET, Christmas Eve early close at 13:00 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; closed so RH cache skipped). CB OK. Kill switch: trading_enabled=true.
+
 ## 2026-12-24T17:10:00Z
 - SUMMARY: Market open, in window. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick, live). No signals.
 

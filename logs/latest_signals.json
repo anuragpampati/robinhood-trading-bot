@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-24T17:10:30.445616+00:00",
+  "timestamp": "2026-12-24T18:10:23.775831+00:00",
   "mode": "quick",
   "universe_size": 103,
-  "market_open": true,
-  "in_trade_window": true,
+  "market_open": false,
+  "in_trade_window": false,
   "trading_halted": false,
   "halt_reason": null,
   "market_regime": "normal",
