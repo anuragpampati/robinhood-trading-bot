@@ -1,3 +1,6 @@
+## 2026-12-24T15:11:00Z
+- SUMMARY: Market OPEN (~10:11 ET, in trade window). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 requested, 0 scanned — yfinance unavailable (103 errors) and the RH historicals cache could not be built (bulk bars too large to relay through tool output), so signals are NOT trustworthy this cycle; HOLD. CB OK. Kill switch: trading_enabled=true.
+
 ## 2026-12-24T14:11:00Z
 - SUMMARY: Market closed (~09:10 ET). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; closed so RH cache skipped).
 
