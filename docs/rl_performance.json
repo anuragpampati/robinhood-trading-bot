@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-25",
   "backtest_days": 14,
   "strategy_return": null,
   "spy_return": null,
-  "win_rate": 0.3930,
+  "win_rate": 0.393,
   "avg_win_pnl": 0.0487,
   "avg_loss_pnl": -0.0295,
   "risk_reward": 1.65,
@@ -14,5 +14,5 @@
   "rl_training_samples": 656,
   "rl_states_learned": 19,
   "rl_target_samples": 200,
-  "note": "Backtest skipped — yfinance blocked in cloud sandbox, no rh_historicals_cache.json present. Win/loss/avg_pnl from 257 clean closed round-trips in rl_training_data.jsonl (excludes 1 artifact row COST +111094%). RSI_OVERSOLD raised 35→37 (normal win_rate 37.9% < 40%, n=190). RL BOOST disabled (confirmed harmful 2026-11-06). Updated by daily learning CCR"
+  "note": "Backtest skipped \u2014 yfinance blocked in cloud sandbox, no rh_historicals_cache.json present. Win/loss/avg_pnl from 257 clean closed round-trips in rl_training_data.jsonl (excludes 1 artifact row COST +111094%). RSI_OVERSOLD raised 35\u219237 (normal win_rate 37.9% < 40%, n=190). RL BOOST disabled (confirmed harmful 2026-11-06). Updated by daily learning CCR"
 }
