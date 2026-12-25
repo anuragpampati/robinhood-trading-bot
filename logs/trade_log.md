@@ -1,3 +1,6 @@
+## 2026-12-25T19:10:00Z
+- SUMMARY: Market closed (Christmas Day holiday, ~14:10 ET). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: skipped (market closed).
+
 ## 2026-12-25T15:11:00Z
 - SUMMARY: Market closed (Christmas Day holiday). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; closed so RH cache skipped).
 
