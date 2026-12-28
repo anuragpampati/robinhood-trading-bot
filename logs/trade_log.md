@@ -10,15 +10,6 @@
 ## 2026-12-28T16:12:00Z
 - SUMMARY: Market OPEN (~11:12 ET, in trade window). 0 trades: 0 RSI BUYs, 0 net-buy BUYs, 0 surges. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (full-universe scrape unavailable; yfinance direct worked, RH cache skipped). CB OK.
 
-## 2026-12-25T19:10:00Z
-- SUMMARY: Market closed (Christmas Day holiday, ~14:10 ET). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: skipped (market closed).
-
-## 2026-12-25T15:11:00Z
-- SUMMARY: Market closed (Christmas Day holiday). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; closed so RH cache skipped).
-
-## 2026-12-24T14:11:00Z
-- SUMMARY: Market closed (~09:10 ET). Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; closed so RH cache skipped).
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 
