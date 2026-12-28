@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:10:00Z",
+  "updated_at": "2026-12-28T16:12:00Z",
   "buying_power": 216.81,
   "market_regime": "normal",
   "account_value": 216.81,
@@ -14,10 +14,10 @@
   "disabled_reason": null,
   "positions": [],
   "last_actions": [
+    "2026-12-28T16:12Z Market OPEN (~11:12 ET). 0 trades (0 RSI/net-buy/surge signals, universe 103). BP $216.81, 0 positions, regime normal. CB OK.",
     "2026-12-28T15:10:00Z Market OPEN. 0 trades (no signals, quick 103-ticker universe). BP $216.81, 0 positions, regime normal.",
     "2026-12-28T14Z Market CLOSED (pre-open, ~09:10 ET Mon 2026-12-28). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true.",
     "2026-12-25T20Z Market CLOSED (Christmas Day holiday, ~15:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true.",
-    "2026-12-25T19Z Market CLOSED (Christmas Day holiday, ~14:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true.",
-    "2026-12-25T18Z Market CLOSED (Christmas Day holiday, ~13:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true."
+    "2026-12-25T19Z Market CLOSED (Christmas Day holiday, ~14:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true."
   ]
 }
