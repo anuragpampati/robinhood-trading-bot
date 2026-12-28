@@ -1,3 +1,6 @@
+## 2026-12-28T14:10:00Z
+- SUMMARY: Market CLOSED (pre-open, ~09:10 ET Mon 2026-12-28). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true.
+
 ## 2026-12-25T20:10:00Z
 - SUMMARY: Market CLOSED (Christmas Day holiday, ~15:10 ET). 0 trades. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Signals/universe skipped (market closed). CB OK. Kill switch: trading_enabled=true.
 
