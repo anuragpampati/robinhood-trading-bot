@@ -1,3 +1,14 @@
+## 2026-12-28T19:11:00Z
+- Action   : BUY GM
+- Price    : $90.87
+- Amount   : $50.00 | Shares: 0.550236
+- RSI      : 62.6 | EMA: BULLISH | BB: IN_BAND
+- RL       : disabled
+- Stop     : $89.67 (ATR 2x) | Target: $99.96
+- Strategy : normal | Sell date: ATR/signal
+- Regime   : normal
+- Reason   : Net buy 3d streak -0.18M -> 0.07M -> 0.34M (MODERATE, net-buy only). Sized at $50 hard cap per CLAUDE.md. Universe 102/103 fetched via RH hourly cache (watchlist only; full S&P too large to relay).
+
 ## 2026-12-28T17:10:00Z
 - SUMMARY: Market OPEN (~12:10 ET, in trade window). 0 trades: 0 RSI BUYs, 0 net-buy BUYs, 0 surges. Buying power: $216.81. Equity positions: 0. Regime: normal. Account: $216.81. Universe fetched: 103 (--quick; full-universe Wikipedia scrape blocked by proxy, 549-ticker RH cache not built). CB OK.
 

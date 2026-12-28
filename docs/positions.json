@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T18:10:00Z",
-  "buying_power": 216.81,
+  "updated_at": "2026-12-28T19:12:00Z",
+  "buying_power": 166.81,
   "market_regime": "normal",
   "account_value": 216.81,
   "peak_value": 249.0,
@@ -12,8 +12,24 @@
   "kill_switch_pct": 0.2,
   "kill_switch_floor": 200.0,
   "disabled_reason": null,
-  "positions": [],
+  "positions": [
+    {
+      "ticker": "GM",
+      "quantity": 0.550236,
+      "avg_cost": 90.87,
+      "current_price": 90.87,
+      "pnl_pct": 0.0,
+      "value": 50.0,
+      "entry_atr_pct": 0.0066,
+      "entry_time": "2026-12-28T19:11:05Z",
+      "trail_stop": 89.67,
+      "take_profit": 99.96,
+      "strategy": "normal",
+      "sell_date": null
+    }
+  ],
   "last_actions": [
+    "2026-12-28T19:11Z BUY GM $50 @ $90.87 (net-buy 3d streak, MODERATE, $50 cap per CLAUDE.md). BP $166.81, 1 position, regime normal. CB OK.",
     "2026-12-28T18:10Z Market OPEN (~13:10 ET). 0 trades (0 signals, quick 103-ticker universe; full 549 universe too large to fetch via RH historicals). BP $216.81, 0 positions, regime normal. CB OK.",
     "2026-12-28T17:10Z Market OPEN (~12:10 ET). 0 trades (0 signals, quick 103-ticker universe). BP $216.81, 0 positions, regime normal. CB OK.",
     "2026-12-28T16:12Z Market OPEN (~11:12 ET). 0 trades (0 RSI/net-buy/surge signals, universe 103). BP $216.81, 0 positions, regime normal. CB OK.",
