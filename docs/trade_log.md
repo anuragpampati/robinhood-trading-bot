@@ -1,3 +1,6 @@
+## 2026-12-29T15:11:00Z
+- SUMMARY: Market OPEN (~10:11 ET, in trade window). 0 trades: 0 RSI/net-buy/surge signals. Buying power: $166.81. Equity positions: 1 (GM $90.87, 0.00%, stop $89.67). Regime: normal. Account: $216.81. Universe fetched: 103 (--quick live fetch; full universe not built). CB OK.
+
 ## 2026-12-29T14:11:00Z
 - SUMMARY: Market closed (pre-open ~09:11 ET). Signals/universe skipped. Buying power: $166.81. Equity positions: 1 (GM $90.815, -0.06%, stop $89.67). Regime: normal. Account: $216.73. Universe fetched: n/a (market closed).
 
