@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T14:11:00Z",
+  "updated_at": "2026-12-30T15:11:00Z",
   "buying_power": 166.81,
   "market_regime": "normal",
-  "account_value": 216.62,
+  "account_value": 216.72,
   "peak_value": 249.0,
   "day_start_value": 216.62,
   "day_start_date": "2026-12-30",
@@ -17,9 +17,9 @@
       "ticker": "GM",
       "quantity": 0.550236,
       "avg_cost": 90.87,
-      "current_price": 90.65,
-      "pnl_pct": -0.24,
-      "value": 49.81,
+      "current_price": 90.69,
+      "pnl_pct": -0.2,
+      "value": 49.91,
       "entry_atr_pct": 0.0066,
       "entry_time": "2026-12-28T19:11:05Z",
       "trail_stop": 89.67,
@@ -29,6 +29,7 @@
     }
   ],
   "last_actions": [
+    "2026-12-30T15:11Z Market OPEN (~10:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.69 (-0.20%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-30T14:11Z Market CLOSED (pre-open, ~09:11 ET Wed). 0 trades. GM held $90.65 (-0.24%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-29T20:11Z Market OPEN (~15:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.58 (-0.32%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-29T19:11Z Market OPEN (~14:11 ET). 0 trades; signal scan SKIPPED (RH historicals for 103 tickers too large to relay into cache this cycle). GM held $90.715 (-0.17%), stop $89.67. BP $166.81. CB OK.",
@@ -37,7 +38,6 @@
     "2026-12-29T16:11Z Market OPEN (~11:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.785 (-0.09%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-29T15:11Z Market OPEN (~10:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.87 (0.00%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-29T14:11Z Market CLOSED (pre-open, ~09:11 ET Tue). 0 trades. GM held $90.815 (-0.06%), stop $89.67. BP $166.81, regime normal. CB OK.",
-    "2026-12-28T20:10Z Market OPEN (~15:10 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.975 (+0.12%), stop $89.67. BP $166.81, regime normal. CB OK.",
-    "2026-12-28T19:11Z BUY GM $50 @ $90.87 (net-buy 3d streak, MODERATE, $50 cap per CLAUDE.md). BP $166.81, 1 position, regime normal. CB OK."
+    "2026-12-28T20:10Z Market OPEN (~15:10 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.975 (+0.12%), stop $89.67. BP $166.81, regime normal. CB OK."
   ]
 }
