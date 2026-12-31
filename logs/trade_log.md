@@ -1,3 +1,6 @@
+## 2026-12-31T18:11:00Z
+- SUMMARY: Market open (~13:11 ET, in trade window). 0 trades: 0 signals (quick 103-ticker live fetch; full universe not built). GM held $89.70 (-1.29%), stop $89.67, no exit triggered (0.03 above stop). Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.17. Universe fetched: 103. CB OK.
+
 ## 2026-12-31T16:11:00Z
 - SUMMARY: Market open (~11:11 ET, in trade window). 0 trades. WARNING: signal scan DATA OUTAGE -- yfinance unavailable in sandbox, 103/103 tickers errored; 0 signals NOT trustworthy (RH-historicals cache not built, too large to transcribe). GM held $89.715 (-1.27%), stop $89.67, no exit triggered (0.05 above stop). Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.17. Universe fetched: 0 valid. CB OK (daily dd 0.14%).
 
