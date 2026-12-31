@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T15:11:00Z",
+  "updated_at": "2026-12-31T16:11:00Z",
   "buying_power": 166.81,
   "market_regime": "normal",
-  "account_value": 216.27,
+  "account_value": 216.17,
   "peak_value": 249.0,
   "day_start_value": 216.47,
   "day_start_date": "2026-12-31",
@@ -17,9 +17,9 @@
       "ticker": "GM",
       "quantity": 0.550236,
       "avg_cost": 90.87,
-      "current_price": 89.89,
-      "pnl_pct": -1.08,
-      "value": 49.46,
+      "current_price": 89.715,
+      "pnl_pct": -1.27,
+      "value": 49.36,
       "entry_atr_pct": 0.0066,
       "entry_time": "2026-12-28T19:11:05Z",
       "trail_stop": 89.67,
@@ -29,6 +29,7 @@
     }
   ],
   "last_actions": [
+    "2026-12-31T16:11Z Market OPEN (~11:11 ET). 0 trades; scan DATA OUTAGE (yfinance blocked, 103/103 errors) so 0 signals untrustworthy. GM held $89.715 (-1.27%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-31T15:11Z Market OPEN (~10:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $89.89 (-1.08%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-31T14:11Z Market CLOSED (pre-open, ~09:11 ET Thu). 0 trades; signal scan skipped. GM held $90.26 (-0.67%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-30T20:10Z Market OPEN (~15:10 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.495 (-0.41%), stop $89.67. BP $166.81, regime normal. CB OK.",
@@ -37,7 +38,6 @@
     "2026-12-30T17:10Z Market OPEN (~12:10 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.305 (-0.62%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-30T16:10Z Market OPEN (~11:10 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.35 (-0.57%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-30T15:11Z Market OPEN (~10:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.69 (-0.20%), stop $89.67. BP $166.81, regime normal. CB OK.",
-    "2026-12-30T14:11Z Market CLOSED (pre-open, ~09:11 ET Wed). 0 trades. GM held $90.65 (-0.24%), stop $89.67. BP $166.81, regime normal. CB OK.",
-    "2026-12-29T20:11Z Market OPEN (~15:11 ET). 0 trades (0 signals, quick 103-ticker universe via live fetch). GM held $90.58 (-0.32%), stop $89.67. BP $166.81, regime normal. CB OK."
+    "2026-12-30T14:11Z Market CLOSED (pre-open, ~09:11 ET Wed). 0 trades. GM held $90.65 (-0.24%), stop $89.67. BP $166.81, regime normal. CB OK."
   ]
 }
