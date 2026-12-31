@@ -28,15 +28,6 @@
 ## 2026-12-30T15:11:00Z
 - SUMMARY: Market open, 0 signals (quick 103-ticker live fetch). No trades. Buying power: $166.81. Equity positions: 1 (GM $90.69, stop $89.67). Regime: normal. Account: $216.72. Universe fetched: 103.
 
-## 2026-12-29T18:10:00Z
-- SUMMARY: Market open (~13:10 ET), no signals (quick 103-ticker universe, live fetch). Buying power: $166.81. Equity positions: 1 (GM $90.91, +0.04%, stop $89.67). Regime: normal. Account: $216.83. Universe fetched: 103.
-
-## 2026-12-29T16:11:00Z
-- SUMMARY: Market OPEN (~11:11 ET, in trade window). 0 trades: 0 RSI/net-buy/surge signals. Buying power: $166.81. Equity positions: 1 (GM $90.785, -0.09%, stop $89.67). Regime: normal. Account: $216.76. Universe fetched: 103 (--quick live fetch; full universe not built). CB OK.
-
-## 2026-12-29T17:11:00Z
-- SUMMARY: Market open, no signals (quick 103-ticker universe, live fetch). Buying power: $166.81. Equity positions: 1 (GM $90.96, +0.10%, stop $89.67). Regime: normal. Account: $216.86. Universe fetched: 103.
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 

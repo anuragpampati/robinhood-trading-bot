@@ -1006,3 +1006,11 @@
 - Backtest: SKIPPED — no config change
 - RL samples: 656/200 (RL BOOST remains disabled per 2026-11-06 audit)
 - Notes: Account $216.60, 1 open position (GM, -0.4%), kill switch intact (floor $200).
+
+## 2026-12-31
+- Trades analysed: 0 new closed trades (history unchanged: 257 clean)
+- Win rate: unchanged (overall 39.3%; normal 37.9%, momentum 51.2%, surge 30.8% disabled)
+- Config changes: none (NO_CHANGE — no new data since the 12-17 RSI_OVERSOLD 35→37 tune)
+- Backtest: SKIPPED — no config change
+- RL samples: 656/200 (RL BOOST remains disabled per 2026-11-06 audit)
+- Notes: Account $216.48, 1 open position (GM, -0.67%), kill switch intact (floor $200, ~$16 headroom).
