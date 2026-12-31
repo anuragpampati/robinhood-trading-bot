@@ -1,3 +1,6 @@
+## 2026-12-31T14:11:00Z
+- SUMMARY: Market closed (pre-market ~09:11 ET). 0 trades. Buying power: $166.81. Equity positions: 1 (GM $90.26, -0.67%, stop $89.67). Regime: normal. Account: $216.47. Universe fetched: n/a (scan skipped, market closed).
+
 ## 2026-12-30T20:10:00Z
 - SUMMARY: Market open (~15:10 ET, in trade window). 0 trades: 0 signals (quick 103-ticker live fetch; full universe not built). GM held $90.495 (-0.41%), stop $89.67, no exit triggered. Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.60. Universe fetched: 103. CB OK.
 
