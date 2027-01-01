@@ -1,3 +1,6 @@
+## 2027-01-01T16:11:00Z
+- SUMMARY: Market closed (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67, no exit triggered. Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.45. Universe fetched: n/a (skipped). CB OK.
+
 ## 2027-01-01T14:11:00Z
 - SUMMARY: Market closed (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67, no exit triggered. Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.45. Universe fetched: n/a (skipped). CB OK.
 
