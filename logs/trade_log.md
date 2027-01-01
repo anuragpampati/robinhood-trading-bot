@@ -19,21 +19,6 @@
 ## 2026-12-31T15:11:00Z
 - SUMMARY: Market open (~10:11 ET, in trade window). 0 trades: 0 signals (quick 103-ticker live fetch; full universe not built). GM held $89.89 (-1.08%), stop $89.67, no exit triggered. Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.27. Universe fetched: 103. CB OK.
 
-## 2026-12-30T20:10:00Z
-- SUMMARY: Market open (~15:10 ET, in trade window). 0 trades: 0 signals (quick 103-ticker live fetch; full universe not built). GM held $90.495 (-0.41%), stop $89.67, no exit triggered. Buying power: $166.81. Equity positions: 1. Regime: normal. Account: $216.60. Universe fetched: 103. CB OK.
-
-## 2026-12-30T18:10:00Z
-- SUMMARY: Market OPEN (~13:10 ET, in trade window). 0 trades: 0 RSI/net-buy/surge signals. Buying power: $166.81. Equity positions: 1 (GM $90.20, -0.74%, stop $89.67). Regime: normal. Account: $216.44. Universe fetched: 103 (--quick live fetch; full universe not built). CB OK.
-
-## 2026-12-30T17:10:00Z
-- SUMMARY: Market open, 0 signals (quick 103-ticker live fetch). No trades. Buying power: $166.81. Equity positions: 1 (GM $90.305, stop $89.67). Regime: normal. Account: $216.50. Universe fetched: 103.
-
-## 2026-12-30T14:11:00Z
-- SUMMARY: Market CLOSED (pre-open, ~09:11 ET Wed). 0 trades; signals not run. Buying power: $166.81. Equity positions: 1 (GM $90.65, -0.24%, stop $89.67). Regime: normal. Account: $216.62. Universe fetched: 0 (market closed, skipped). CB OK.
-
-## 2026-12-30T15:11:00Z
-- SUMMARY: Market open, 0 signals (quick 103-ticker live fetch). No trades. Buying power: $166.81. Equity positions: 1 (GM $90.69, stop $89.67). Regime: normal. Account: $216.72. Universe fetched: 103.
-
 ## 2026-12-08T16:13:45Z (cycle summary)
 - SUMMARY: Market OPEN (~11:13 ET, in trade window). bearish_ema. 0 trades. 0 RSI BUYs; 0 net-buy BUYs; 0 surges (bearish_ema requires conf=3; no signals qualify). universe_size=103(541 fetched via cache). CB: daily -0.04%/weekly -0.12% OK. Acct=$216.81. BP=$185.54 (DIS proceeds unsettled). Positions=0.
 
