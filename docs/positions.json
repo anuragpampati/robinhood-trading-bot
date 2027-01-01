@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:10:00Z",
+  "updated_at": "2027-01-01T20:10:00Z",
   "buying_power": 166.81,
   "market_regime": "normal",
   "account_value": 216.45,
@@ -29,6 +29,7 @@
     }
   ],
   "last_actions": [
+    "2027-01-01T20:10Z Market CLOSED (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2027-01-01T19:10Z Market CLOSED (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2027-01-01T18:10Z Market closed (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67, no exit triggered. BP $166.81, regime normal. CB OK.",
     "2027-01-01T17:10Z Market CLOSED (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67. BP $166.81, regime normal. CB OK.",
@@ -37,7 +38,6 @@
     "2027-01-01T14:11Z Market CLOSED (New Year's Day holiday). 0 trades; signal scan skipped. GM held $90.32 (-0.61%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-31T20:11Z Market OPEN (~15:11 ET). 0 trades; 0 signals (quick 103-ticker live fetch OK; full universe not built). GM held $90.265 (-0.67%), stop $89.67. BP $166.81, regime normal. CB OK.",
     "2026-12-31T19:10Z Market OPEN (~14:10 ET). 0 trades; 0 signals (quick 103-ticker live fetch OK; full universe not built). GM held $90.24 (-0.69%), stop $89.67. BP $166.81, regime normal. CB OK.",
-    "2026-12-31T18:11Z Market OPEN (~13:11 ET). 0 trades; 0 signals (quick 103-ticker live fetch OK). GM held $89.70 (-1.29%), stop $89.67 (0.03 above stop). BP $166.81, regime normal. CB OK.",
-    "2026-12-31T17:10Z Market OPEN (~12:10 ET). 0 trades; 0 signals (quick 103-ticker live fetch OK; full universe not built). GM held $89.97 (-0.99%), stop $89.67. BP $166.81, regime normal. CB OK."
+    "2026-12-31T18:11Z Market OPEN (~13:11 ET). 0 trades; 0 signals (quick 103-ticker live fetch OK). GM held $89.70 (-1.29%), stop $89.67 (0.03 above stop). BP $166.81, regime normal. CB OK."
   ]
 }
